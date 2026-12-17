@@ -1,0 +1,333 @@
+{
+  "arms": {
+    "all_sales": {
+      "clock_buckets": {
+        "0935": {
+          "inside": 44,
+          "no_trade": 1,
+          "ok": 6,
+          "stale": 9
+        },
+        "0936": {
+          "inside": 53,
+          "stale": 7
+        },
+        "0937": {
+          "ambiguous_path": 12,
+          "inside": 41,
+          "stale": 7
+        },
+        "0938-1029": {
+          "ambiguous_path": 3120
+        }
+      },
+      "crossings_before_invalid": 7,
+      "first_invalid_s_since_0935": 167.177288779,
+      "flags": {
+        "ambiguous_path": 1
+      },
+      "missing_on_outside": {
+        "spread": 0,
+        "vector": 0,
+        "vwap": 0
+      },
+      "outside": 6,
+      "quote_age_s": {
+        "n": 6,
+        "p50": 0.0916633,
+        "p95": 0.6900273
+      },
+      "requests": 3300,
+      "status": {
+        "ambiguous_path": 3132,
+        "inside": 138,
+        "no_trade": 1,
+        "ok": 6,
+        "stale": 23
+      },
+      "vs_eligible": {
+        "by_break": {
+          "reference_first": {
+            "alternative_unavailable": 0,
+            "both_outside": 1,
+            "both_vectors": 1,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "reference_unavailable": 0,
+            "requests": 1
+          },
+          "reference_later": {
+            "alternative_unavailable": 1,
+            "both_outside": 4,
+            "both_vectors": 4,
+            "different_count_same_side": 2,
+            "different_side": 0,
+            "reference_unavailable": 0,
+            "requests": 5
+          },
+          "reference_unavailable": {
+            "alternative_unavailable": 3293,
+            "both_outside": 0,
+            "both_vectors": 0,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "reference_unavailable": 3294,
+            "requests": 3294
+          }
+        },
+        "count": {
+          "1/1": 1,
+          "2/2": 2,
+          "4/2": 1,
+          "6/3": 1
+        },
+        "crossings": {
+          "alternative": 7,
+          "alternative_censored": 1,
+          "matched": 3,
+          "reference": 3,
+          "spurious": 3
+        },
+        "errors": {
+          "age": {
+            "n": 5,
+            "p50": 0.0,
+            "p95": 3.6958363
+          },
+          "extension": {
+            "n": 5,
+            "p50": 0.0,
+            "p95": 0.0149104
+          },
+          "opposite": {
+            "n": 5,
+            "p50": 0,
+            "p95": 0.0
+          },
+          "spread": {
+            "n": 5,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "vwap": {
+            "n": 5,
+            "p50": 0.0,
+            "p95": 0.0022366
+          }
+        },
+        "requests": {
+          "alternative_unavailable": 3294,
+          "both_outside": 5,
+          "both_vectors": 5,
+          "different_count_same_side": 2,
+          "different_side": 0,
+          "reference_unavailable": 3294,
+          "requests": 3300
+        },
+        "side": {
+          "1/1": 5
+        }
+      }
+    },
+    "eligible": {
+      "clock_buckets": {
+        "0935": {
+          "inside": 36,
+          "no_trade": 1,
+          "ok": 6,
+          "stale": 17
+        },
+        "0936": {
+          "inside": 39,
+          "stale": 21
+        },
+        "0937": {
+          "ambiguous_path": 12,
+          "inside": 34,
+          "stale": 14
+        },
+        "0938-1029": {
+          "ambiguous_path": 3120
+        }
+      },
+      "crossings_before_invalid": 23,
+      "first_invalid_s_since_0935": 167.190827349,
+      "flags": {
+        "ambiguous_path": 1
+      },
+      "missing_on_outside": {
+        "spread": 0,
+        "vector": 0,
+        "vwap": 0
+      },
+      "outside": 6,
+      "quote_age_s": {
+        "n": 6,
+        "p50": 0.0916633,
+        "p95": 0.272535
+      },
+      "requests": 3300,
+      "status": {
+        "ambiguous_path": 3132,
+        "inside": 109,
+        "no_trade": 1,
+        "ok": 6,
+        "stale": 52
+      }
+    },
+    "sample1s": {
+      "clock_buckets": {
+        "0935": {
+          "inside": 36,
+          "no_trade": 1,
+          "ok": 6,
+          "stale": 17
+        },
+        "0936": {
+          "inside": 39,
+          "stale": 21
+        },
+        "0937": {
+          "inside": 43,
+          "ok": 1,
+          "stale": 16
+        },
+        "0938-1029": {
+          "ambiguous_price": 1,
+          "inside": 646,
+          "ok": 1011,
+          "stale": 1462
+        }
+      },
+      "crossings_before_invalid": 28,
+      "flags": {},
+      "missing_on_outside": {
+        "spread": 4,
+        "vector": 0,
+        "vwap": 0
+      },
+      "outside": 1018,
+      "quote_age_s": {
+        "n": 1018,
+        "p50": 0.0841346,
+        "p95": 0.5749811
+      },
+      "requests": 3300,
+      "status": {
+        "ambiguous_price": 1,
+        "inside": 764,
+        "no_trade": 1,
+        "ok": 1018,
+        "stale": 1516
+      },
+      "vs_eligible": {
+        "by_break": {
+          "reference_first": {
+            "alternative_unavailable": 0,
+            "both_outside": 1,
+            "both_vectors": 1,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "reference_unavailable": 0,
+            "requests": 1
+          },
+          "reference_later": {
+            "alternative_unavailable": 0,
+            "both_outside": 5,
+            "both_vectors": 5,
+            "different_count_same_side": 5,
+            "different_side": 0,
+            "reference_unavailable": 0,
+            "requests": 5
+          },
+          "reference_unavailable": {
+            "alternative_unavailable": 2282,
+            "both_outside": 0,
+            "both_vectors": 0,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "reference_unavailable": 3294,
+            "requests": 3294
+          }
+        },
+        "count": {
+          "1/1": 1,
+          "1/2": 4,
+          "2/3": 1
+        },
+        "crossings": {
+          "alternative": 2,
+          "matched": 2,
+          "missed": 1,
+          "reference": 23,
+          "reference_censored": 20
+        },
+        "errors": {
+          "age": {
+            "n": 6,
+            "p50": 0.1798776,
+            "p95": 0.3488863
+          },
+          "extension": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "opposite": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "spread": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "vwap": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          }
+        },
+        "requests": {
+          "alternative_unavailable": 2282,
+          "both_outside": 6,
+          "both_vectors": 6,
+          "different_count_same_side": 5,
+          "different_side": 0,
+          "reference_unavailable": 3294,
+          "requests": 3300
+        },
+        "side": {
+          "1/1": 6
+        }
+      }
+    }
+  },
+  "bars": 60,
+  "board": "scan_20261215_0850.csv",
+  "rows_and_pages": {
+    "bars_pages": 16,
+    "bars_rows": 960,
+    "quotes_pages": 13,
+    "quotes_rows": 123558,
+    "trades_pages": 3,
+    "trades_rows": 24800
+  },
+  "symbol": "BP",
+  "trade_and_quote_flags": {
+    "0930_eligible": 700,
+    "0930_excluded": 600,
+    "0930_odd_lot": 593,
+    "0930_opening_flag": 4,
+    "0930_prints": 1300,
+    "ask_tied": 301,
+    "bid_tied": 289,
+    "different_price_ties": 146,
+    "eligible_tied_groups": 1360,
+    "later_eligible": 15010,
+    "later_excluded": 8490,
+    "later_odd_lot": 8369,
+    "later_prints": 23500
+  }
+}

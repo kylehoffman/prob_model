@@ -1,0 +1,1521 @@
+{
+  "arms": {
+    "all_sales": {
+      "current": {
+        "categories": {
+          "ineligible": 1002,
+          "outside": 1320,
+          "stale": 976,
+          "unknown": 2
+        },
+        "missing_on_outside": {
+          "spread": {
+            "stale": 3,
+            "unknown": 3
+          }
+        },
+        "outside": 1320,
+        "outside_without_history": 1314,
+        "present_on_outside": {
+          "change": 1320,
+          "extension": 1320,
+          "minute": 1320,
+          "opening": 1320,
+          "spread": 1314,
+          "vwap": 1320
+        },
+        "quote_age_s": {
+          "n": 1320,
+          "p50": 0.0958112,
+          "p95": 0.6592516
+        },
+        "requests": 3300,
+        "status": {
+          "ambiguous_price": 1,
+          "inside": 1002,
+          "no_trade": 1,
+          "ok": 1320,
+          "stale": 976
+        },
+        "vs_eligible": {
+          "abs_error": {
+            "change": {
+              "n": 1011,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "extension": {
+              "n": 1011,
+              "p50": 0.0,
+              "p95": 0.0545335
+            },
+            "log1p_minute": {
+              "n": 1011,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "log1p_opening": {
+              "n": 1011,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "minute": {
+              "n": 1011,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "opening": {
+              "n": 1011,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "raw": {
+              "n": 1011,
+              "p50": 0,
+              "p95": 0.0
+            },
+            "spread": {
+              "n": 1007,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "vwap": {
+              "n": 1011,
+              "p50": 0.0,
+              "p95": 0.00818
+            }
+          },
+          "change_sign_mismatch": 0,
+          "groups": {
+            "all": {
+              "both_outside": 1011,
+              "different_side": 0,
+              "left_outside": 1320,
+              "requests": 3300,
+              "right_outside": 1018,
+              "same_side": 1011,
+              "same_side_with_all": 1007,
+              "same_side_with_vectors": 1011,
+              "same_side_without_history": 1006
+            },
+            "minute_05": {
+              "both_outside": 5,
+              "different_side": 0,
+              "left_outside": 6,
+              "requests": 60,
+              "right_outside": 6,
+              "same_side": 5,
+              "same_side_with_all": 5,
+              "same_side_with_vectors": 5,
+              "same_side_without_history": 0
+            },
+            "minute_06": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_07": {
+              "both_outside": 1,
+              "different_side": 0,
+              "left_outside": 1,
+              "requests": 60,
+              "right_outside": 1,
+              "same_side": 1,
+              "same_side_with_all": 1,
+              "same_side_with_vectors": 1,
+              "same_side_without_history": 1
+            },
+            "minute_08": {
+              "both_outside": 28,
+              "different_side": 0,
+              "left_outside": 30,
+              "requests": 60,
+              "right_outside": 28,
+              "same_side": 28,
+              "same_side_with_all": 28,
+              "same_side_with_vectors": 28,
+              "same_side_without_history": 28
+            },
+            "minute_09": {
+              "both_outside": 20,
+              "different_side": 0,
+              "left_outside": 26,
+              "requests": 60,
+              "right_outside": 20,
+              "same_side": 20,
+              "same_side_with_all": 20,
+              "same_side_with_vectors": 20,
+              "same_side_without_history": 20
+            },
+            "minute_10": {
+              "both_outside": 20,
+              "different_side": 0,
+              "left_outside": 31,
+              "requests": 60,
+              "right_outside": 21,
+              "same_side": 20,
+              "same_side_with_all": 20,
+              "same_side_with_vectors": 20,
+              "same_side_without_history": 20
+            },
+            "minute_11": {
+              "both_outside": 16,
+              "different_side": 0,
+              "left_outside": 18,
+              "requests": 60,
+              "right_outside": 18,
+              "same_side": 16,
+              "same_side_with_all": 16,
+              "same_side_with_vectors": 16,
+              "same_side_without_history": 16
+            },
+            "minute_12": {
+              "both_outside": 10,
+              "different_side": 0,
+              "left_outside": 11,
+              "requests": 60,
+              "right_outside": 10,
+              "same_side": 10,
+              "same_side_with_all": 10,
+              "same_side_with_vectors": 10,
+              "same_side_without_history": 10
+            },
+            "minute_13": {
+              "both_outside": 31,
+              "different_side": 0,
+              "left_outside": 42,
+              "requests": 60,
+              "right_outside": 32,
+              "same_side": 31,
+              "same_side_with_all": 31,
+              "same_side_with_vectors": 31,
+              "same_side_without_history": 31
+            },
+            "minute_14": {
+              "both_outside": 22,
+              "different_side": 0,
+              "left_outside": 33,
+              "requests": 60,
+              "right_outside": 22,
+              "same_side": 22,
+              "same_side_with_all": 22,
+              "same_side_with_vectors": 22,
+              "same_side_without_history": 22
+            },
+            "minute_15": {
+              "both_outside": 41,
+              "different_side": 0,
+              "left_outside": 47,
+              "requests": 60,
+              "right_outside": 41,
+              "same_side": 41,
+              "same_side_with_all": 41,
+              "same_side_with_vectors": 41,
+              "same_side_without_history": 41
+            },
+            "minute_16": {
+              "both_outside": 36,
+              "different_side": 0,
+              "left_outside": 43,
+              "requests": 60,
+              "right_outside": 37,
+              "same_side": 36,
+              "same_side_with_all": 36,
+              "same_side_with_vectors": 36,
+              "same_side_without_history": 36
+            },
+            "minute_17": {
+              "both_outside": 36,
+              "different_side": 0,
+              "left_outside": 43,
+              "requests": 60,
+              "right_outside": 36,
+              "same_side": 36,
+              "same_side_with_all": 36,
+              "same_side_with_vectors": 36,
+              "same_side_without_history": 36
+            },
+            "minute_18": {
+              "both_outside": 39,
+              "different_side": 0,
+              "left_outside": 43,
+              "requests": 60,
+              "right_outside": 39,
+              "same_side": 39,
+              "same_side_with_all": 39,
+              "same_side_with_vectors": 39,
+              "same_side_without_history": 39
+            },
+            "minute_19": {
+              "both_outside": 42,
+              "different_side": 0,
+              "left_outside": 49,
+              "requests": 60,
+              "right_outside": 42,
+              "same_side": 42,
+              "same_side_with_all": 42,
+              "same_side_with_vectors": 42,
+              "same_side_without_history": 42
+            },
+            "minute_20": {
+              "both_outside": 41,
+              "different_side": 0,
+              "left_outside": 51,
+              "requests": 60,
+              "right_outside": 41,
+              "same_side": 41,
+              "same_side_with_all": 41,
+              "same_side_with_vectors": 41,
+              "same_side_without_history": 41
+            },
+            "minute_21": {
+              "both_outside": 42,
+              "different_side": 0,
+              "left_outside": 48,
+              "requests": 60,
+              "right_outside": 42,
+              "same_side": 42,
+              "same_side_with_all": 42,
+              "same_side_with_vectors": 42,
+              "same_side_without_history": 42
+            },
+            "minute_22": {
+              "both_outside": 30,
+              "different_side": 0,
+              "left_outside": 41,
+              "requests": 60,
+              "right_outside": 30,
+              "same_side": 30,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 30,
+              "same_side_without_history": 30
+            },
+            "minute_23": {
+              "both_outside": 33,
+              "different_side": 0,
+              "left_outside": 48,
+              "requests": 60,
+              "right_outside": 33,
+              "same_side": 33,
+              "same_side_with_all": 33,
+              "same_side_with_vectors": 33,
+              "same_side_without_history": 33
+            },
+            "minute_24": {
+              "both_outside": 39,
+              "different_side": 0,
+              "left_outside": 46,
+              "requests": 60,
+              "right_outside": 39,
+              "same_side": 39,
+              "same_side_with_all": 39,
+              "same_side_with_vectors": 39,
+              "same_side_without_history": 39
+            },
+            "minute_25": {
+              "both_outside": 39,
+              "different_side": 0,
+              "left_outside": 46,
+              "requests": 60,
+              "right_outside": 39,
+              "same_side": 39,
+              "same_side_with_all": 38,
+              "same_side_with_vectors": 39,
+              "same_side_without_history": 39
+            },
+            "minute_26": {
+              "both_outside": 32,
+              "different_side": 0,
+              "left_outside": 42,
+              "requests": 60,
+              "right_outside": 32,
+              "same_side": 32,
+              "same_side_with_all": 32,
+              "same_side_with_vectors": 32,
+              "same_side_without_history": 32
+            },
+            "minute_27": {
+              "both_outside": 29,
+              "different_side": 0,
+              "left_outside": 37,
+              "requests": 60,
+              "right_outside": 29,
+              "same_side": 29,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 29,
+              "same_side_without_history": 29
+            },
+            "minute_28": {
+              "both_outside": 28,
+              "different_side": 0,
+              "left_outside": 38,
+              "requests": 60,
+              "right_outside": 28,
+              "same_side": 28,
+              "same_side_with_all": 27,
+              "same_side_with_vectors": 28,
+              "same_side_without_history": 28
+            },
+            "minute_29": {
+              "both_outside": 30,
+              "different_side": 0,
+              "left_outside": 45,
+              "requests": 60,
+              "right_outside": 30,
+              "same_side": 30,
+              "same_side_with_all": 30,
+              "same_side_with_vectors": 30,
+              "same_side_without_history": 30
+            },
+            "minute_30": {
+              "both_outside": 26,
+              "different_side": 0,
+              "left_outside": 43,
+              "requests": 60,
+              "right_outside": 26,
+              "same_side": 26,
+              "same_side_with_all": 26,
+              "same_side_with_vectors": 26,
+              "same_side_without_history": 26
+            },
+            "minute_31": {
+              "both_outside": 31,
+              "different_side": 0,
+              "left_outside": 43,
+              "requests": 60,
+              "right_outside": 31,
+              "same_side": 31,
+              "same_side_with_all": 31,
+              "same_side_with_vectors": 31,
+              "same_side_without_history": 31
+            },
+            "minute_32": {
+              "both_outside": 29,
+              "different_side": 0,
+              "left_outside": 39,
+              "requests": 60,
+              "right_outside": 29,
+              "same_side": 29,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 29,
+              "same_side_without_history": 29
+            },
+            "minute_33": {
+              "both_outside": 28,
+              "different_side": 0,
+              "left_outside": 40,
+              "requests": 60,
+              "right_outside": 28,
+              "same_side": 28,
+              "same_side_with_all": 28,
+              "same_side_with_vectors": 28,
+              "same_side_without_history": 28
+            },
+            "minute_34": {
+              "both_outside": 38,
+              "different_side": 0,
+              "left_outside": 44,
+              "requests": 60,
+              "right_outside": 38,
+              "same_side": 38,
+              "same_side_with_all": 38,
+              "same_side_with_vectors": 38,
+              "same_side_without_history": 38
+            },
+            "minute_35": {
+              "both_outside": 32,
+              "different_side": 0,
+              "left_outside": 40,
+              "requests": 60,
+              "right_outside": 32,
+              "same_side": 32,
+              "same_side_with_all": 32,
+              "same_side_with_vectors": 32,
+              "same_side_without_history": 32
+            },
+            "minute_36": {
+              "both_outside": 29,
+              "different_side": 0,
+              "left_outside": 38,
+              "requests": 60,
+              "right_outside": 29,
+              "same_side": 29,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 29,
+              "same_side_without_history": 29
+            },
+            "minute_37": {
+              "both_outside": 27,
+              "different_side": 0,
+              "left_outside": 37,
+              "requests": 60,
+              "right_outside": 27,
+              "same_side": 27,
+              "same_side_with_all": 27,
+              "same_side_with_vectors": 27,
+              "same_side_without_history": 27
+            },
+            "minute_38": {
+              "both_outside": 31,
+              "different_side": 0,
+              "left_outside": 41,
+              "requests": 60,
+              "right_outside": 31,
+              "same_side": 31,
+              "same_side_with_all": 30,
+              "same_side_with_vectors": 31,
+              "same_side_without_history": 31
+            },
+            "minute_39": {
+              "both_outside": 27,
+              "different_side": 0,
+              "left_outside": 39,
+              "requests": 60,
+              "right_outside": 27,
+              "same_side": 27,
+              "same_side_with_all": 27,
+              "same_side_with_vectors": 27,
+              "same_side_without_history": 27
+            },
+            "minute_40": {
+              "both_outside": 9,
+              "different_side": 0,
+              "left_outside": 22,
+              "requests": 60,
+              "right_outside": 9,
+              "same_side": 9,
+              "same_side_with_all": 9,
+              "same_side_with_vectors": 9,
+              "same_side_without_history": 9
+            },
+            "minute_41": {
+              "both_outside": 14,
+              "different_side": 0,
+              "left_outside": 26,
+              "requests": 60,
+              "right_outside": 15,
+              "same_side": 14,
+              "same_side_with_all": 14,
+              "same_side_with_vectors": 14,
+              "same_side_without_history": 14
+            },
+            "minute_42": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 3,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_43": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_44": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_45": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_46": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_47": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_48": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_49": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_50": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_51": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_52": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_53": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_54": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_55": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_56": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_57": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_58": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_59": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            }
+          },
+          "side": {
+            "1/1": 1011
+          },
+          "status": {
+            "ambiguous_price/inside": 1,
+            "inside/inside": 752,
+            "inside/ok": 7,
+            "inside/stale": 243,
+            "no_trade/no_trade": 1,
+            "ok/ambiguous_price": 1,
+            "ok/inside": 11,
+            "ok/ok": 1011,
+            "ok/stale": 297,
+            "stale/stale": 976
+          }
+        },
+        "with_all": 1314,
+        "with_vwap_and_volume": 1320
+      },
+      "strict_status": {
+        "ambiguous_path": 3132,
+        "inside": 138,
+        "no_trade": 1,
+        "ok": 6,
+        "stale": 23
+      }
+    },
+    "eligible": {
+      "current": {
+        "categories": {
+          "ineligible": 764,
+          "outside": 1018,
+          "stale": 1516,
+          "unknown": 2
+        },
+        "missing_on_outside": {
+          "spread": {
+            "stale": 2,
+            "unknown": 2
+          }
+        },
+        "outside": 1018,
+        "outside_without_history": 1012,
+        "present_on_outside": {
+          "change": 1018,
+          "extension": 1018,
+          "minute": 1018,
+          "opening": 1018,
+          "spread": 1014,
+          "vwap": 1018
+        },
+        "quote_age_s": {
+          "n": 1018,
+          "p50": 0.0841346,
+          "p95": 0.5749811
+        },
+        "requests": 3300,
+        "status": {
+          "ambiguous_price": 1,
+          "inside": 764,
+          "no_trade": 1,
+          "ok": 1018,
+          "stale": 1516
+        },
+        "with_all": 1014,
+        "with_vwap_and_volume": 1018
+      },
+      "strict_status": {
+        "ambiguous_path": 3132,
+        "inside": 109,
+        "no_trade": 1,
+        "ok": 6,
+        "stale": 52
+      }
+    },
+    "sample1s": {
+      "current": {
+        "categories": {
+          "ineligible": 764,
+          "outside": 1018,
+          "stale": 1516,
+          "unknown": 2
+        },
+        "missing_on_outside": {
+          "spread": {
+            "stale": 2,
+            "unknown": 2
+          }
+        },
+        "outside": 1018,
+        "outside_without_history": 0,
+        "present_on_outside": {
+          "change": 1018,
+          "extension": 1018,
+          "minute": 1018,
+          "opening": 1018,
+          "spread": 1014,
+          "vwap": 1018
+        },
+        "quote_age_s": {
+          "n": 1018,
+          "p50": 0.0841346,
+          "p95": 0.5749811
+        },
+        "requests": 3300,
+        "status": {
+          "ambiguous_price": 1,
+          "inside": 764,
+          "no_trade": 1,
+          "ok": 1018,
+          "stale": 1516
+        },
+        "vs_eligible": {
+          "abs_error": {
+            "change": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "extension": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "log1p_minute": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "log1p_opening": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "minute": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "opening": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "raw": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "spread": {
+              "n": 1014,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "vwap": {
+              "n": 1018,
+              "p50": 0.0,
+              "p95": 0.0
+            }
+          },
+          "change_sign_mismatch": 0,
+          "groups": {
+            "all": {
+              "both_outside": 1018,
+              "different_side": 0,
+              "left_outside": 1018,
+              "requests": 3300,
+              "right_outside": 1018,
+              "same_side": 1018,
+              "same_side_with_all": 1014,
+              "same_side_with_vectors": 1018,
+              "same_side_without_history": 1012
+            },
+            "minute_05": {
+              "both_outside": 6,
+              "different_side": 0,
+              "left_outside": 6,
+              "requests": 60,
+              "right_outside": 6,
+              "same_side": 6,
+              "same_side_with_all": 6,
+              "same_side_with_vectors": 6,
+              "same_side_without_history": 0
+            },
+            "minute_06": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_07": {
+              "both_outside": 1,
+              "different_side": 0,
+              "left_outside": 1,
+              "requests": 60,
+              "right_outside": 1,
+              "same_side": 1,
+              "same_side_with_all": 1,
+              "same_side_with_vectors": 1,
+              "same_side_without_history": 1
+            },
+            "minute_08": {
+              "both_outside": 28,
+              "different_side": 0,
+              "left_outside": 28,
+              "requests": 60,
+              "right_outside": 28,
+              "same_side": 28,
+              "same_side_with_all": 28,
+              "same_side_with_vectors": 28,
+              "same_side_without_history": 28
+            },
+            "minute_09": {
+              "both_outside": 20,
+              "different_side": 0,
+              "left_outside": 20,
+              "requests": 60,
+              "right_outside": 20,
+              "same_side": 20,
+              "same_side_with_all": 20,
+              "same_side_with_vectors": 20,
+              "same_side_without_history": 20
+            },
+            "minute_10": {
+              "both_outside": 21,
+              "different_side": 0,
+              "left_outside": 21,
+              "requests": 60,
+              "right_outside": 21,
+              "same_side": 21,
+              "same_side_with_all": 21,
+              "same_side_with_vectors": 21,
+              "same_side_without_history": 21
+            },
+            "minute_11": {
+              "both_outside": 18,
+              "different_side": 0,
+              "left_outside": 18,
+              "requests": 60,
+              "right_outside": 18,
+              "same_side": 18,
+              "same_side_with_all": 18,
+              "same_side_with_vectors": 18,
+              "same_side_without_history": 18
+            },
+            "minute_12": {
+              "both_outside": 10,
+              "different_side": 0,
+              "left_outside": 10,
+              "requests": 60,
+              "right_outside": 10,
+              "same_side": 10,
+              "same_side_with_all": 10,
+              "same_side_with_vectors": 10,
+              "same_side_without_history": 10
+            },
+            "minute_13": {
+              "both_outside": 32,
+              "different_side": 0,
+              "left_outside": 32,
+              "requests": 60,
+              "right_outside": 32,
+              "same_side": 32,
+              "same_side_with_all": 32,
+              "same_side_with_vectors": 32,
+              "same_side_without_history": 32
+            },
+            "minute_14": {
+              "both_outside": 22,
+              "different_side": 0,
+              "left_outside": 22,
+              "requests": 60,
+              "right_outside": 22,
+              "same_side": 22,
+              "same_side_with_all": 22,
+              "same_side_with_vectors": 22,
+              "same_side_without_history": 22
+            },
+            "minute_15": {
+              "both_outside": 41,
+              "different_side": 0,
+              "left_outside": 41,
+              "requests": 60,
+              "right_outside": 41,
+              "same_side": 41,
+              "same_side_with_all": 41,
+              "same_side_with_vectors": 41,
+              "same_side_without_history": 41
+            },
+            "minute_16": {
+              "both_outside": 37,
+              "different_side": 0,
+              "left_outside": 37,
+              "requests": 60,
+              "right_outside": 37,
+              "same_side": 37,
+              "same_side_with_all": 37,
+              "same_side_with_vectors": 37,
+              "same_side_without_history": 37
+            },
+            "minute_17": {
+              "both_outside": 36,
+              "different_side": 0,
+              "left_outside": 36,
+              "requests": 60,
+              "right_outside": 36,
+              "same_side": 36,
+              "same_side_with_all": 36,
+              "same_side_with_vectors": 36,
+              "same_side_without_history": 36
+            },
+            "minute_18": {
+              "both_outside": 39,
+              "different_side": 0,
+              "left_outside": 39,
+              "requests": 60,
+              "right_outside": 39,
+              "same_side": 39,
+              "same_side_with_all": 39,
+              "same_side_with_vectors": 39,
+              "same_side_without_history": 39
+            },
+            "minute_19": {
+              "both_outside": 42,
+              "different_side": 0,
+              "left_outside": 42,
+              "requests": 60,
+              "right_outside": 42,
+              "same_side": 42,
+              "same_side_with_all": 42,
+              "same_side_with_vectors": 42,
+              "same_side_without_history": 42
+            },
+            "minute_20": {
+              "both_outside": 41,
+              "different_side": 0,
+              "left_outside": 41,
+              "requests": 60,
+              "right_outside": 41,
+              "same_side": 41,
+              "same_side_with_all": 41,
+              "same_side_with_vectors": 41,
+              "same_side_without_history": 41
+            },
+            "minute_21": {
+              "both_outside": 42,
+              "different_side": 0,
+              "left_outside": 42,
+              "requests": 60,
+              "right_outside": 42,
+              "same_side": 42,
+              "same_side_with_all": 42,
+              "same_side_with_vectors": 42,
+              "same_side_without_history": 42
+            },
+            "minute_22": {
+              "both_outside": 30,
+              "different_side": 0,
+              "left_outside": 30,
+              "requests": 60,
+              "right_outside": 30,
+              "same_side": 30,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 30,
+              "same_side_without_history": 30
+            },
+            "minute_23": {
+              "both_outside": 33,
+              "different_side": 0,
+              "left_outside": 33,
+              "requests": 60,
+              "right_outside": 33,
+              "same_side": 33,
+              "same_side_with_all": 33,
+              "same_side_with_vectors": 33,
+              "same_side_without_history": 33
+            },
+            "minute_24": {
+              "both_outside": 39,
+              "different_side": 0,
+              "left_outside": 39,
+              "requests": 60,
+              "right_outside": 39,
+              "same_side": 39,
+              "same_side_with_all": 39,
+              "same_side_with_vectors": 39,
+              "same_side_without_history": 39
+            },
+            "minute_25": {
+              "both_outside": 39,
+              "different_side": 0,
+              "left_outside": 39,
+              "requests": 60,
+              "right_outside": 39,
+              "same_side": 39,
+              "same_side_with_all": 38,
+              "same_side_with_vectors": 39,
+              "same_side_without_history": 39
+            },
+            "minute_26": {
+              "both_outside": 32,
+              "different_side": 0,
+              "left_outside": 32,
+              "requests": 60,
+              "right_outside": 32,
+              "same_side": 32,
+              "same_side_with_all": 32,
+              "same_side_with_vectors": 32,
+              "same_side_without_history": 32
+            },
+            "minute_27": {
+              "both_outside": 29,
+              "different_side": 0,
+              "left_outside": 29,
+              "requests": 60,
+              "right_outside": 29,
+              "same_side": 29,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 29,
+              "same_side_without_history": 29
+            },
+            "minute_28": {
+              "both_outside": 28,
+              "different_side": 0,
+              "left_outside": 28,
+              "requests": 60,
+              "right_outside": 28,
+              "same_side": 28,
+              "same_side_with_all": 27,
+              "same_side_with_vectors": 28,
+              "same_side_without_history": 28
+            },
+            "minute_29": {
+              "both_outside": 30,
+              "different_side": 0,
+              "left_outside": 30,
+              "requests": 60,
+              "right_outside": 30,
+              "same_side": 30,
+              "same_side_with_all": 30,
+              "same_side_with_vectors": 30,
+              "same_side_without_history": 30
+            },
+            "minute_30": {
+              "both_outside": 26,
+              "different_side": 0,
+              "left_outside": 26,
+              "requests": 60,
+              "right_outside": 26,
+              "same_side": 26,
+              "same_side_with_all": 26,
+              "same_side_with_vectors": 26,
+              "same_side_without_history": 26
+            },
+            "minute_31": {
+              "both_outside": 31,
+              "different_side": 0,
+              "left_outside": 31,
+              "requests": 60,
+              "right_outside": 31,
+              "same_side": 31,
+              "same_side_with_all": 31,
+              "same_side_with_vectors": 31,
+              "same_side_without_history": 31
+            },
+            "minute_32": {
+              "both_outside": 29,
+              "different_side": 0,
+              "left_outside": 29,
+              "requests": 60,
+              "right_outside": 29,
+              "same_side": 29,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 29,
+              "same_side_without_history": 29
+            },
+            "minute_33": {
+              "both_outside": 28,
+              "different_side": 0,
+              "left_outside": 28,
+              "requests": 60,
+              "right_outside": 28,
+              "same_side": 28,
+              "same_side_with_all": 28,
+              "same_side_with_vectors": 28,
+              "same_side_without_history": 28
+            },
+            "minute_34": {
+              "both_outside": 38,
+              "different_side": 0,
+              "left_outside": 38,
+              "requests": 60,
+              "right_outside": 38,
+              "same_side": 38,
+              "same_side_with_all": 38,
+              "same_side_with_vectors": 38,
+              "same_side_without_history": 38
+            },
+            "minute_35": {
+              "both_outside": 32,
+              "different_side": 0,
+              "left_outside": 32,
+              "requests": 60,
+              "right_outside": 32,
+              "same_side": 32,
+              "same_side_with_all": 32,
+              "same_side_with_vectors": 32,
+              "same_side_without_history": 32
+            },
+            "minute_36": {
+              "both_outside": 29,
+              "different_side": 0,
+              "left_outside": 29,
+              "requests": 60,
+              "right_outside": 29,
+              "same_side": 29,
+              "same_side_with_all": 29,
+              "same_side_with_vectors": 29,
+              "same_side_without_history": 29
+            },
+            "minute_37": {
+              "both_outside": 27,
+              "different_side": 0,
+              "left_outside": 27,
+              "requests": 60,
+              "right_outside": 27,
+              "same_side": 27,
+              "same_side_with_all": 27,
+              "same_side_with_vectors": 27,
+              "same_side_without_history": 27
+            },
+            "minute_38": {
+              "both_outside": 31,
+              "different_side": 0,
+              "left_outside": 31,
+              "requests": 60,
+              "right_outside": 31,
+              "same_side": 31,
+              "same_side_with_all": 30,
+              "same_side_with_vectors": 31,
+              "same_side_without_history": 31
+            },
+            "minute_39": {
+              "both_outside": 27,
+              "different_side": 0,
+              "left_outside": 27,
+              "requests": 60,
+              "right_outside": 27,
+              "same_side": 27,
+              "same_side_with_all": 27,
+              "same_side_with_vectors": 27,
+              "same_side_without_history": 27
+            },
+            "minute_40": {
+              "both_outside": 9,
+              "different_side": 0,
+              "left_outside": 9,
+              "requests": 60,
+              "right_outside": 9,
+              "same_side": 9,
+              "same_side_with_all": 9,
+              "same_side_with_vectors": 9,
+              "same_side_without_history": 9
+            },
+            "minute_41": {
+              "both_outside": 15,
+              "different_side": 0,
+              "left_outside": 15,
+              "requests": 60,
+              "right_outside": 15,
+              "same_side": 15,
+              "same_side_with_all": 15,
+              "same_side_with_vectors": 15,
+              "same_side_without_history": 15
+            },
+            "minute_42": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_43": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_44": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_45": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_46": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_47": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_48": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_49": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_50": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_51": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_52": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_53": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_54": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_55": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_56": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_57": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_58": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            },
+            "minute_59": {
+              "both_outside": 0,
+              "different_side": 0,
+              "left_outside": 0,
+              "requests": 60,
+              "right_outside": 0,
+              "same_side": 0,
+              "same_side_with_all": 0,
+              "same_side_with_vectors": 0,
+              "same_side_without_history": 0
+            }
+          },
+          "side": {
+            "1/1": 1018
+          },
+          "status": {
+            "ambiguous_price/ambiguous_price": 1,
+            "inside/inside": 764,
+            "no_trade/no_trade": 1,
+            "ok/ok": 1018,
+            "stale/stale": 1516
+          }
+        },
+        "with_all": 1014,
+        "with_vwap_and_volume": 1018
+      },
+      "strict_status": {
+        "ambiguous_price": 1,
+        "inside": 764,
+        "no_trade": 1,
+        "ok": 1018,
+        "stale": 1516
+      }
+    }
+  },
+  "rows_and_pages": {
+    "bars_pages": 16,
+    "bars_rows": 960,
+    "quotes_pages": 13,
+    "quotes_rows": 123558,
+    "trades_pages": 3,
+    "trades_rows": 24800
+  },
+  "session": "2026-12-15",
+  "source": "historical SIP only",
+  "strict_matches_task2": true,
+  "symbol": "BP"
+}

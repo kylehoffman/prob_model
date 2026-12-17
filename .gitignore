@@ -1,0 +1,18 @@
+# --- secrets ------------------------------------------------------------------
+# Alpaca credentials, read by task4/sources.py and task4/p6/reference.py.
+key.txt
+.env
+.env.*
+
+# --- environments & build junk ------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.log
+
+# --- bulky downloaded source data (~500MB, re-fetchable) ----------------------
+# SEC filings and fund-provider probes pulled by the task4 scripts.
+task4/data/
+task4/p8/data/

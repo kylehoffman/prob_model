@@ -1,0 +1,30 @@
+# Priority 6 · Full-universe reconstruction validation
+
+**Assignment for a separate agent · 2026-12-17 ET**  
+Prepare and freeze an independent membership test now. Execute it on the first genuine new Schwab universe refresh on or after December 18, 2026. Determine whether Alpha Vantage, SEC EDGAR and historical Alpaca SIP can reconstruct the scanner universe well enough to justify a larger historical study. This is a feasibility test. No deployment decision follows from one refresh.
+
+## Scope and coordination
+
+Work from the orbScanner root. Write new work under `prob_model/task4/p6/`, with reference caches and permitted local snapshots in its ignored `data/` directory. Verify ignore status. Preserve prior artifacts, scanner configuration, scheduled scans and the live cache. Task 2C belongs to another agent. Do not open a stream, authenticate to Schwab, trigger a scan or refresh, schedule jobs, modify shared credentials or compete with the live pilot for API quota.
+
+Read [Phase 0](PHASE_0.md), [Task 4 pilot](task4/REPORT.md), [three-source protocol](task4/THREE_SOURCE_RESULT.md), [72-board audit](task4/BOARD_COVERAGE.md), [foreign and fund evidence](task4/P4_P5.md) and [permissions](ALPACA_CHECK.md#support-update). Inspect [configuration](../config/default.yaml), scanner universe construction, provider filtering and screen logic. Reuse local .venv and existing task4 helpers where appropriate. Keep secrets out of code, logs, URLs in reports and version control. Use permitted read-only reference queries within provider limits. No paid services, bulk historical tape, model fitting, live trading or external communications.
+
+## Stage A · Start immediately
+
+1. Write `PLAN.md` before examining target membership, caps or scan results. Record ET time, code/config hashes, source versions, target selection rule, matching and exclusion rules, missingness treatment, comparisons, denominators, cost budget and how to judge feasibility. Freeze the plan with a checksum. If the target has already been inspected, disclose that and reserve the next unseen refresh for confirmation.
+2. Build a reproducible CLI with separate preparation, prediction and comparison steps. Test on prior data or synthetic fixtures. Include duplicates, ticker reuse, missing prices, same-day filings, stale counts, ADR ratios, splits, class-specific shares, funds, threshold equality and names outside the scanner. Show that altering the target cannot change predictions.
+3. December 11 is the known baseline refresh. December 18 is expected under the seven-day cadence. Verify actual built_at and consistency with the earliest genuine Schwab board before 09:20 ET. A new daily scan alone does not establish a refresh. Preserve a read-only snapshot and hash of the matching full universe and scan before rotation, keeping benchmark contents separate from estimation. If unavailable, finish preparation and return the exact pending command and prerequisite. Never force a refresh or pass off a stale board as fresh.
+
+## Stage B · Independent reconstruction
+
+- Start from the entire dated active listing roster. Include names absent from the scanner and later rejected names. Reconcile venue, instrument type and symbol punctuation using dated identities. Track duplicates, aliases, delistings and unresolved mappings. Never seed the prediction list from scanner membership or use archived scanner caps to make eligibility decisions.
+- Freeze the primary rule at the inclusive $10B scanner floor. Use the existing traded-class approach plus documented P4/P5 share and trust evidence. Require publication strictly before refresh, measurement age at most 180 calendar days, positive-volume raw SIP close two trading sessions earlier and compatible share units. Check event dates, splits, ADR ratios and issuer versus listed class. Do not apply the cap price lag to gap, ATR or RVOL. Keep weaker issued-share and N-PORT net-asset rules separate. If using a current identifier map for discovery, require dated confirmation or label the result diagnostic only.
+- Keep each listing in an explicit included, excluded or unknown state with a reason. If full reference retrieval exceeds the bounded pilot, report the unprocessed denominator and a reproducible continuation plan. Never extrapolate full precision from a sample. Lock predictions and hash them before joining the benchmark.
+
+## Stage C · Compare and return
+
+1. Compare independently predicted names against the full dated Schwab universe. Separately reconcile universe to scan rows, coarse survivors and final passes. Explain unmatched names, omissions, additions, overlapping symbols with ambiguous identities and unknowns. Report counts, precision, recall, denominators and coverage by security type. Separate unknowns from confirmed failures and show losses under abstention.
+2. Report absolute relative cap error at median and p95 for comparable pairs. Audit $8B–$12B names on either side where a value exists, including rejected securities. Show threshold flips and event-related discrepancies. Absence alone does not prove rejection for cap.
+3. Replay pinned coarse and fine screens where contemporaneous inputs exist. Count observed final passes lost. For predicted additions absent from the scan, quantify missing inputs and bound possible added candidates. Never report zero false additions merely because their morning quotes are absent. Separate scanner-input replay from independently reconstructed inputs.
+4. Record requests, cache hits, runtime, storage, quota bottlenecks, remaining identity work and a ten-year cost estimate with assumptions. Recommend proceed to another validation refresh, narrow scope, seek alternate reference data or hold. Do not tune on this refresh and report the tuned result as independent.
+5. Return `PLAN.md`, scripts, tests, permitted aggregate tables and `REPORT.md` under `prob_model/task4/p6/`. Include exact commands, hashes, limitations and next steps. If only Stage A is possible, mark the report pending and specify how to resume. Leave central spec changes to the director.

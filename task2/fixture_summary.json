@@ -1,0 +1,1234 @@
+{
+  "abs_edge_error_R": [
+    0.08333333333333333,
+    0.0
+  ],
+  "comparisons": {
+    "fixed": {
+      "crossings": {
+        "groups": {
+          "all": {
+            "live": 6,
+            "matched": 5,
+            "missed": 1,
+            "reference": 6,
+            "spurious": 1
+          },
+          "first": {
+            "live": 2,
+            "matched": 2,
+            "reference": 2
+          },
+          "later": {
+            "live": 4,
+            "matched": 3,
+            "missed": 1,
+            "reference": 4,
+            "spurious": 1
+          },
+          "minute_05": {
+            "live": 6,
+            "matched": 5,
+            "missed": 1,
+            "reference": 6,
+            "spurious": 1
+          }
+        },
+        "matched_live_receipt_lag_ms": {
+          "n": 5,
+          "p50": 120.0,
+          "p95": 120.0
+        },
+        "source_delta_ms": {
+          "n": 5,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "through_open_s": 3600.0
+      },
+      "genuine": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        },
+        "pairs": {
+          "abs_error": {},
+          "count_same_side": {},
+          "groups": {},
+          "side": {},
+          "status": {}
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        }
+      },
+      "grid": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 7,
+          "quote_age_s": {
+            "n": 7,
+            "p50": 1.0,
+            "p95": 1.7
+          },
+          "requests": 3300,
+          "status": {
+            "incomplete_or": 1,
+            "inside": 2,
+            "ok": 7,
+            "stale": 3290
+          }
+        },
+        "pairs": {
+          "abs_error": {
+            "age": {
+              "n": 5,
+              "p50": 0.12,
+              "p95": 0.26
+            },
+            "extension": {
+              "n": 5,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "opposite": {
+              "n": 5,
+              "p50": 0,
+              "p95": 0.0
+            },
+            "spread": {
+              "n": 5,
+              "p50": 0.0166667,
+              "p95": 0.0166667
+            },
+            "vwap": {
+              "n": 5,
+              "p50": 0.0009028,
+              "p95": 0.0009028
+            }
+          },
+          "count_same_side": {
+            "1/1": 1,
+            "1/2": 2,
+            "2/2": 1,
+            "3/4": 1
+          },
+          "groups": {
+            "all": {
+              "both_outside": 5,
+              "both_vectors": 5,
+              "different_count_same_side": 3,
+              "different_side": 0,
+              "live_unavailable": 3293,
+              "reference_unavailable": 3294,
+              "requests": 3300
+            },
+            "minute_05": {
+              "both_outside": 5,
+              "both_vectors": 5,
+              "different_count_same_side": 3,
+              "different_side": 0,
+              "live_unavailable": 53,
+              "reference_unavailable": 54,
+              "requests": 60
+            },
+            "reference_first": {
+              "both_outside": 1,
+              "both_vectors": 1,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 0,
+              "reference_unavailable": 0,
+              "requests": 1
+            },
+            "reference_later": {
+              "both_outside": 4,
+              "both_vectors": 4,
+              "different_count_same_side": 3,
+              "different_side": 0,
+              "live_unavailable": 1,
+              "reference_unavailable": 0,
+              "requests": 5
+            },
+            "reference_unavailable": {
+              "both_outside": 0,
+              "both_vectors": 0,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 3292,
+              "reference_unavailable": 3294,
+              "requests": 3294
+            }
+          },
+          "side": {
+            "-1/-1": 2,
+            "1/1": 3
+          },
+          "status": {
+            "incomplete_or/incomplete_or": 1,
+            "inside/inside": 1,
+            "inside/ok": 1,
+            "ok/inside": 1,
+            "ok/ok": 5,
+            "ok/stale": 1,
+            "stale/stale": 3290
+          }
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 6,
+          "quote_age_s": {
+            "n": 6,
+            "p50": 1.0,
+            "p95": 1.0
+          },
+          "requests": 3300,
+          "status": {
+            "incomplete_or": 1,
+            "inside": 2,
+            "ok": 6,
+            "stale": 3291
+          }
+        }
+      },
+      "path_flags": {}
+    },
+    "fixed_delay250ms": {
+      "crossings": {
+        "groups": {
+          "all": {
+            "live": 6,
+            "matched": 5,
+            "missed": 1,
+            "reference": 6,
+            "spurious": 1
+          },
+          "first": {
+            "live": 2,
+            "matched": 2,
+            "reference": 2
+          },
+          "later": {
+            "live": 4,
+            "matched": 3,
+            "missed": 1,
+            "reference": 4,
+            "spurious": 1
+          },
+          "minute_05": {
+            "live": 6,
+            "matched": 5,
+            "missed": 1,
+            "reference": 6,
+            "spurious": 1
+          }
+        },
+        "matched_live_receipt_lag_ms": {
+          "n": 5,
+          "p50": 120.0,
+          "p95": 120.0
+        },
+        "source_delta_ms": {
+          "n": 5,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "through_open_s": 3600.0
+      },
+      "genuine": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        },
+        "pairs": {
+          "abs_error": {},
+          "count_same_side": {},
+          "groups": {},
+          "side": {},
+          "status": {}
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        }
+      },
+      "grid": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 7,
+          "quote_age_s": {
+            "n": 7,
+            "p50": 1.0,
+            "p95": 1.7
+          },
+          "requests": 3300,
+          "status": {
+            "incomplete_or": 1,
+            "inside": 2,
+            "ok": 7,
+            "stale": 3290
+          }
+        },
+        "pairs": {
+          "abs_error": {
+            "age": {
+              "n": 6,
+              "p50": 0.13,
+              "p95": 0.51
+            },
+            "extension": {
+              "n": 6,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "opposite": {
+              "n": 6,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "spread": {
+              "n": 6,
+              "p50": 0.0166667,
+              "p95": 0.0166667
+            },
+            "vwap": {
+              "n": 6,
+              "p50": 0.0009028,
+              "p95": 0.0009028
+            }
+          },
+          "count_same_side": {
+            "1/1": 2,
+            "1/2": 2,
+            "2/2": 1,
+            "3/4": 1
+          },
+          "groups": {
+            "all": {
+              "both_outside": 6,
+              "both_vectors": 6,
+              "different_count_same_side": 3,
+              "different_side": 0,
+              "live_unavailable": 3293,
+              "reference_unavailable": 3294,
+              "requests": 3300
+            },
+            "minute_05": {
+              "both_outside": 6,
+              "both_vectors": 6,
+              "different_count_same_side": 3,
+              "different_side": 0,
+              "live_unavailable": 53,
+              "reference_unavailable": 54,
+              "requests": 60
+            },
+            "reference_first": {
+              "both_outside": 2,
+              "both_vectors": 2,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 0,
+              "reference_unavailable": 0,
+              "requests": 2
+            },
+            "reference_later": {
+              "both_outside": 4,
+              "both_vectors": 4,
+              "different_count_same_side": 3,
+              "different_side": 0,
+              "live_unavailable": 0,
+              "reference_unavailable": 0,
+              "requests": 4
+            },
+            "reference_unavailable": {
+              "both_outside": 0,
+              "both_vectors": 0,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 3293,
+              "reference_unavailable": 3294,
+              "requests": 3294
+            }
+          },
+          "side": {
+            "-1/-1": 3,
+            "1/1": 3
+          },
+          "status": {
+            "incomplete_or/incomplete_or": 1,
+            "inside/inside": 2,
+            "ok/ok": 6,
+            "ok/stale": 1,
+            "stale/stale": 3290
+          }
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 6,
+          "quote_age_s": {
+            "n": 6,
+            "p50": 1.0,
+            "p95": 1.0
+          },
+          "requests": 3300,
+          "status": {
+            "incomplete_or": 1,
+            "inside": 2,
+            "ok": 6,
+            "stale": 3291
+          }
+        }
+      },
+      "path_flags": {}
+    },
+    "fixed_sample1s": {
+      "crossings": {
+        "groups": {
+          "all": {
+            "live": 6,
+            "matched": 5,
+            "reference": 5,
+            "spurious": 1
+          },
+          "first": {
+            "live": 2,
+            "matched": 2,
+            "reference": 2
+          },
+          "later": {
+            "live": 4,
+            "matched": 3,
+            "reference": 3,
+            "spurious": 1
+          },
+          "minute_05": {
+            "live": 6,
+            "matched": 5,
+            "reference": 5,
+            "spurious": 1
+          }
+        },
+        "matched_live_receipt_lag_ms": {
+          "n": 5,
+          "p50": 120.0,
+          "p95": 120.0
+        },
+        "source_delta_ms": {
+          "n": 5,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "through_open_s": 3600.0
+      },
+      "genuine": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        },
+        "pairs": {
+          "abs_error": {},
+          "count_same_side": {},
+          "groups": {},
+          "side": {},
+          "status": {}
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        }
+      },
+      "grid": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 7,
+          "quote_age_s": {
+            "n": 7,
+            "p50": 1.0,
+            "p95": 1.7
+          },
+          "requests": 3300,
+          "status": {
+            "incomplete_or": 1,
+            "inside": 2,
+            "ok": 7,
+            "stale": 3290
+          }
+        },
+        "pairs": {
+          "abs_error": {
+            "age": {
+              "n": 5,
+              "p50": 0.78,
+              "p95": 0.78
+            },
+            "extension": {
+              "n": 5,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "opposite": {
+              "n": 5,
+              "p50": 0,
+              "p95": 0.0
+            },
+            "spread": {
+              "n": 5,
+              "p50": 0.0166667,
+              "p95": 0.0166667
+            },
+            "vwap": {
+              "n": 5,
+              "p50": 0.0009028,
+              "p95": 0.0009028
+            }
+          },
+          "count_same_side": {
+            "1/1": 3,
+            "2/2": 1,
+            "3/3": 1
+          },
+          "groups": {
+            "all": {
+              "both_outside": 5,
+              "both_vectors": 5,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 3293,
+              "reference_unavailable": 3294,
+              "requests": 3300
+            },
+            "minute_05": {
+              "both_outside": 5,
+              "both_vectors": 5,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 53,
+              "reference_unavailable": 54,
+              "requests": 60
+            },
+            "reference_first": {
+              "both_outside": 3,
+              "both_vectors": 3,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 0,
+              "reference_unavailable": 0,
+              "requests": 3
+            },
+            "reference_later": {
+              "both_outside": 2,
+              "both_vectors": 2,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 1,
+              "reference_unavailable": 0,
+              "requests": 3
+            },
+            "reference_unavailable": {
+              "both_outside": 0,
+              "both_vectors": 0,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 3292,
+              "reference_unavailable": 3294,
+              "requests": 3294
+            }
+          },
+          "side": {
+            "-1/-1": 2,
+            "1/1": 3
+          },
+          "status": {
+            "incomplete_or/incomplete_or": 1,
+            "inside/inside": 1,
+            "inside/ok": 1,
+            "ok/inside": 1,
+            "ok/ok": 5,
+            "ok/stale": 1,
+            "stale/stale": 3290
+          }
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 6,
+          "quote_age_s": {
+            "n": 6,
+            "p50": 1.0,
+            "p95": 1.0
+          },
+          "requests": 3300,
+          "status": {
+            "incomplete_or": 1,
+            "inside": 2,
+            "ok": 6,
+            "stale": 3291
+          }
+        }
+      },
+      "path_flags": {}
+    },
+    "native": {
+      "crossings": {
+        "groups": {
+          "all": {
+            "live": 6,
+            "matched": 5,
+            "reference": 5,
+            "spurious": 1
+          },
+          "first": {
+            "live": 2,
+            "matched": 2,
+            "reference": 2
+          },
+          "later": {
+            "live": 4,
+            "matched": 3,
+            "reference": 3,
+            "spurious": 1
+          },
+          "minute_05": {
+            "live": 6,
+            "matched": 5,
+            "reference": 5,
+            "spurious": 1
+          }
+        },
+        "matched_live_receipt_lag_ms": {
+          "n": 5,
+          "p50": 120.0,
+          "p95": 120.0
+        },
+        "source_delta_ms": {
+          "n": 5,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "through_open_s": 3600.0
+      },
+      "genuine": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        },
+        "pairs": {
+          "abs_error": {},
+          "count_same_side": {},
+          "groups": {},
+          "side": {},
+          "status": {}
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 0,
+          "quote_age_s": {
+            "n": 0
+          },
+          "requests": 0,
+          "status": {}
+        }
+      },
+      "grid": {
+        "live": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 7,
+          "quote_age_s": {
+            "n": 7,
+            "p50": 1.0,
+            "p95": 1.7
+          },
+          "requests": 3300,
+          "status": {
+            "incomplete_or": 1,
+            "inside": 2,
+            "ok": 7,
+            "stale": 3290
+          }
+        },
+        "pairs": {
+          "abs_error": {
+            "age": {
+              "n": 5,
+              "p50": 0.12,
+              "p95": 0.26
+            },
+            "extension": {
+              "n": 5,
+              "p50": 0.0833333,
+              "p95": 0.0833333
+            },
+            "opposite": {
+              "n": 5,
+              "p50": 0,
+              "p95": 0.0
+            },
+            "spread": {
+              "n": 5,
+              "p50": 0.0166667,
+              "p95": 0.0166667
+            },
+            "vwap": {
+              "n": 5,
+              "p50": 0.0009028,
+              "p95": 0.0009028
+            }
+          },
+          "count_same_side": {
+            "1/1": 3,
+            "2/2": 1,
+            "3/3": 1
+          },
+          "groups": {
+            "all": {
+              "both_outside": 5,
+              "both_vectors": 5,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 3293,
+              "reference_unavailable": 3294,
+              "requests": 3300
+            },
+            "minute_05": {
+              "both_outside": 5,
+              "both_vectors": 5,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 53,
+              "reference_unavailable": 54,
+              "requests": 60
+            },
+            "reference_first": {
+              "both_outside": 3,
+              "both_vectors": 3,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 0,
+              "reference_unavailable": 0,
+              "requests": 3
+            },
+            "reference_later": {
+              "both_outside": 2,
+              "both_vectors": 2,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 1,
+              "reference_unavailable": 0,
+              "requests": 3
+            },
+            "reference_unavailable": {
+              "both_outside": 0,
+              "both_vectors": 0,
+              "different_count_same_side": 0,
+              "different_side": 0,
+              "live_unavailable": 3292,
+              "reference_unavailable": 3294,
+              "requests": 3294
+            }
+          },
+          "side": {
+            "-1/-1": 2,
+            "1/1": 3
+          },
+          "status": {
+            "incomplete_or/no_trade": 1,
+            "inside/inside": 1,
+            "inside/ok": 1,
+            "ok/inside": 1,
+            "ok/ok": 5,
+            "ok/stale": 1,
+            "stale/stale": 3290
+          }
+        },
+        "reference": {
+          "missing_on_outside": {
+            "spread": 0,
+            "vector": 0,
+            "vwap": 0
+          },
+          "outside": 6,
+          "quote_age_s": {
+            "n": 6,
+            "p50": 1.0,
+            "p95": 1.0
+          },
+          "requests": 3300,
+          "status": {
+            "inside": 2,
+            "no_trade": 1,
+            "ok": 6,
+            "stale": 3291
+          }
+        }
+      },
+      "path_flags": {}
+    }
+  },
+  "live_stats": {},
+  "reference_stats": {},
+  "session": "2026-12-15",
+  "synthetic": true,
+  "ticker": "FIXTURE",
+  "trade_latency_control": {
+    "receipt_vs_source": {
+      "genuine": {
+        "abs_error": {},
+        "count_same_side": {},
+        "groups": {},
+        "side": {},
+        "status": {}
+      },
+      "grid": {
+        "abs_error": {
+          "age": {
+            "n": 6,
+            "p50": 0.12,
+            "p95": 0.12
+          },
+          "extension": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "opposite": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "spread": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "vwap": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          }
+        },
+        "count_same_side": {
+          "1/1": 3,
+          "2/2": 1,
+          "3/3": 2
+        },
+        "groups": {
+          "all": {
+            "both_outside": 6,
+            "both_vectors": 6,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "live_unavailable": 3293,
+            "reference_unavailable": 3293,
+            "requests": 3300
+          },
+          "minute_05": {
+            "both_outside": 6,
+            "both_vectors": 6,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "live_unavailable": 53,
+            "reference_unavailable": 53,
+            "requests": 60
+          },
+          "reference_first": {
+            "both_outside": 3,
+            "both_vectors": 3,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 3
+          },
+          "reference_later": {
+            "both_outside": 3,
+            "both_vectors": 3,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "live_unavailable": 1,
+            "reference_unavailable": 0,
+            "requests": 4
+          },
+          "reference_unavailable": {
+            "both_outside": 0,
+            "both_vectors": 0,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "live_unavailable": 3292,
+            "reference_unavailable": 3293,
+            "requests": 3293
+          }
+        },
+        "side": {
+          "-1/-1": 3,
+          "1/1": 3
+        },
+        "status": {
+          "incomplete_or/incomplete_or": 1,
+          "inside/inside": 1,
+          "inside/ok": 1,
+          "ok/inside": 1,
+          "ok/ok": 6,
+          "stale/stale": 3290
+        }
+      }
+    },
+    "source_vs_fixed_sip": {
+      "genuine": {
+        "abs_error": {},
+        "count_same_side": {},
+        "groups": {},
+        "side": {},
+        "status": {}
+      },
+      "grid": {
+        "abs_error": {
+          "age": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.38
+          },
+          "extension": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "opposite": {
+            "n": 6,
+            "p50": 0.0,
+            "p95": 0.0
+          },
+          "spread": {
+            "n": 6,
+            "p50": 0.0166667,
+            "p95": 0.0166667
+          },
+          "vwap": {
+            "n": 6,
+            "p50": 0.0009028,
+            "p95": 0.0009028
+          }
+        },
+        "count_same_side": {
+          "1/1": 1,
+          "1/2": 2,
+          "2/2": 1,
+          "2/3": 1,
+          "3/4": 1
+        },
+        "groups": {
+          "all": {
+            "both_outside": 6,
+            "both_vectors": 6,
+            "different_count_same_side": 4,
+            "different_side": 0,
+            "live_unavailable": 3293,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          },
+          "minute_05": {
+            "both_outside": 6,
+            "both_vectors": 6,
+            "different_count_same_side": 4,
+            "different_side": 0,
+            "live_unavailable": 53,
+            "reference_unavailable": 54,
+            "requests": 60
+          },
+          "reference_first": {
+            "both_outside": 1,
+            "both_vectors": 1,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 1
+          },
+          "reference_later": {
+            "both_outside": 5,
+            "both_vectors": 5,
+            "different_count_same_side": 4,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 5
+          },
+          "reference_unavailable": {
+            "both_outside": 0,
+            "both_vectors": 0,
+            "different_count_same_side": 0,
+            "different_side": 0,
+            "live_unavailable": 3293,
+            "reference_unavailable": 3294,
+            "requests": 3294
+          }
+        },
+        "side": {
+          "-1/-1": 2,
+          "1/1": 4
+        },
+        "status": {
+          "incomplete_or/incomplete_or": 1,
+          "inside/inside": 2,
+          "ok/ok": 6,
+          "ok/stale": 1,
+          "stale/stale": 3290
+        }
+      }
+    }
+  },
+  "volume": {
+    "0930": {
+      "abs_error": {
+        "n": 1,
+        "p50": 1000,
+        "p95": 1000
+      },
+      "abs_relative": {
+        "n": 1,
+        "p50": 0.5,
+        "p95": 0.5
+      },
+      "live_missing": 0,
+      "sip_missing": 0
+    },
+    "0931-34": {
+      "abs_error": {
+        "n": 4,
+        "p50": 1150.0,
+        "p95": 1285.0
+      },
+      "abs_relative": {
+        "n": 4,
+        "p50": 0.5,
+        "p95": 0.5
+      },
+      "live_missing": 0,
+      "sip_missing": 0
+    },
+    "0935-1028": {
+      "abs_error": {
+        "n": 54,
+        "p50": 1200.0,
+        "p95": 1400.0
+      },
+      "abs_relative": {
+        "n": 54,
+        "p50": 0.5,
+        "p95": 0.5
+      },
+      "live_missing": 0,
+      "sip_missing": 0
+    },
+    "OR_once": {
+      "change": {
+        "abs_error": {
+          "n": 1,
+          "p50": 0.1823216,
+          "p95": 0.1823216
+        },
+        "live": {
+          "n": 1,
+          "p50": -0.0953102,
+          "p95": -0.0953102
+        },
+        "live_missing": 0,
+        "sign_mismatch": 1,
+        "sip": {
+          "n": 1,
+          "p50": 0.0870114,
+          "p95": 0.0870114
+        },
+        "sip_missing": 0
+      },
+      "minute": {
+        "abs_error": {
+          "n": 1,
+          "p50": 0.4,
+          "p95": 0.4
+        },
+        "abs_relative": {
+          "n": 1,
+          "p50": 0.4,
+          "p95": 0.4
+        },
+        "live_missing": 0,
+        "sip_missing": 0
+      },
+      "minutes": 1,
+      "opening": {
+        "abs_error": {
+          "n": 1,
+          "p50": 0.08,
+          "p95": 0.08
+        },
+        "abs_relative": {
+          "n": 1,
+          "p50": 0.0714286,
+          "p95": 0.0714286
+        },
+        "live_missing": 0,
+        "sip_missing": 0
+      },
+      "raw": {
+        "abs_error": {
+          "n": 1,
+          "p50": 600,
+          "p95": 600
+        },
+        "abs_relative": {
+          "n": 1,
+          "p50": 0.3,
+          "p95": 0.3
+        },
+        "live_missing": 0,
+        "sip_missing": 0
+      }
+    },
+    "decision_minutes": {
+      "change": {
+        "abs_error": {
+          "n": 55,
+          "p50": 0.0,
+          "p95": 0.0602708
+        },
+        "live": {
+          "n": 55,
+          "p50": 0.0152675,
+          "p95": 0.0909718
+        },
+        "live_missing": 0,
+        "sign_mismatch": 2,
+        "sip": {
+          "n": 55,
+          "p50": 0.0152675,
+          "p95": 0.0909718
+        },
+        "sip_missing": 0
+      },
+      "minute": {
+        "abs_error": {
+          "n": 55,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "abs_relative": {
+          "n": 55,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "live_missing": 0,
+        "sip_missing": 0
+      },
+      "minutes": 55,
+      "raw": {
+        "abs_error": {
+          "n": 55,
+          "p50": 1200,
+          "p95": 1400.0
+        },
+        "abs_relative": {
+          "n": 55,
+          "p50": 0.5,
+          "p95": 0.5
+        },
+        "live_missing": 0,
+        "sip_missing": 0
+      }
+    }
+  }
+}
