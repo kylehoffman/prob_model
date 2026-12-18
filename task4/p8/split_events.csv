@@ -1,0 +1,6 @@
+symbol,ex_date,ratio,verified,source,source_url
+QLD,2025-11-20,2.0,True,SEC N-CSR Note (0001398344-26-013617),https://www.sec.gov/Archives/edgar/data/1174610/000139834426013617/primary-document.htm
+XLE,2025-12-04,2.0,True,SEC N-CSR Note 14 (0001193125-26-486045),https://www.sec.gov/Archives/edgar/data/1064641/000119312526486045/d148413dncsr.htm
+XLK,2025-12-04,2.0,True,SEC N-CSR Note 14 (0001193125-26-486045),https://www.sec.gov/Archives/edgar/data/1064641/000119312526486045/d148413dncsr.htm
+VGT,2026-04-21,8.0,True,SEC N-CSR Note 2 & Financial Highlights (0001104659-26-121066),https://www.sec.gov/Archives/edgar/data/52848/000110465926121066/tm2624997d7_ncsr.htm
+SOXX,2026-11-05,3.0,True,"SEC Form 497 (0001193125-26-430480, filed 2026-10-23)",https://www.sec.gov/Archives/edgar/data/1100663/000119312526430480/d156277d497.htm

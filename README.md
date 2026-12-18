@@ -1,15 +1,71 @@
 # ORB probability model
 
-**v0.3 · 2026-12-17 · Phase 0 active.** [Task 2B offline review](task2/DIRECTOR_2B.md) passed. The first paired morning is pending. The Stage 5 revision is drafted. No hotkey model is ready for deployment.
+**v0.3 · Phase 0 research · December 17, 2026**
 
-Read the [design](SPEC.md), [observation contract](CONTRACT.md), [validation gates](VALIDATION.md) and [project status](PHASE_0.md). The current design supports asking again at a later break without relying on an exact count of prior breaks.
+[Project status and next steps](PROJECT_STATUS.md) · [Specification](SPEC.md) · [Observation and label contract](CONTRACT.md) · [Validation gates](VALIDATION.md)
 
-## Evidence
+This project studies a hotkey for discretionary opening-range breakout trades. At the instant of a press, the proposed model estimates three probabilities for a fresh entry on a US equity scanner candidate.
 
-- [First review](reviews/01/zoom_out_report.md) of the [v0.2 snapshot](OPUS_EGM_01.md). [Original handoff](HANDOFF.md) for history.
-- [Task 1 · historical SIP](ALPACA_CHECK.md) and [acquisition alternatives](DATA_SOURCING.md).
-- [Task 2 · observation harness and historical diagnostics](task2/REPORT.md). Live pilot outstanding.
-- [Task 3 · archived signal test](task3/REPORT.md). Completed. No further bar-proxy tuning planned.
-- [Task 4 · three-source universe pilot](task4/THREE_SOURCE_RESULT.md). [72-board coverage audit](task4/BOARD_COVERAGE.md). [Foreign issuers and funds](task4/P4_P5.md). Recorded boards remain authoritative.
+| Output, in order | Meaning before 10:30 ET |
+|---|---|
+| Target | Price touches +1.5R first |
+| Stop | Price touches −1R first |
+| Unresolved | Neither barrier is touched and observation is complete |
 
-Keep the current Opus review paused. After the live pilot and rights disposition, update v0.3 with evidence and issue a new self-contained Stage 5 snapshot. Preserve the original report and snapshot. Move to Stage 6 only after blocker resolution.
+The five-minute opening range ends at 09:35 ET. A fresh trade at or above the high implies long, and one at or below the low implies short. Each eligible press starts its own bracket, even after a skipped breakout. One R is 15% of the scanner’s original ATR14 per share. Account size and position sizing stay outside the model.
+
+**Current capability.** The repository contains observation, replay and feasibility tools. The paired live pilot is pending. There is no trained hotkey predictor, live probability display or order submission. CatBoost MultiClass with independently evaluated temperature scaling is the proposed candidate.
+
+## What the evidence supports
+
+- **Predictive value remains open.** In the [minute-close study](task3/REPORT.md), about 91% of the improvement over a time-and-side prior came from predicting expiry. Target-versus-stop discrimination remains unproven.
+- **Keep recorded boards.** [Historical reconstruction](task4/P4_P5.md) provisionally recovered 711 of 886 known candidate-days. This cannot measure erroneous additions. The [ETF study](task4/p8/REPORT.md) used a different price source and remains a separate comparison.
+- **Measure before scaling.** The [power study](priority10/REPORT.md) found that only the optimistic simulated press scenario met its proposed budget. Real press rates remain unknown. The [preregistration](priority10/PREREGISTRATION.md) is a draft.
+
+## Repository guide
+
+| Area | Start here |
+|---|---|
+| Decisions and review history | [Phase 0](PHASE_0.md) · [Stage 5 review](reviews/01/zoom_out_report.md) · [Earlier v0.2 proposal](OPUS_EGM_01.md) |
+| Market data and permitted use | [Alpaca support record](ALPACA_CHECK.md#support-update) · [Sourcing](DATA_SOURCING.md) |
+| Feed comparison | [Task 2B review](task2/DIRECTOR_2B.md) · [First live morning instructions](TASK_2C_FIRST_MORNING.md) |
+| Universe reconstruction | [72 boards](task4/BOARD_COVERAGE.md) · [Frozen prospective pilot](task4/p6/PLAN.md) · [Sampling limits](task4/P6_DIRECTOR_REVIEW.md) |
+| Reference data | [Provider comparison](task4/p7/REPORT.md) · [ETF coverage](task4/p8/coverage.csv) |
+| Local storage prototype | [Architecture](task4/p9/DESIGN.md) · [Schema](task4/p9/SCHEMA.md) · [Cost scenarios](task4/p9/COSTS.md) |
+| Statistical planning | [Calculator](priority10/power.py) · [Synthetic scenarios](priority10/scenarios.csv) · [Decision rules](VALIDATION.md) |
+
+## Run offline
+
+The statistical tests run from this repository root with Python and NumPy. The recorded environment used Python 3.13.5 and NumPy 2.5.1. These tests need no broker account.
+
+```sh
+python3 -B -m unittest discover -s priority10 -v
+```
+
+To regenerate the 30 planning rows, run `python3 -B priority10/power.py`. This overwrites `priority10/scenarios.csv`. The simulation uses synthetic data only.
+
+### Scanner integration
+
+This is a separate Git repository. The integrated tools expect this checkout at `orbScanner/prob_model/`, with the [parent scanner](https://github.com/kylehoffman/orbScanner/tree/3782878a3205b5bbac25071097c2b749a280885a)’s `src/orb_scanner`, configuration and Python environment available. Use the parent project's environment setup. Run these commands from **the parent orbScanner directory**. Separate test processes avoid collisions between similarly named modules.
+
+```sh
+.venv/bin/python -B -m pytest -q -p no:cacheprovider prob_model/task2
+.venv/bin/python -B -m pytest -q -p no:cacheprovider prob_model/task3
+for suite in task4/p6 task4/p9 priority10; do
+  .venv/bin/python -B -m unittest discover -s "prob_model/$suite" || exit 1
+done
+```
+
+The following checks also require local fixtures. The scanner archives, SEC and Alpha Vantage caches, and sponsor downloads are outside a fresh checkout. Missing files mean the corresponding check is unavailable. Preserve the original vintages when reproducing a study.
+
+```sh
+.venv/bin/python -B -m unittest discover -s prob_model/task4
+.venv/bin/python -B -m unittest discover -s prob_model/task4/p8
+for manifest in PLAN SOURCES CODE; do
+  shasum -a 256 -c "prob_model/task4/p6/$manifest.sha256" || exit 1
+done
+```
+
+## Data handling
+
+Keep credentials, local provider responses and prospective benchmark captures out of Git. Approved offline checks do not require live authentication. Use the separate [observation runbook](TASK_2C_FIRST_MORNING.md) for a live session and the [Priority 6 resume instructions](task4/p6/REPORT.md) for benchmark capture. Preserve the sealed pilot, respect source-specific retention limits and keep results private.

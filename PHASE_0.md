@@ -6,7 +6,7 @@ Opened 2026-12-16 after [Stage 5](reviews/01/zoom_out_report.md). The [v0.2 snap
 
 | Task | Decision |
 |---|---|
-| [1 · SIP](ALPACA_CHECK.md) | Technical sample passed. [Basic research scope confirmed](ALPACA_CHECK.md#support-update). Cross-broker use remains open. Keep bulk work on hold. |
+| [1 · SIP](ALPACA_CHECK.md) | Technical sample passed. [Basic intended use confirmed by Kyle](ALPACA_CHECK.md#support-update), including private inference for manual Schwab trades. Keep bulk work on hold pending evidence. |
 | [2 · Observation](task2/REPORT.md) | [Task 2B offline accepted](task2/DIRECTOR_2B.md). 0/5 live mornings, no genuine keydowns. Astra returns the first paired morning before repeating. |
 | [3 · Archived signal](task3/REPORT.md) | Complete. Expiry improved. No demonstrated target-vs-stop improvement. Stop bar-proxy optimization. |
 | [4 · Universe](task4/THREE_SOURCE_RESULT.md) | [72-board audit](task4/BOARD_COVERAGE.md) loses 372/886 under the pilot rule or 248/886 with a traded-class check. [P4 and P5](task4/P4_P5.md) reduce estimated loss to 175/886. Keep recorded boards. Test fresh full membership next. |
@@ -14,6 +14,14 @@ Opened 2026-12-16 after [Stage 5](reviews/01/zoom_out_report.md). The [v0.2 snap
 | 6 · Review | Hold Stage 6. Rerun Stage 5 after incorporating remaining evidence. |
 
 **Stage 5 resolution.** Z1 stays open. Z2–Z4 and C2 now have a decision criterion, preliminary study and scanner reuse plan. Z5–Z7 and Z10 are addressed by sequencing and a smaller design. Keep coarse replay for scanner fidelity (Z8), and check VWAP against the session convention (Z9). Adopt C1's shared engine. Defer C3–C5's extra infrastructure, temperature transfer and propensity weighting. Measure actual presses separately.
+
+## Parallel feasibility work · December 17
+
+- [Priority 6](task4/P6_DIRECTOR_REVIEW.md) awaits the first genuine refresh. Preserve the sealed protocol.
+- [Priority 7](task4/p7/REPORT.md) complete. Keep archived boards. Review [Sharadar questions](task4/p7/PILOT.md#draft-questions--unsent) before considering a stock-only pilot. No purchase.
+- [Priority 8](task4/p8/REPORT.md) complete. Fresh SEC class counts covered 8/27 traditional ETF candidate-days using cached Schwab prices. Keep this separate from the SIP estimate pending matched verification.
+- [Priority 9](task4/p9/DESIGN.md) design and prototype received. All 11 offline tests passed independently. The [Alpaca update](ALPACA_CHECK.md#support-update) supersedes the earlier intended-use hold. Next offline task is a read-only historical window planner. Measure three boards only after Gate A.
+- [Priority 10](priority10/REPORT.md) planning complete. Keep the [preregistration](priority10/PREREGISTRATION.md) in draft. Only the optimistic synthetic press scenario fit the proposed budget. Obtain observation evidence before locking eligibility, support requirements or statistical thresholds.
 
 ## Original scope and owners
 

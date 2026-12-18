@@ -16,3 +16,8 @@ __pycache__/
 # SEC filings and fund-provider probes pulled by the task4 scripts.
 task4/data/
 task4/p8/data/
+
+# Local prospective captures and provider caches. Keep the existing rehearsal fixture.
+task4/p6/data/benchmark/
+task4/p6/data/reference/
+task4/p6/data/comparison/

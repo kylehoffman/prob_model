@@ -1,0 +1,908 @@
+{
+  "generated_utc": "2026-12-17T21:22:04Z",
+  "repo_commit": "3782878a3205b5bbac25071097c2b749a280885a",
+  "retrieval_dates": [
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "pinned_inputs": [
+    {
+      "path": "config/default.yaml",
+      "size_bytes": 5887,
+      "sha256": "e10bb08a974133426a0fce500118e0117714604ca49325087817cafa63afc0f8"
+    },
+    {
+      "path": "src/orb_scanner/mcal.py",
+      "size_bytes": 4303,
+      "sha256": "21e6d33410dc840ffa234e0bc8e87d99e02d0155d0491079af973d5f1b803097"
+    },
+    {
+      "path": "src/orb_scanner/providers/schwab.py",
+      "size_bytes": 11928,
+      "sha256": "6be23ef2516bd61e4b2929ba09bfcf4d2770d8f61363592dd8b5eb2e6353ee18"
+    },
+    {
+      "path": "prob_model/task4/boards.py",
+      "size_bytes": 2425,
+      "sha256": "fee878bfaeb45ac9ee745eb263aa9ad719a9afaee447e8cdb76b4548e16b32ce"
+    },
+    {
+      "path": "prob_model/task4/fund_series.py",
+      "size_bytes": 2008,
+      "sha256": "1d9833e4d69f57d05b1f9713ff75bc62fbb09009511e5cd91afac28d38b9629b"
+    },
+    {
+      "path": "prob_model/task4/coverage45.py",
+      "size_bytes": 4724,
+      "sha256": "8044fb3cf77025ab92f1a0275c9a016d0bea5c3652969de54f64c5585e41e675"
+    },
+    {
+      "path": "prob_model/task4/coverage72.py",
+      "size_bytes": 6138,
+      "sha256": "9535f870cd4da7fc9f4dc05fe847fc61799213083488fb54960479eb97de14c8"
+    },
+    {
+      "path": "prob_model/task4/filing_sources.csv",
+      "size_bytes": 14781,
+      "sha256": "bed3dc5661c735afd1adbbe6bbc22cb6942aeac26a081a5c221a1d4869a8a9a5"
+    },
+    {
+      "path": "prob_model/task4/incremental_coverage.csv",
+      "size_bytes": 1536,
+      "sha256": "f4ea30ea35838c400204a370232450bdc51af8d5b20eb6a6bf24e4c3d7eb52eb"
+    },
+    {
+      "path": "prob_model/task4/unit_evidence.csv",
+      "size_bytes": 1908,
+      "sha256": "31e3a4b4ee00bd8566c157f232ac3c6b99cf56fdf6fcd632bdff46a742b8f761"
+    },
+    {
+      "path": "prob_model/task4/p6_capacity.py",
+      "size_bytes": 1265,
+      "sha256": "1d498ab44f07a58cfe0d1dedcab8a20db5cbdce847639132b4bf152265e7ab5b"
+    },
+    {
+      "path": "prob_model/task4/p6/data/rehearsal/universe_schwab_c76989a6.parquet",
+      "size_bytes": 50508,
+      "sha256": "1c8c346f22d5a4be704161ec04ac9c0dcb404123542b871ea0370da5053adaa3"
+    },
+    {
+      "path": "prob_model/task4/p6/data/rehearsal/scan_20261211_0852.csv",
+      "size_bytes": 166387,
+      "sha256": "c4a700affc6dbc4c2b88dca6e722048659714254dceda1f006dd726cab30b8a9"
+    }
+  ],
+  "sponsor_and_terms_fixtures": [
+    {
+      "path": "prob_model/task4/p8/data/inv_holdings.json",
+      "size_bytes": 41190,
+      "sha256": "858d3a5f00b1be2990d94c653b7da8bc64114183f9453b336cce252dce65b359",
+      "retrieved_utc": "2026-12-17T20:09:59Z",
+      "source_url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/holdings/fund?idType=cusip&productType=ETF&asOfDate=20261104",
+      "kind": "sponsor_snapshot_probe",
+      "ticker": "QQQM"
+    },
+    {
+      "path": "prob_model/task4/p8/data/invesco_navs_cache.txt",
+      "size_bytes": 106170,
+      "sha256": "5ad4fe98dae7087aba54338650ac84d22143f53c64671d48432deec2b30699ae",
+      "retrieved_utc": "2026-12-17T20:09:16Z",
+      "source_url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/navs?idType=cusip&productType=ETF",
+      "kind": "sponsor_historical_nav",
+      "ticker": "QQQM"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ishares_asof_csv.txt",
+      "size_bytes": 50000,
+      "sha256": "f1e3f62614627a7da8b886969cad7f82b14e1dd225045d75f080a7b45dd6c69f",
+      "retrieved_utc": "2026-12-17T20:09:13Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ishares_asof_nov4.txt",
+      "size_bytes": 50000,
+      "sha256": "335f9ea4a49343a15dab4bce5569db288f62db5d64be3e7aab6c94d5687149f9",
+      "retrieved_utc": "2026-12-17T20:09:14Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ishares_latest_csv.txt",
+      "size_bytes": 11031,
+      "sha256": "174e64aab5e239c787645fae84098251649ece1df2e448a154e7d409a2620afc",
+      "retrieved_utc": "2026-12-17T20:09:13Z",
+      "source_url": "https://www.ishares.com/us/products/239705/ishares-semiconductor-etf/1467271812596.ajax?fileType=csv",
+      "kind": "sponsor_snapshot_probe",
+      "ticker": "SOXX"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ishares_soxx_holdings_20261007.json",
+      "size_bytes": 37852,
+      "sha256": "31639348a5da77b30f86257819b1c1971a2d6d31ff169f8769e9c1f19268a574",
+      "retrieved_utc": "2026-12-17T20:48:22Z",
+      "source_url": "https://www.ishares.com/us/products/239705/ishares-semiconductor-etf/1521942788811.ajax?fileType=json&asOfDate=20261007",
+      "kind": "sponsor_snapshot_probe",
+      "ticker": "SOXX"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ishares_xls.txt",
+      "size_bytes": 50000,
+      "sha256": "0bcc2fbce0078dd07b0d3df6023a7449b00bccaa8c16beb9133e20e8102c2ecd",
+      "retrieved_utc": "2026-12-17T20:09:14Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_invesco_qqqm.html",
+      "size_bytes": 597019,
+      "sha256": "6fa5c4f7d532518512c035cf918a16344574c8fc3fe743bcecf548006cf5b4ea",
+      "retrieved_utc": "2026-12-17T20:07:10Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_ishares_soxx.html",
+      "size_bytes": 1910535,
+      "sha256": "6fc141d181b7d5ddf255f62ff36e6dafea387ba54beb948f92279d2155253758",
+      "retrieved_utc": "2026-12-17T20:07:06Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_proshares_qld.html",
+      "size_bytes": 337481,
+      "sha256": "c129b81de322c8086b7b8cd84ac6f8af0083048a4bd6ca072b5408bfa86abc29",
+      "retrieved_utc": "2026-12-17T20:07:09Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_proshares_qld_nav.csv",
+      "size_bytes": 461295,
+      "sha256": "61beabfcb3b6b5c0a27ff5105ea59c481ffa175e2f77ecbd651505d7ab83548f",
+      "retrieved_utc": "2026-12-17T20:07:48Z",
+      "source_url": "https://accounts.profunds.com/etfdata/ByFund/QLD-historical_nav.csv",
+      "kind": "sponsor_daily_shares",
+      "ticker": "QLD"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_ssga_xbi.xlsx",
+      "size_bytes": 251951,
+      "sha256": "1ce1e2ad0ab567d67fa87c0e4a426a169c1eb9efb9b8116d27e07be6cc9c0a14",
+      "retrieved_utc": "2026-12-17T20:06:59Z",
+      "source_url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xbi.xlsx",
+      "kind": "sponsor_daily_shares",
+      "ticker": "XBI",
+      "notes": "Last-Modified header Thu, 17 Dec 2026 06:31:29 GMT; xlsx docProps/core.xml inspected dynamically.",
+      "xlsx_core_modified": "2026-11-02T03:20:06Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_ssga_xle.xlsx",
+      "size_bytes": 273100,
+      "sha256": "d27a9377a0ead87b864c7e7811882c2c71cd39cbc4f56ada02b70b1029a262bc",
+      "retrieved_utc": "2026-12-17T20:10:54Z",
+      "source_url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xle.xlsx",
+      "kind": "sponsor_daily_shares",
+      "ticker": "XLE",
+      "xlsx_core_modified": "2026-11-02T03:20:06Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_ssga_xlf.xlsx",
+      "size_bytes": 272477,
+      "sha256": "c8d67c4e5590abe3d9f5ff6a4d1abea47c6e164d2d2b618f51150a0bafdd0794",
+      "retrieved_utc": "2026-12-17T20:10:54Z",
+      "source_url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xlf.xlsx",
+      "kind": "sponsor_daily_shares",
+      "ticker": "XLF",
+      "xlsx_core_modified": "2026-11-02T03:20:06Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_ssga_xlk.xlsx",
+      "size_bytes": 270527,
+      "sha256": "b172162418f027470957f05422310a0447e6f63ffe930c63c78b6c729c282224",
+      "retrieved_utc": "2026-12-17T20:10:55Z",
+      "source_url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xlk.xlsx",
+      "kind": "sponsor_daily_shares",
+      "ticker": "XLK",
+      "xlsx_core_modified": "2026-11-02T03:20:06Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_ssga_xlp.xlsx",
+      "size_bytes": 267845,
+      "sha256": "690571e43e2888ccee4ca960765af9b523917d5ff52bd9079f4057d721a978f3",
+      "retrieved_utc": "2026-12-17T20:10:55Z",
+      "source_url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xlp.xlsx",
+      "kind": "sponsor_daily_shares",
+      "ticker": "XLP",
+      "xlsx_core_modified": "2026-11-02T03:20:06Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_vaneck_gdx.html",
+      "size_bytes": 293506,
+      "sha256": "e0581563c346ad466cafd5a3075d4c7de5dfbbe4e77348f102c2dc84dce2a1f2",
+      "retrieved_utc": "2026-12-17T20:08:27Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_vaneck_gdx_perf.html",
+      "size_bytes": 293506,
+      "sha256": "8f425fc4eac94dff57be0e1482d059b614df7b07e30a967ce8ef24c591e9b2da",
+      "retrieved_utc": "2026-12-17T20:08:29Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_vaneck_smh.html",
+      "size_bytes": 289642,
+      "sha256": "e40aba1de01f9fd6f8d59e91e1446246ad3b857f81853efb4b34a72295855d57",
+      "retrieved_utc": "2026-12-17T20:08:28Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/probe_vanguard_vgt.html",
+      "size_bytes": 223410,
+      "sha256": "c1feb645f14ed7a0046ca3dbc6ce3dd9b4c2fb2958553854255e342f74be491e",
+      "retrieved_utc": "2026-12-17T20:07:11Z",
+      "source_url": "https://investor.vanguard.com/investment-products/etfs/profile/vgt",
+      "kind": "sponsor_snapshot_probe",
+      "ticker": "VGT"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_blk_terms.txt",
+      "size_bytes": 53660,
+      "sha256": "78ae4e8297d935bdb82974fc53c8e346ffe590afc1380457eeec1ed1d74ac20a",
+      "retrieved_utc": "2026-12-17T20:14:14Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_invesco_robots.txt",
+      "size_bytes": 4665,
+      "sha256": "d06a22a8f887a5495db71f7b31429942493f8d46f044f471bb4c3e79ec76907a",
+      "retrieved_utc": "2026-12-17T20:13:07Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_invesco_terms.txt",
+      "size_bytes": 463904,
+      "sha256": "cacfe7755e7f53a5e4482e6c545599351a862dfacab89ec4c1be5a9477c9d975",
+      "retrieved_utc": "2026-12-17T20:14:15Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_ishares_robots.txt",
+      "size_bytes": 920,
+      "sha256": "3575e1663425479033f1a53e85e37bdc929eb1aa9ae1bcae191244e672eb4e8d",
+      "retrieved_utc": "2026-12-17T20:13:07Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_proshares_robots.txt",
+      "size_bytes": 612,
+      "sha256": "e1514475722d6d8e97b888ef93e3a8ab61f80e9606ef4f681563a76f20408348",
+      "retrieved_utc": "2026-12-17T20:13:07Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_proshares_terms.txt",
+      "size_bytes": 229824,
+      "sha256": "fb4a71bad547e7a12d075cb853912ec9d537f1736bd77e50e81e35b3cd86db71",
+      "retrieved_utc": "2026-12-17T20:14:14Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_ssga_robots.txt",
+      "size_bytes": 3348,
+      "sha256": "91f7592a84f82fd8a95206ac467e037ac001b2c9473cf94c1c6a859d54ea32b4",
+      "retrieved_utc": "2026-12-17T20:13:05Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_ssga_terms.txt",
+      "size_bytes": 132765,
+      "sha256": "b40d2a6ba4ad28df3132a9f7a0a703964e3a51953e55c157e7802a5ad8a68445",
+      "retrieved_utc": "2026-12-17T20:13:06Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_ssga_terms2.txt",
+      "size_bytes": 87899,
+      "sha256": "7f1321ff0d8151bae7b0cfada7c81a72cc878943a7d6b2233cd4be964a001d76",
+      "retrieved_utc": "2026-12-17T20:14:17Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_vaneck_robots.txt",
+      "size_bytes": 3715,
+      "sha256": "8caaab34ff091754eed06447cf75331444664d25d2ff4d78306622db003de316",
+      "retrieved_utc": "2026-12-17T20:14:15Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/terms_vanguard_robots.txt",
+      "size_bytes": 124,
+      "sha256": "c032a206ec5affdea84aab3ecebb062fcb0052d872b9321f2e8751d86f964a08",
+      "retrieved_utc": "2026-12-17T20:13:08Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ve_gdx_dataset.bin",
+      "size_bytes": 89285,
+      "sha256": "543d4ba6c0294d02d8671706b5b0b821d5a683692c41720a48fc5cc9065855d4",
+      "retrieved_utc": "2026-12-17T20:10:10Z",
+      "source_url": "https://www.vaneck.com/Main/FundDatasetBlock/Get?ticker=GDX",
+      "kind": "sponsor_snapshot_probe",
+      "ticker": "GDX"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ve_gdx_holdings.bin",
+      "size_bytes": 8511,
+      "sha256": "d6ac125ef9e8f967d1599a83c0dd1925ec28e10f9526898b4b6c9cb651090e55",
+      "retrieved_utc": "2026-12-17T20:10:12Z",
+      "source_url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/holdings/gdx.xlsx",
+      "kind": "sponsor_snapshot_probe",
+      "ticker": "GDX"
+    },
+    {
+      "path": "prob_model/task4/p8/data/ve_smh_holdings.bin",
+      "size_bytes": 5433,
+      "sha256": "aea6b37105a7f594f27c556b7bea86fda010efa274492e2f12def74c938230e2",
+      "retrieved_utc": "2026-12-17T20:10:12Z",
+      "source_url": "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/holdings/smh.xlsx",
+      "kind": "sponsor_snapshot_probe",
+      "ticker": "SMH"
+    }
+  ],
+  "sec_probe_fixtures": [
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/facts_BAI_1761055.json",
+      "size_bytes": 47,
+      "sha256": "f0f37f4a022e21e17f352bd6902c3172bd940d8d9d646c28341e4d8d54565a11",
+      "retrieved_utc": "2026-12-17T20:06:22Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/facts_GDX_1137360.json",
+      "size_bytes": 47,
+      "sha256": "fa1d5e70a060d5f753d124f332d5cfeda24275752b5346472125ddb8e7e1dffa",
+      "retrieved_utc": "2026-12-17T20:06:21Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/facts_VGT_52848.json",
+      "size_bytes": 47,
+      "sha256": "5bdc0f6c462b454ec17288df3c890cde0102d7f34aa5dce157175980b884402f",
+      "retrieved_utc": "2026-12-17T20:06:20Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/facts_XBI_1064642.json",
+      "size_bytes": 47,
+      "sha256": "1998f698965482f22c13f7064d73ed40503ddf8d48fc5c5ec54587056da433aa",
+      "retrieved_utc": "2026-12-17T20:06:20Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_GDX_000141036826069245.xml",
+      "size_bytes": 436607,
+      "sha256": "67134f41722fffdf693b8e3d5a22f30d59939e13b25f6d1c12c845c72a026e69",
+      "retrieved_utc": "2026-12-17T20:06:26Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_GDX_000141036826128395.xml",
+      "size_bytes": 1451349,
+      "sha256": "e61e74f8383ac38e582677146da3905678762be5982570555a40b11cc11a3a9c",
+      "retrieved_utc": "2026-12-17T20:06:25Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_SOXX_000100472626009550.xml",
+      "size_bytes": 2450634,
+      "sha256": "c19a281cbb76a3b0ab86a8a01c74f13cf74d7717387ed8e12e49828f5bb0292c",
+      "retrieved_utc": "2026-12-17T20:06:32Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_SOXX_000100472626010687.xml",
+      "size_bytes": 1765990,
+      "sha256": "894ab203aa3fcb9dce521d233740674db936ba94b4991f092b14c0b8fb8dd14f",
+      "retrieved_utc": "2026-12-17T20:06:31Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_VGT_000005284826001222.xml",
+      "size_bytes": 1460469,
+      "sha256": "bb8dcbcc7faf2425642802d43f917cfbb317d0a454b6819d0ad12b601f7c3e96",
+      "retrieved_utc": "2026-12-17T20:06:24Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_VGT_000005284826001303.xml",
+      "size_bytes": 153161,
+      "sha256": "bc8868726f387fbba80510288d06e7ba04f3450de2d67bfa9009f797123254ca",
+      "retrieved_utc": "2026-12-17T20:06:23Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_XBI_000141036826040180.xml",
+      "size_bytes": 2600014,
+      "sha256": "5e31bfec26b2727f4d32bb633af1dd7bdc61ba91c54881b1cc764feee92abe92",
+      "retrieved_utc": "2026-12-17T20:06:28Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_XBI_000141036826091247.xml",
+      "size_bytes": 2442908,
+      "sha256": "60788de5ba89d601dbf13b0634e5bcfc2a8b94302c05e22c57942aac6d6184af",
+      "retrieved_utc": "2026-12-17T20:06:27Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_XLE_000141036826023640.xml",
+      "size_bytes": 335874,
+      "sha256": "f9642cd8846a61e6a7aa4fe3810044385b76afdfa13c287a8748daab4cc66179",
+      "retrieved_utc": "2026-12-17T20:06:30Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncen_XLE_000141036826129002.xml",
+      "size_bytes": 359954,
+      "sha256": "1334658795060f4041ca638a0c04a86674b92b84ce56a989030e9f4a6cf83518",
+      "retrieved_utc": "2026-12-17T20:06:29Z"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_BAI_000119312526293862.htm",
+      "size_bytes": 14311574,
+      "sha256": "97c6723c183195bd77114de82137a942761ae83823a4042fd74a7fa8679955e7",
+      "retrieved_utc": "2026-12-17T20:49:49Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1761055/000119312526293862/d107604dncsr.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_EEM_000093066726000011.htm",
+      "size_bytes": 107601977,
+      "sha256": "b55bd5a6c113fef45269edb6654258a035997dc1486166f2aeac5162c7f0342f",
+      "retrieved_utc": "2026-12-17T20:56:26Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/930667/000093066726000011/primary-document.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_EWZ_20260228.htm",
+      "size_bytes": 21188225,
+      "sha256": "7962c7275f25407db70f72bb69b59a5dd06198a4432044739027e0b5ed036409",
+      "retrieved_utc": "2026-12-17T20:59:56Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/930667/000119312526205600/d948967dncsrs.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_GDX_20251231.htm",
+      "size_bytes": 24727519,
+      "sha256": "e20fa70924c66ea36aef3f8e43882a9e15c2c546ecaad1cea97c2efcab34ad69",
+      "retrieved_utc": "2026-12-17T20:59:44Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1137360/000093041326000713/c115545_ncsr-ixbrl.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_GDX_20260630.htm",
+      "size_bytes": 9851862,
+      "sha256": "d4b96950b1c0a2083a7baa0408e4f37a65c9550460ec17db3fce983ce3ec05ff",
+      "retrieved_utc": "2026-12-17T20:09:29Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1137360/000093041326002842/c117293_ncsrs-ixbrl.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_QLD_000139834426013617.htm",
+      "size_bytes": 98540549,
+      "sha256": "a86cb95296a5c69c6725527312087d6095e1dcd6d73db27c91797b54d8e7efd4",
+      "retrieved_utc": "2026-12-17T20:50:34Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1174610/000139834426013617/primary-document.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_QQQM_20260228.htm",
+      "size_bytes": 83503992,
+      "sha256": "22fd6f3ebb59f33172ee58ffc5b6caadb75255dd288bbae1ca23de97a302f658",
+      "retrieved_utc": "2026-12-17T21:08:43Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526203110/8dea5369a8fe9f7.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_QQQM_20260831.htm",
+      "size_bytes": 98026928,
+      "sha256": "5529792ecb3d01595619cfc39b9ee5d520578eedd348bef0e890a9255080a98e",
+      "retrieved_utc": "2026-12-17T21:07:39Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526450665/8df3b65fb4e0d1a.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_SMH_20260331.htm",
+      "size_bytes": 5786887,
+      "sha256": "542bc22897ec4d908e8e2a6d0d7cd7b1f5aaa6fec6695927f1235be433028b8c",
+      "retrieved_utc": "2026-12-17T20:59:37Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1137360/000093041326001812/c116453_ncsrs-ixbrl.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_SOXL_000113322826010092.htm",
+      "size_bytes": 45757281,
+      "sha256": "81f87129045707cebdfb172c891ab8fa96bd207ac3045eecf39382324c260a03",
+      "retrieved_utc": "2026-12-17T20:51:03Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1424958/000113322826010092/dsetub-efp24994_ncsrs.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_SOXX_20260331.htm",
+      "size_bytes": 55417820,
+      "sha256": "a02005444031f22aede1ba3d37fcaf2257c1897d89898aa0aaa99358a96cf1ca",
+      "retrieved_utc": "2026-12-17T21:00:27Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000110066326000037/primary-document.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_TLH_TLT_20260228.htm",
+      "size_bytes": 46530921,
+      "sha256": "b94ce595f3e452c7801716c21c9bd733685ed69b8c53adbbf7c36554f1a65fb6",
+      "retrieved_utc": "2026-12-17T21:00:58Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000110066326000031/primary-document.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_VGT_20260831.htm",
+      "size_bytes": 25161531,
+      "sha256": "320ac981892c0e368a041c4127973323f08c5dc416c0cc7b555a53d57333d328",
+      "retrieved_utc": "2026-12-17T20:09:28Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000110465926121066/tm2624997d7_ncsr.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_XBI_20251231.htm",
+      "size_bytes": 119929788,
+      "sha256": "9849d218d9721e50138af1452c2fa06ae08add67a5b881c6784107a1f092160c",
+      "retrieved_utc": "2026-12-17T21:11:56Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312526095572/d36340dncsrs.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_XBI_20260630.htm",
+      "size_bytes": 52486275,
+      "sha256": "7221aa33b83b55f927657b879fe5ac84d755cb606d817a9fc234f070a6cdb898",
+      "retrieved_utc": "2026-12-17T21:12:02Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312526383187/d123272dncsr.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_XLE_20260930.htm",
+      "size_bytes": 12103404,
+      "sha256": "18b58d426c2ef4b201971e806510b6016913fcb1580acdffdbc140de677bd0a5",
+      "retrieved_utc": "2026-12-17T20:53:26Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526486045/d148413dncsr.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/ncsr_XLK_20260331.htm",
+      "size_bytes": 4765048,
+      "sha256": "a5102a913387ca78df4798c6007c6d8423a09cbee9d3aa6bac9376a86a743c93",
+      "retrieved_utc": "2026-12-17T20:53:35Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526256847/d128483dncsrs.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/soxx_497_split.htm",
+      "size_bytes": 3228,
+      "sha256": "f59d117493283ab631118beedaf1fa2c98a30139d3ac92c50e76778369d1c182",
+      "retrieved_utc": "2026-12-17T20:55:31Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526430480/d156277d497.htm"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1064641.json",
+      "size_bytes": 180708,
+      "sha256": "3ba620ec78d55a8c7b06adb17564f0093d155833970c5663e20637e88f3551db",
+      "retrieved_utc": "2026-12-17T21:04:08Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001064641.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1064642.json",
+      "size_bytes": 181710,
+      "sha256": "c24849359a3714b1384c69047bee47c3662fcf14feeef628d2d6f66d06f6d16d",
+      "retrieved_utc": "2026-12-17T21:04:09Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001064642.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1100663.json",
+      "size_bytes": 438452,
+      "sha256": "767fb34c19d657623dc211166d9de15e272d212a068be94fae607b14f577fbcd",
+      "retrieved_utc": "2026-12-17T21:04:10Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001100663.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1137360.json",
+      "size_bytes": 187965,
+      "sha256": "26dbee7cd9cfdd4e4d362df25f1b38e84f0373bd515561100df8114a436e56f4",
+      "retrieved_utc": "2026-12-17T21:04:11Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001137360.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1174610.json",
+      "size_bytes": 211010,
+      "sha256": "3adc8778a01047aa4317b903c212fad3c2e9f25fe97a98b84ec7e8c42ea883ed",
+      "retrieved_utc": "2026-12-17T21:04:12Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001174610.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1378872.json",
+      "size_bytes": 179131,
+      "sha256": "b5b7b7ac9fda9885cd4dc9afdc5ce2df1e20dffbf4837ca1c8ceae60b174842a",
+      "retrieved_utc": "2026-12-17T21:04:13Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001378872.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1424958.json",
+      "size_bytes": 197858,
+      "sha256": "e9b643c7165f612a8990adb865fead030e0a146a1a9ab1bd06c78cc05ae28913",
+      "retrieved_utc": "2026-12-17T21:04:14Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001424958.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_1761055.json",
+      "size_bytes": 187917,
+      "sha256": "00cc7702c14353145acb1db4286ddbf3bba803164913dfe007cdbdc7fd2b6654",
+      "retrieved_utc": "2026-12-17T21:04:15Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0001761055.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_52848.json",
+      "size_bytes": 181685,
+      "sha256": "85bededeef02fe24b0cfd7cde628f6c594b9d6551ecf9f70514500d3e3a4a9ed",
+      "retrieved_utc": "2026-12-17T21:04:06Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0000052848.json"
+    },
+    {
+      "path": "prob_model/task4/p8/data/sec_probe/sub_930667.json",
+      "size_bytes": 178747,
+      "sha256": "5fb00621352cef004646a8bcf09c7786db1f93b0aad7d50d71f3625f9055925e",
+      "retrieved_utc": "2026-12-17T21:04:07Z",
+      "source_url": "https://data.sec.gov/submissions/CIK0000930667.json"
+    }
+  ],
+  "cached_nport_xmls": [
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826099895-primary_doc.xml",
+      "symbol": "BAI",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1761055/000141036826099895/primary_doc.xml",
+      "size_bytes": 52055,
+      "sha256": "80dfd1a27d92750fc8bfef2854eb502d47400633d5fc52d49c70df6666825b36"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000100472626010025-primary_doc.xml",
+      "symbol": "EEM",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/930667/000100472626010025/primary_doc.xml",
+      "size_bytes": 1221635,
+      "sha256": "6b234624916c65999ef3ad58042aa1a643c834994e331b5bd153ebfa2f0f86ba"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000100472626006411-primary_doc.xml",
+      "symbol": "EWZ",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/930667/000100472626006411/primary_doc.xml",
+      "size_bytes": 55168,
+      "sha256": "ed1c497f58bdbc064b6938ff91c1dc28636aed2e5dca44b598d68ffc070328b4"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826054846-primary_doc.xml",
+      "symbol": "GDX",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1137360/000141036826054846/primary_doc.xml",
+      "size_bytes": 54265,
+      "sha256": "29d262bb336e5e4cfcd1f4073450260f2234cbb0a63883c259917897f5b685de"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826086986-primary_doc.xml",
+      "symbol": "GDX",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1137360/000141036826086986/primary_doc.xml",
+      "size_bytes": 64730,
+      "sha256": "2a78446dad2b788f9f60da013dee98a1a937b0f3f8432ef0b6301800be99a811"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000207169126025243-primary_doc.xml",
+      "symbol": "QLD",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1174610/000207169126025243/primary_doc.xml",
+      "size_bytes": 162424,
+      "sha256": "3df45acad99bf013dcc995433480772cf9dc4198c9752461a8d65bc6c47cac0f"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000137887226001969-primary_doc.xml",
+      "symbol": "QQQM",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000137887226001969/primary_doc.xml",
+      "size_bytes": 117087,
+      "sha256": "caa46b392986a0c304f26be1d7174f641ee66d0f104caa7c7bee92fb5b2c334c"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826086937-primary_doc.xml",
+      "symbol": "SMH",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1137360/000141036826086937/primary_doc.xml",
+      "size_bytes": 27936,
+      "sha256": "26ea0a0cd61f24fc1aa1498001aaca8ad25c2a909035b5b530a6b54649018c50"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000119312526287433-primary_doc.xml",
+      "symbol": "SOXL",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1424958/000119312526287433/primary_doc.xml",
+      "size_bytes": 57573,
+      "sha256": "e6e5b91b4dcffcc84060d44c4c72763ca7f1b7841c5374d2b5436e059eb5f456"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000119312526404435-primary_doc.xml",
+      "symbol": "SOXL",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1424958/000119312526404435/primary_doc.xml",
+      "size_bytes": 60561,
+      "sha256": "50af88ad2a969c646065cd7dcb67c49ff503475d92d1ee8345c1cc8b2dfee955"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000207169126019781-primary_doc.xml",
+      "symbol": "SOXX",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126019781/primary_doc.xml",
+      "size_bytes": 53441,
+      "sha256": "8c7baef884cb61814ad45d49587f6a2f659655ec9bc74931ca057afc47724589"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000207169126016721-primary_doc.xml",
+      "symbol": "TLH",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126016721/primary_doc.xml",
+      "size_bytes": 104780,
+      "sha256": "30ebd7f41d96d34d40a9e72c9dde20de3a26c203163bcf6d0d1ed0859125717f"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000207169126016714-primary_doc.xml",
+      "symbol": "TLT",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126016714/primary_doc.xml",
+      "size_bytes": 79524,
+      "sha256": "3e1fc923461680464aa786532bbe3673514088057ab08308072b18d0d0a185a8"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000005284826001199-primary_doc.xml",
+      "symbol": "VGT",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826001199/primary_doc.xml",
+      "size_bytes": 311812,
+      "sha256": "7ed9ae2479a5b9fa9cee4a15cf94286a3ebfe5a404021e56474adf203019fd14"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826055543-primary_doc.xml",
+      "symbol": "XBI",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064642/000141036826055543/primary_doc.xml",
+      "size_bytes": 157683,
+      "sha256": "a276f0a675c5867e75d7f81f4a3dc9fbe9deb473fe4aff87f4a8b0bf9c642f57"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826089509-primary_doc.xml",
+      "symbol": "XLE",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036826089509/primary_doc.xml",
+      "size_bytes": 29414,
+      "sha256": "3ebe552051e7b44cdb07a1e368404c8496bc04c19b7c039c9ea183cf880f7fcd"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826123542-primary_doc.xml",
+      "symbol": "XLE",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036826123542/primary_doc.xml",
+      "size_bytes": 29096,
+      "sha256": "4a08e079baa1b61e8a543b05cce1d4e1eb2c12267d19af2c6d58e233487108aa"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826123677-primary_doc.xml",
+      "symbol": "XLF",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036826123677/primary_doc.xml",
+      "size_bytes": 78651,
+      "sha256": "361fd7e5e994d33207efaeda1ce08fdfa80d98687c064b7cae011d02b09cee4f"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826089672-primary_doc.xml",
+      "symbol": "XLK",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036826089672/primary_doc.xml",
+      "size_bytes": 76909,
+      "sha256": "296127a33112ff8d14239719822f131a8ac148e4993d2e8280c769eea26dcd62"
+    },
+    {
+      "path": "prob_model/task4/data/sec/ref-000141036826089214-primary_doc.xml",
+      "symbol": "XLP",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036826089214/primary_doc.xml",
+      "size_bytes": 44367,
+      "sha256": "0957993164a5a1321d4265add8b994f0e26f3a68ec22dd070c7ffda288e9c1b4"
+    }
+  ],
+  "cached_schwab_daily_bars": [
+    {
+      "symbol": "BAI",
+      "path": "data/cache/schwab/daily_bars/BAI.parquet",
+      "size_bytes": 10531,
+      "sha256": "04ab129ab17a190e810871c7d313b5b3a222155184f040509fb3491cbaee4a17",
+      "rows": 126,
+      "min_date": "2026-06-17",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "EEM",
+      "path": "data/cache/schwab/daily_bars/EEM.parquet",
+      "size_bytes": 10504,
+      "sha256": "a11a37bc215b07520612d06aaa8dd150e62a9fe65b21c92b663c778357454068",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "EWZ",
+      "path": "data/cache/schwab/daily_bars/EWZ.parquet",
+      "size_bytes": 7398,
+      "sha256": "96f22a8b90641095c6e5ba47d89e3f79373df12c10ff3fe75b955bc13e26c1b4",
+      "rows": 43,
+      "min_date": "2026-09-03",
+      "max_date": "2026-11-03"
+    },
+    {
+      "symbol": "GDX",
+      "path": "data/cache/schwab/daily_bars/GDX.parquet",
+      "size_bytes": 10619,
+      "sha256": "c7d47b54e87d12a92b00ce43a780669b01807cfbdbd47aa9e45a7882ee5dade9",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "QLD",
+      "path": "data/cache/schwab/daily_bars/QLD.parquet",
+      "size_bytes": 10599,
+      "sha256": "e8ecccfb706443578c754daf7abf4e4c4971b4c13d512ab8d5d8a7fe962d327f",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "QQQM",
+      "path": "data/cache/schwab/daily_bars/QQQM.parquet",
+      "size_bytes": 10588,
+      "sha256": "599eb460993659e00efcc56f0684f02467cce7d711b39918fc234ace3eacad26",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "SMH",
+      "path": "data/cache/schwab/daily_bars/SMH.parquet",
+      "size_bytes": 10628,
+      "sha256": "3924ab77bd014138703d58949995e9e8ed87f4f69052e9f445bb26d9c0058077",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "SOXL",
+      "path": "data/cache/schwab/daily_bars/SOXL.parquet",
+      "size_bytes": 10792,
+      "sha256": "389f18f2da19a70e511a1d7193c1e74f92dc2791f8855820465b81be2dde4c11",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "SOXX",
+      "path": "data/cache/schwab/daily_bars/SOXX.parquet",
+      "size_bytes": 10838,
+      "sha256": "d469cb9354e6910272b15de23bba7f67ad1bd35ec19b7e992278b0bdafb95ce6",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "TLH",
+      "path": "data/cache/schwab/daily_bars/TLH.parquet",
+      "size_bytes": 10305,
+      "sha256": "c4da4b78bf0f03ad6fca435ef2b878004d695263c9f91d4315ddd2da19849575",
+      "rows": 126,
+      "min_date": "2026-06-17",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "TLT",
+      "path": "data/cache/schwab/daily_bars/TLT.parquet",
+      "size_bytes": 10369,
+      "sha256": "6fb125dcbcd26fc6c739873f8242975b2de978480e5c00317c715c5085fb24eb",
+      "rows": 126,
+      "min_date": "2026-06-17",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "VGT",
+      "path": "data/cache/schwab/daily_bars/VGT.parquet",
+      "size_bytes": 10612,
+      "sha256": "8002dfc901d63fc217d3ecf04c88f767c86ffa35f60f742889e87f5f58b1ec7f",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "XBI",
+      "path": "data/cache/schwab/daily_bars/XBI.parquet",
+      "size_bytes": 10384,
+      "sha256": "1767cfc33c164155d1bfcd3d4fed818e0b583328aad43ffa2b783bd632a9bbde",
+      "rows": 126,
+      "min_date": "2026-06-17",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "XLE",
+      "path": "data/cache/schwab/daily_bars/XLE.parquet",
+      "size_bytes": 10553,
+      "sha256": "590ae1b286b655361b71ef2df03ff4e6f6ea61190e93bac1b5ce1519dc0258fd",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "XLF",
+      "path": "data/cache/schwab/daily_bars/XLF.parquet",
+      "size_bytes": 10233,
+      "sha256": "a0538e572f8e797f26130218e258a5657348a69c99e6e1cba2b6547a4c815d4d",
+      "rows": 126,
+      "min_date": "2026-06-17",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "XLK",
+      "path": "data/cache/schwab/daily_bars/XLK.parquet",
+      "size_bytes": 10541,
+      "sha256": "216c236bc67c6ef1c1d7d619423977b2c21d5ffa8c26794a81e74ab9485d942c",
+      "rows": 128,
+      "min_date": "2026-06-15",
+      "max_date": "2026-12-15"
+    },
+    {
+      "symbol": "XLP",
+      "path": "data/cache/schwab/daily_bars/XLP.parquet",
+      "size_bytes": 10363,
+      "sha256": "96129f5b6586425770364edb2cac9e045713a94132d9fe2e6719ba226a2abd73",
+      "rows": 126,
+      "min_date": "2026-06-17",
+      "max_date": "2026-12-15"
+    }
+  ]
+}

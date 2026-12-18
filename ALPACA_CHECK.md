@@ -48,9 +48,11 @@ Volume statistic = abs(SIP OR shares / scanner OR shares − 1). It measures the
 
 Kyle supplied Alpaca Support’s written reply on December 17, 2026. Support confirmed Basic permits personal, noncommercial historical SIP research, backtesting, internal local storage, derived features and labels, and model training for the user's own Alpaca account within API limits. Support also confirmed internal non-display use for that account. No redistribution, resale, sublicensing or customer-facing products. The reply gives no specific indefinite retention or post-termination guarantee.
 
-**Open question.** Support could not confirm using an Alpaca-trained model to inform trades at another broker, even with that broker supplying all live inputs. Seek written clarification covering training for this intended use and local inference. Keep the cross-broker deployment on hold. Do not infer expanded usage rights from a paid data tier. Section 30 of the linked customer agreement addresses written consent for reproduction. Ask how the support confirmation applies to the account's governing terms and any retention requirements.
+**Follow-up confirmed by Kyle on December 17, 2026.** Kyle reports that Alpaca Support confirmed Basic permits training and using the model as described in his follow-up. This covers personal offline training on historical SIP data and running the resulting local model with Schwab live inputs for private probabilities and discretionary manual Schwab trades. The first reply left this open. This entry records Kyle’s summary of the follow-up, not a verbatim copy. Preserve both replies with account records.
 
-**Project decision.** Continue Task 2C as a permitted observation and delayed reference comparison only, subject to the separate Schwab prerequisites. Preserve archived boards. Defer large-scale acquisition until universe fidelity, observation quality and the intended use are resolved. No production trading authorization follows from this reply.
+**Scope.** Close the Alpaca cross-broker question for this workflow. No inference about indefinite or post-termination retention, redistribution, automated trading, other providers’ permissions or expanded uses. The support update supersedes earlier pending language in prior research snapshots.
+
+**Project decision.** Proceed with the observation pilot under its own prerequisites. A bounded acquisition study follows Gate A. Full history still depends on universe fidelity, cost and source-specific permissions. No deployment decision follows from licensing alone.
 
 ## Reproduction
 

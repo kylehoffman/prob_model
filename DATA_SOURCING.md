@@ -13,7 +13,7 @@ Working note outside the Opus review snapshot. Aim for a $0 pilot before purchas
 | [SEC EDGAR](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Free feasibility test for historical shares outstanding | Bulk submissions and company facts. Requires independent dated listings, identifier history, share-class and corporate-action reconciliation. |
 | [Massive reference data](https://massive.com/knowledge-base/article/does-massive-have-a-downloadable-security-master) | Conditional research option only | Basic has two years of reference history. [Market Data Terms §(g)](https://massive.com/legal/market-data-terms-of-service) require express ML permission. Exclude from training unless cleared. |
 
-[Alpaca Support’s written clarification](ALPACA_CHECK.md#support-update) covers Basic personal research, local storage and model training for the user’s own Alpaca account. Cross-broker deployment remains unresolved.
+Per Kyle, the [Alpaca Basic follow-up](ALPACA_CHECK.md#support-update) covers the proposed private training and Schwab-assisted manual trading workflow. Indefinite and post-termination retention remain unspecified. See the [Priority 7 comparison](task4/p7/REPORT.md) for separate universe data options.
 
 ## First experiment
 
