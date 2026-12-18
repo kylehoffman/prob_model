@@ -1,0 +1,14 @@
+# Friday December 18 · Separate primary implementer · Offline request planner
+
+**Can start now.** Own only `prob_model/task4/p9/planner/`. Create that directory. This is the small offline follow-up to [Priority 9](../../task4/p9/DESIGN.md), independent of the morning observation. If you are already running Task 2C, leave this assignment to a separate instance or defer it.
+
+Read the [schema](../../task4/p9/SCHEMA.md), [cost scenarios](../../task4/p9/COSTS.md), [Task 2 inputs](../../task2/inputs.py), [volume rules](../../task2/volume.py) and [contract](../../CONTRACT.md). Use the parent scanner's Python environment and exchange calendar. Use only synthetic fixtures. Do not read today's board, live pilot output, credential files, sealed data, trade labels or provider caches. No network, broker calls, downloads, scheduled jobs, dependency changes, training or shared code edits.
+
+## Deliver a dry run this morning
+
+1. Implement a pure function and a small offline CLI accepting an explicit date, synthetic board directory, dated identity map and feed policy. Select the earliest valid pre-09:20 Schwab-format board using Task 2 semantics. Keep eligible passes with original ATR. Report invalid, missing, ambiguous and duplicate cases. Never change cohorts based on later market action.
+2. For each eligible name plan candidate trades and minute observations over [09:30,10:30) ET on the session. Plan the 15 exact preceding trading sessions, including half days, for same-clock minute and opening-volume history. Use exchange dates and zone-aware UTC bounds. No reconstruction of daily ATR or premarket history on this route. Represent selected quote windows separately with a deterministic outcome-independent selection and documented seed.
+3. Resolve aliases and validity intervals independently for each requested date. Fail closed on gaps, reuse or ambiguity. Separate feed, price adjustment, event type, mapping and policy version in request keys. Deduplicate overlapping windows across adjacent boards while preserving all consumers. Distinguish planned windows from actual provider pages. No estimates of fetched rows or measured costs.
+4. Return counts by type, distinct and reused windows, earliest warmup, support and exclusion reasons. No raw prices, credentials, outside data writes or forecasts. Demonstrate a missing baseline, duplicate ticker, invalid ATR, price-basis conflict, dated rename, holiday, half-day, DST transition, disjoint feeds and identical repeat run. Check that future dates cannot alter earlier windows.
+
+Write `planner.py`, `test_planner.py` and `REPORT.md` in the assigned directory. Run the tests, list exact commands from orbScanner and report fixture counts, remaining limitations and the smallest next step. Do not trigger real acquisition. Leave central documents and other workstreams untouched.

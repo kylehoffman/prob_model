@@ -1,4 +1,8 @@
-# Priority 6 · Pending the first genuine refresh
+# Priority 6 · December 18 benchmark sealed
+
+**2026-12-18 09:20 ET.** Verified a December 18 default Schwab build on orb-vm and the committed 08:50 board. Preserved a read-only copy of each in ignored data/benchmark. Custody SHA-256 is `e3eb80f023b6b55c7fade5c0d878f31a65395014c3484b4ffefba3019f467b19`. All three manifests passed. Pending independent preparation, prediction lock and comparison after noon ET once the live pilot is idle. No target results inspected beyond automated custody checks.
+
+## December 17 preparation record
 
 **December 17, 2026 ET · Stage A complete. Stages B and C pending.** Hold the ten-year study. No eligible refresh exists yet. There is no prospective estimate of precision, recall, threshold errors, lost candidates or false additions. Keep recorded boards authoritative.
 
