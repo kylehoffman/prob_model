@@ -5,7 +5,8 @@ from dataclasses import dataclass
 from prob_model.priority11.m3.evidence import Evidence
 from prob_model.priority11.model.data import Block, join
 from prob_model.priority11.model.settings import header
-from .plan import require, sha
+from .admission import StudyPress, replay
+from .plan import require
 
 
 @dataclass(frozen=True)
@@ -20,9 +21,11 @@ def validate(rows, outcomes):
             "incomplete or extra outcomes")
     records, paths = {}, {}
     for r in rows:
+        require(type(r) is StudyPress and replay(r) == r.observation_digest,
+                "unverified observation at join")
         value = outcomes[r.uid]
         require(value.keys() == {"request", "through", "proven", "receipts"}
-                and value["request"] == sha(r.request()), "wrong request commitment")
+                and value["request"] == r.observation_digest, "wrong request commitment")
         through, proven = value["through"], value["proven"]
         require(type(through) is int and through >= r.end and type(proven) is bool
                 and paths.setdefault(r.key, (through, proven)) == (through, proven),

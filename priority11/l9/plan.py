@@ -18,6 +18,9 @@ from prob_model.priority11.model.settings import GRID, MIN_TEMP, PREFIX, header
 
 PROCESS, SEED = "harm", 91027
 SNAPSHOT = f"h1-v1/{PROCESS}/{SEED}"
+STORE = "l9-observations-v1"
+STANDARD = "h1-original"
+TWIN = "test-only-last-session-double-shares"
 FIRST = "2032-06-07"
 START = PREFIX + 3*82 + 2 + MIN_TEMP
 
@@ -98,13 +101,25 @@ def build():
                 packages={d.name: d.version for d in distributions()})
 
 
-def manifest(n=power.CAP):
+def multiplier(profile, stamp):
+    if profile == STANDARD:
+        return 1
+    require(profile == TWIN, "unregistered predictor source")
+    return 2 if stamp == calendar(8)["slots"][-1]["day"] else 1
+
+
+def manifest(n=power.CAP, *, profile=STANDARD):
     require(type(n) is int and 4 <= n <= power.CAP, "invalid synthetic size")
+    require(profile == STANDARD or (n == 8 and profile == TWIN), "unregistered predictor source")
     binding = local(SNAPSHOT)
-    return dict(version="l9-generated-v1", run=f"L9-synthetic-{SEED}-{n}",
+    return dict(version="l9-generated-v2",
+                run=f"L9-synthetic-{SEED}-{n}" + ("-twin" if profile == TWIN else ""),
                 purpose="controls only" if n == power.CAP else "short test only",
                 confirmation=False, n=n, calendar=calendar(n), **header(),
-                generator=dict(process=PROCESS, seed=SEED, names=list(NAMES)),
+                generator=dict(process=PROCESS, seed=SEED, names=list(NAMES),
+                               tail_predictor=profile, store=STORE,
+                               current="first eligible bar through key inclusive, H1 latency stream, "
+                                       "opening five and m-3..m, exact Task 2 replay"),
                 policy=json.loads(binding.payload), token=binding.token, build=build(),
                 settings=dict(grid=[list(k) for k in GRID], seed=power.SEED, cpu_threads=1,
                               defaults=json.loads((Path(__file__).parents[1]/"model/defaults.json").read_text()),
@@ -126,5 +141,6 @@ def verify(path, expected):
     require(sha256(data).hexdigest() == expected, "registration digest")
     value = json.loads(data)
     check_calendar(value["calendar"], value["n"])
-    require(data == canonical(manifest(value["n"])), "registration or runtime drift")
+    expected_plan = manifest(value["n"], profile=value["generator"].get("tail_predictor"))
+    require(data == canonical(expected_plan), "registration or runtime drift")
     return value

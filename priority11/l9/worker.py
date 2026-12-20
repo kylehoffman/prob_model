@@ -83,13 +83,13 @@ def develop(folder, spec, features, outcomes):
 
 
 def score(folder, spec, features, pins):
+    rows, stale = admit(features, spec["slots"], profile=spec["profile"])
+    require(rows, "no prediction support")
     lock = read(folder/"lock.json", pins["lock.json"])
     require(lock["manifest"] == pins["manifest.json"], "model lock mismatch")
     scorer = Scorer.load(folder, lock["manifest"], runtime=SNAPSHOT)
     comparator = lock["stable"]["comparator"]
     baseline = Baseline(**{k: np.asarray(v) for k, v in comparator.items()})
-    rows, stale = admit(features, spec["slots"])
-    require(rows, "no prediction support")
     pairs = []
     for r, b in zip(rows, baseline.predict(np.array([r.x for r in rows])), strict=True):
         p = scorer.score(header(), r.x._asdict(), token=r.policy.token)

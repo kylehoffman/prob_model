@@ -14,9 +14,9 @@ import pytest
 from prob_model.priority11.integration import replay
 from prob_model.priority11.m3.evidence import Evidence
 from prob_model.priority11.model.policy import canonical, local
-from . import run
+from . import run, source
 from .admission import admit, checked, encode
-from .plan import START, calendar, check_calendar, exchange, expand, sha, verify
+from .plan import STANDARD, START, TWIN, calendar, check_calendar, exchange, expand, sha, verify
 from .receipts import Record, asof, block, validate
 from .review import reconcile
 from .source import generate
@@ -308,24 +308,17 @@ def test_failed_cohort(scored, tmp_path, fault):
 @pytest.mark.parametrize("variant", ["labels", "features"])
 def test_isolation(scored, tmp_path, monkeypatch, variant):
     # Separate test-only source universes, each fixed before its store is sealed.
-    def altered(slots, limits):
-        f, y = generate(slots, limits)
-        if "tail" in limits:
-            receipt_hash = sha([v["receipts"] for v in y.values()])
-            for r in f["requests"]:
-                uid = r["request_id"]
-                if variant == "labels":
-                    for receipt in y[uid]["receipts"]:
-                        receipt[1] = asdict(Evidence(uid, None, "hidden", None, "TSU", False, "TSU"))
-                else:
-                    r["features"]["log_open_rvol"] += 1.0
-                    y[uid]["request"] = sha(r)
-            assert (receipt_hash == sha([v["receipts"] for v in y.values()])) == (variant == "features")
+    def altered(slots, limits, *, profile):
+        f, y = generate(slots, limits, profile=profile)
+        if variant == "labels":
+            for uid, record in y.items():
+                for receipt in record["receipts"]:
+                    receipt[1] = asdict(Evidence(uid, None, "hidden", None, "TSU", False, "TSU"))
         return f, y
 
-    monkeypatch.setattr(run, "generate", altered)
+    monkeypatch.setattr(source, "generate", altered)
     other = run.Custodian(tmp_path/"run")
-    other.register(8)
+    other.register(8, profile=TWIN if variant == "features" else STANDARD)
     other.develop()
     other.seal()
     original_read = Path.read_bytes
@@ -339,6 +332,7 @@ def test_isolation(scored, tmp_path, monkeypatch, variant):
         with pytest.raises(ValueError, match="stage"):
             other.release(*request(scored))
         other.score()
+
     def data(c):
         _, dev, seal, score = c.audit()
         lock = read(c.dev/"lock.json", dev["artifact"]["lock.json"])
@@ -346,9 +340,13 @@ def test_isolation(scored, tmp_path, monkeypatch, variant):
         return lock["stable"], seal, predictions["pairs"]
     base, sealed, pairs = data(scored)
     twin, changed, result = data(other)
-    assert twin == base
+    assert twin == base and scored.audit()[1]["inputs"] == other.audit()[1]["inputs"]
+    assert sealed["support"] == changed["support"]
+    assert [p[0] for p in pairs] == [p[0] for p in result]
     assert sealed["outcomes"] != changed["outcomes"]
     if variant == "labels":
         assert sealed["inputs"] == changed["inputs"] and pairs == result
     else:
-        assert sealed["inputs"] != changed["inputs"] and pairs != result
+        assert sealed["inputs"] != changed["inputs"]
+        assert [p[1] for p in pairs] != [p[1] for p in result]
+        assert [p[2] for p in pairs] == [p[2] for p in result]

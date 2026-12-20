@@ -11,9 +11,9 @@ from tempfile import TemporaryDirectory
 
 from prob_model.priority11.model.policy import ROOT, canonical
 from .admission import admit, commitment
-from .plan import START, manifest, require, sha, verify
+from .plan import STANDARD, START, manifest, require, sha, verify
 from .review import finish, reconcile
-from .source import generate
+from .source import generate, sealed_inputs
 from .worker import ARTIFACT, read, write
 
 STEPS = ("registered", "developed", "sealed", "scored", "released")
@@ -48,8 +48,8 @@ class Custodian:
         self.outcomes = self.study/"sealed"/"outcomes.json"
         self.plan = self.study/"registration.json"
 
-    def register(self, n=480):
-        doc = manifest(n)
+    def register(self, n=480, *, profile=STANDARD):
+        doc = manifest(n, profile=profile)
         self.root.mkdir(mode=0o700, exist_ok=False)
         self.study.mkdir()
         digest = write(self.plan, doc)
@@ -116,15 +116,16 @@ class Custodian:
         with self.stage("sealed") as (doc, _, result):
             cal = doc["calendar"]
             slots = cal["slots"][START:]
-            f, y = generate(slots, {"tail": cal["limits"]["tail"]})
+            profile = doc["generator"]["tail_predictor"]
             self.scoring.mkdir()
             self.outcomes.parent.mkdir()
-            pins = {"spec.json": write(self.scoring/"spec.json", dict(slots=slots)),
+            f, outcome_digest = sealed_inputs(slots, cal["limits"]["tail"], profile,
+                                               lambda y: write(self.outcomes, y))
+            pins = {"spec.json": write(self.scoring/"spec.json", dict(slots=slots, profile=profile)),
                     "features.json": write(self.scoring/"features.json", f)}
-            outcome_digest = write(self.outcomes, y)
             self.outcomes.chmod(0o400)
-            rows, stale = admit(read(self.scoring/"features.json", pins["features.json"]), slots)
-            require(set(y) == {r.uid for r in rows}, "unmatched seal")
+            rows, stale = admit(read(self.scoring/"features.json", pins["features.json"]),
+                                slots, profile=profile)
             result.update(inputs=pins, outcomes=outcome_digest, support=commitment(rows, stale),
                           end=slots[-1]["close"], sessions=len(f["sessions"]))
 
@@ -140,7 +141,8 @@ class Custodian:
         slots = doc["calendar"]["slots"][START:]
         pins = self.check_lock(log)
         require(hashes(self.scoring, pins) == pins, "scoring copy mutation")
-        rows, stale = admit(read(self.scoring/"features.json", pins["features.json"]), slots)
+        rows, stale = admit(read(self.scoring/"features.json", pins["features.json"]),
+                            slots, profile=doc["generator"]["tail_predictor"])
         require(commitment(rows, stale) == log["sealed"]["support"], "support mutation")
         pairs = reconcile(rows, stale, read(self.scoring/"predictions.json", predictions),
                           pins["features.json"], pins["lock.json"])
