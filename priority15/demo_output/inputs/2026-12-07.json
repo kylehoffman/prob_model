@@ -1,0 +1,2351 @@
+{
+  "baseline_read_failed": [],
+  "board": {
+    "candidate_exclusions": {
+      "CCC": "nonpositive_atr"
+    },
+    "eligible": [
+      "AAA",
+      "BBB"
+    ],
+    "name": "SYNTH"
+  },
+  "clock": {
+    "after": {
+      "offset_ms": 2.7,
+      "uncertainty_ms": 8.5
+    },
+    "before": {
+      "offset_ms": 3.1,
+      "uncertainty_ms": 9.0
+    }
+  },
+  "connection": {
+    "abort_attempted": false,
+    "abort_result": "not_needed",
+    "cleanup": "closed",
+    "cleanup_reason": "normal",
+    "exit_code": 0,
+    "http_server_minus_local_ms": [
+      -640.0,
+      410.0
+    ],
+    "local_closed": true,
+    "max_wall_drift_ms": 4.2,
+    "reached_open": true,
+    "requested_symbols": 2,
+    "socket_close_code": 1000,
+    "status": "ended"
+  },
+  "schema": "p15-session-v1",
+  "session": "2026-12-07",
+  "symbols": {
+    "AAA": {
+      "current": {
+        "fixed": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 5,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "extension": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_minute": {
+                "n": 5,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "log1p_opening": {
+                "n": 5,
+                "p50": 0.0370413,
+                "p95": 0.0370413
+              },
+              "minute": {
+                "n": 5,
+                "p50": 0.4,
+                "p95": 0.4
+              },
+              "opening": {
+                "n": 5,
+                "p50": 0.08,
+                "p95": 0.08
+              },
+              "raw": {
+                "n": 5,
+                "p50": 600,
+                "p95": 600.0
+              },
+              "spread": {
+                "n": 5,
+                "p50": 0.0166667,
+                "p95": 0.0166667
+              },
+              "vwap": {
+                "n": 5,
+                "p50": 0.0009028,
+                "p95": 0.0009028
+              }
+            },
+            "both_outside": 5,
+            "change_pairs": 5,
+            "change_sign_mismatch": 5,
+            "different_side": 0,
+            "left_outside": 7,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 5,
+            "same_side_without_history": 0
+          }
+        },
+        "fixed_delay250ms": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 6,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "extension": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_minute": {
+                "n": 6,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "log1p_opening": {
+                "n": 6,
+                "p50": 0.0370413,
+                "p95": 0.0370413
+              },
+              "minute": {
+                "n": 6,
+                "p50": 0.4,
+                "p95": 0.4
+              },
+              "opening": {
+                "n": 6,
+                "p50": 0.08,
+                "p95": 0.08
+              },
+              "raw": {
+                "n": 6,
+                "p50": 600.0,
+                "p95": 600.0
+              },
+              "spread": {
+                "n": 6,
+                "p50": 0.0166667,
+                "p95": 0.0166667
+              },
+              "vwap": {
+                "n": 6,
+                "p50": 0.0009028,
+                "p95": 0.0009028
+              }
+            },
+            "both_outside": 6,
+            "change_pairs": 6,
+            "change_sign_mismatch": 6,
+            "different_side": 0,
+            "left_outside": 7,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 6,
+            "same_side_without_history": 0
+          }
+        },
+        "fixed_sample1s": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 5,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "extension": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_minute": {
+                "n": 5,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "log1p_opening": {
+                "n": 5,
+                "p50": 0.0370413,
+                "p95": 0.0370413
+              },
+              "minute": {
+                "n": 5,
+                "p50": 0.4,
+                "p95": 0.4
+              },
+              "opening": {
+                "n": 5,
+                "p50": 0.08,
+                "p95": 0.08
+              },
+              "raw": {
+                "n": 5,
+                "p50": 600,
+                "p95": 600.0
+              },
+              "spread": {
+                "n": 5,
+                "p50": 0.0166667,
+                "p95": 0.0166667
+              },
+              "vwap": {
+                "n": 5,
+                "p50": 0.0009028,
+                "p95": 0.0009028
+              }
+            },
+            "both_outside": 5,
+            "change_pairs": 5,
+            "change_sign_mismatch": 5,
+            "different_side": 0,
+            "left_outside": 7,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 5,
+            "same_side_without_history": 0
+          }
+        },
+        "native": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 5,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "extension": {
+                "n": 5,
+                "p50": 0.0833333,
+                "p95": 0.0833333
+              },
+              "log1p_minute": {
+                "n": 5,
+                "p50": 0.1823216,
+                "p95": 0.1823216
+              },
+              "log1p_opening": {
+                "n": 5,
+                "p50": 0.0370413,
+                "p95": 0.0370413
+              },
+              "minute": {
+                "n": 5,
+                "p50": 0.4,
+                "p95": 0.4
+              },
+              "opening": {
+                "n": 5,
+                "p50": 0.08,
+                "p95": 0.08
+              },
+              "raw": {
+                "n": 5,
+                "p50": 600,
+                "p95": 600.0
+              },
+              "spread": {
+                "n": 5,
+                "p50": 0.0166667,
+                "p95": 0.0166667
+              },
+              "vwap": {
+                "n": 5,
+                "p50": 0.0009028,
+                "p95": 0.0009028
+              }
+            },
+            "both_outside": 5,
+            "change_pairs": 5,
+            "change_sign_mismatch": 5,
+            "different_side": 0,
+            "left_outside": 7,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 5,
+            "same_side_without_history": 0
+          }
+        }
+      },
+      "diagnostics": {
+        "abs_edge_error_R": [
+          0.08333333333333333,
+          0.0
+        ],
+        "chart_flags": null,
+        "first_complete_lag_ms": null,
+        "market_to_receipt_ms": null,
+        "or_lock_lag_ms": null,
+        "receipt_minus_chart_stamp": null,
+        "sequence": {}
+      },
+      "outcome": "compared",
+      "press": {
+        "arms": {
+          "fixed": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 5,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 2,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 5,
+                  "median": 500.0,
+                  "n": 9,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 4,
+                  "median": 500.0,
+                  "n": 7,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 7,
+                  "stale": 3290
+                },
+                "unknown_history": 1
+              },
+              "neither": 3292,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 8,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 1
+              },
+              "requests": 3300,
+              "right_only": 1,
+              "same_side": 5,
+              "same_side_over_union": 0.625,
+              "same_side_unknown_history": 0
+            }
+          },
+          "fixed_delay250ms": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 6,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 1,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 5,
+                  "median": 500.0,
+                  "n": 9,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 4,
+                  "median": 500.0,
+                  "n": 7,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 7,
+                  "stale": 3290
+                },
+                "unknown_history": 1
+              },
+              "neither": 3293,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 7,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 1
+              },
+              "requests": 3300,
+              "right_only": 0,
+              "same_side": 6,
+              "same_side_over_union": 0.8571428571428571,
+              "same_side_unknown_history": 0
+            }
+          },
+          "fixed_sample1s": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 5,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 2,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 5,
+                  "median": 500.0,
+                  "n": 9,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 4,
+                  "median": 500.0,
+                  "n": 7,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 7,
+                  "stale": 3290
+                },
+                "unknown_history": 1
+              },
+              "neither": 3292,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 8,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 1
+              },
+              "requests": 3300,
+              "right_only": 1,
+              "same_side": 5,
+              "same_side_over_union": 0.625,
+              "same_side_unknown_history": 0
+            }
+          },
+          "native": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 5,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 2,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 5,
+                  "median": 500.0,
+                  "n": 9,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 4,
+                  "median": 500.0,
+                  "n": 7,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 7,
+                  "stale": 3290
+                },
+                "unknown_history": 1
+              },
+              "neither": 3292,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 8,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 1,
+              "same_side": 5,
+              "same_side_over_union": 0.625,
+              "same_side_unknown_history": 0
+            }
+          }
+        },
+        "status": "available",
+        "version": "press-v1"
+      },
+      "strict": {
+        "fixed": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 5,
+            "different_side": 0,
+            "live_unavailable": 3293,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        },
+        "fixed_delay250ms": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 6,
+            "different_side": 0,
+            "live_unavailable": 3293,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        },
+        "fixed_sample1s": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 5,
+            "different_side": 0,
+            "live_unavailable": 3293,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        },
+        "native": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 5,
+            "different_side": 0,
+            "live_unavailable": 3293,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        }
+      }
+    },
+    "BBB": {
+      "current": {
+        "fixed": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "extension": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_minute": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_opening": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "minute": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "opening": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "raw": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "spread": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "vwap": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              }
+            },
+            "both_outside": 6,
+            "change_pairs": 6,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 6,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 6,
+            "same_side_without_history": 0
+          }
+        },
+        "fixed_delay250ms": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "extension": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_minute": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_opening": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "minute": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "opening": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "raw": {
+                "n": 5,
+                "p50": 0,
+                "p95": 0.0
+              },
+              "spread": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "vwap": {
+                "n": 5,
+                "p50": 0.0,
+                "p95": 0.0
+              }
+            },
+            "both_outside": 5,
+            "change_pairs": 5,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 6,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 5,
+            "same_side_without_history": 0
+          }
+        },
+        "fixed_sample1s": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "extension": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_minute": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_opening": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "minute": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "opening": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "raw": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "spread": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "vwap": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              }
+            },
+            "both_outside": 6,
+            "change_pairs": 6,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 6,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 6,
+            "same_side_without_history": 0
+          }
+        },
+        "native": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              },
+              "extension": {
+                "n": 0
+              },
+              "log1p_minute": {
+                "n": 0
+              },
+              "log1p_opening": {
+                "n": 0
+              },
+              "minute": {
+                "n": 0
+              },
+              "opening": {
+                "n": 0
+              },
+              "raw": {
+                "n": 0
+              },
+              "spread": {
+                "n": 0
+              },
+              "vwap": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "extension": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_minute": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "log1p_opening": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "minute": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "opening": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "raw": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "spread": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              },
+              "vwap": {
+                "n": 6,
+                "p50": 0.0,
+                "p95": 0.0
+              }
+            },
+            "both_outside": 6,
+            "change_pairs": 6,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 6,
+            "requests": 3300,
+            "right_outside": 6,
+            "same_side": 6,
+            "same_side_without_history": 0
+          }
+        }
+      },
+      "diagnostics": {
+        "abs_edge_error_R": [
+          0.0,
+          0.0
+        ],
+        "chart_flags": null,
+        "first_complete_lag_ms": null,
+        "market_to_receipt_ms": null,
+        "or_lock_lag_ms": null,
+        "receipt_minus_chart_stamp": null,
+        "sequence": {}
+      },
+      "outcome": "compared",
+      "press": {
+        "arms": {
+          "fixed": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 6,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 4,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "neither": 3294,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 6,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 0,
+              "same_side": 6,
+              "same_side_over_union": 1.0,
+              "same_side_unknown_history": 0
+            }
+          },
+          "fixed_delay250ms": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 5,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 1,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "neither": 3293,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 7,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "incomplete_or": 1,
+                  "inside": 2,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 1
+              },
+              "requests": 3300,
+              "right_only": 1,
+              "same_side": 5,
+              "same_side_over_union": 0.7142857142857143,
+              "same_side_unknown_history": 0
+            }
+          },
+          "fixed_sample1s": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 6,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 4,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "neither": 3294,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 6,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 0,
+              "same_side": 6,
+              "same_side_over_union": 1.0,
+              "same_side_unknown_history": 0
+            }
+          },
+          "native": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.0,
+                  "n": 6,
+                  "p95": 0.0
+                },
+                "gt_500_le_1000ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "le_500ms": {
+                  "median": 0.0,
+                  "n": 3,
+                  "p95": 0.0
+                },
+                "long": {
+                  "median": 0.0,
+                  "n": 4,
+                  "p95": 0.0
+                },
+                "short": {
+                  "median": 0.0,
+                  "n": 2,
+                  "p95": 0.0
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "neither": 3294,
+              "opposite_side": 0,
+              "opposite_side_over_union": 0.0,
+              "outside_union": 6,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 4,
+                  "le_500ms": 4,
+                  "median": 510.0,
+                  "n": 8,
+                  "p95": 900.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 3,
+                  "le_500ms": 3,
+                  "median": 510.0,
+                  "n": 6,
+                  "p95": 900.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "inside": 2,
+                  "no_trade": 1,
+                  "ok": 6,
+                  "stale": 3291
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 0,
+              "same_side": 6,
+              "same_side_over_union": 1.0,
+              "same_side_unknown_history": 0
+            }
+          }
+        },
+        "status": "available",
+        "version": "press-v1"
+      },
+      "strict": {
+        "fixed": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 6,
+            "different_side": 0,
+            "live_unavailable": 3294,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        },
+        "fixed_delay250ms": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 5,
+            "different_side": 0,
+            "live_unavailable": 3294,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        },
+        "fixed_sample1s": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 6,
+            "different_side": 0,
+            "live_unavailable": 3294,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        },
+        "native": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 6,
+            "different_side": 0,
+            "live_unavailable": 3294,
+            "reference_unavailable": 3294,
+            "requests": 3300
+          }
+        }
+      }
+    }
+  },
+  "synthetic": true
+}

@@ -15,7 +15,7 @@ from websockets.legacy.exceptions import InvalidStatusCode
 
 from . import grants, pilot
 from .fixture import ATR
-from .inputs import S, opening
+from .inputs import MIN, S, opening
 
 
 @pytest.fixture(params=[False, True], ids=['legacy', 'dual'])
@@ -25,7 +25,7 @@ def observe(request, local_grants, monkeypatch, capsys, caplog):
     market = 'PRIVATE-market' if dual else 'PRIVATE-token'
     stream = 'PRIVATE-stream' if dual else 'PRIVATE-token'
     key_file = grants.SCANNER.parent / 'historical-only'
-    history = Mock(return_value=None)
+    history = Mock(return_value=SimpleNamespace(counts={}))
     day = pilot.mornings()[0]
     start = opening(day)
     now = start-90*S
@@ -38,7 +38,10 @@ def observe(request, local_grants, monkeypatch, capsys, caplog):
     monkeypatch.setattr(pilot, 'History', history)
     monkeypatch.setattr(pilot, 'audit', audit)
 
-    def run(status=200, *, fail=None, baseline=200, close_error=False):
+    def run(status=200, *, fail=None, baseline=200, cleanup=None, expect_exit=0, delayed=False):
+        if delayed:
+            audit.side_effect = None
+            audit.return_value = [{'compared': True}]
         routes = []
         services = []
         messages = []
@@ -82,15 +85,40 @@ def observe(request, local_grants, monkeypatch, capsys, caplog):
         async def recv():
             nonlocal pending, now
             if pending is None:
+                if fail in ('ended', 'cancel_capture'):
+                    now += 10*S
+                    if now == start+MIN:
+                        return json.dumps({'data': [dict(service='CHART_EQUITY', content=[{
+                            'key': 'X', '2': 100, '3': 101, '4': 99, '5': 100, '6': 10,
+                            '7': start//pilot.MS, 'PRIVATE-field': 'PRIVATE-value'}])]})
+                    if fail == 'cancel_capture' and now > start+MIN:
+                        asyncio.current_task().cancel()
+                        await asyncio.sleep(0)
+                    return '{}'
                 if fail == 'after_open':
                     now = start+S
                 raise ConnectionError('PRIVATE-disconnect')
             reply, pending = pending, None
             return json.dumps({'response': [reply]})
 
-        sock = SimpleNamespace(send=send, recv=recv, close=AsyncMock())
-        if close_error:
-            sock.close.side_effect = OSError('PRIVATE-close')
+        async def close():
+            logging.getLogger('websockets').error('PRIVATE-close-log')
+            if cleanup == 'error':
+                raise OSError('PRIVATE-close')
+            sock.closed = cleanup not in ('open', 'abort', 'abort_error')
+            if cleanup == 'cancel':
+                asyncio.current_task().cancel()
+                await asyncio.sleep(0)
+            if cleanup == 'exception_closed':
+                raise OSError('PRIVATE-after-close')
+
+        sock = SimpleNamespace(send=send, recv=recv, close=AsyncMock(side_effect=close),
+                               closed=False, close_reason='PRIVATE-close-reason',
+                               close_code={'bad': 1006, 'missing': None}.get(cleanup, 1000))
+        if cleanup == 'abort':
+            sock.transport = SimpleNamespace(abort=lambda: setattr(sock, 'closed', True))
+        if cleanup == 'abort_error':
+            sock.transport = SimpleNamespace(abort=Mock(side_effect=OSError('PRIVATE-abort')))
         connect = AsyncMock(return_value=sock)
         if fail == 'handshake':
             connect.side_effect = InvalidStatusCode(503, {'X-Test': 'PRIVATE-header'})
@@ -106,9 +134,15 @@ def observe(request, local_grants, monkeypatch, capsys, caplog):
             monkeypatch.setattr(pilot, 'dt', SimpleNamespace(datetime=Clock, date=pilot.dt.date))
             monkeypatch.setattr(sys, 'argv', ['pilot', '--dual-app', '--observe',
                                               '--exclusive-stream', '--key-file', str(key_file)])
-            pilot.main()
+        try:
+            if dual:
+                pilot.main()
+            else:
+                pilot.run(day, key_file)
+        except SystemExit as exc:
+            assert exc.code == expect_exit
         else:
-            pilot.run(day, key_file)
+            assert expect_exit == 0
         history.assert_called_once_with(key_file)
 
         output = capsys.readouterr()
@@ -129,8 +163,12 @@ def observe(request, local_grants, monkeypatch, capsys, caplog):
                 assert req['command'] == 'SUBS'
                 fields = '0,1,2,3,8,9,35,37,38' if i == 1 else '0,1,2,3,4,5,6,7,8'
                 assert req['parameters'] == dict(keys='X', fields=fields)
-        sleep.assert_called_once_with(0.6)  # Baseline pacing only.
-        audit.assert_not_called()
+        if delayed:
+            assert [c.args for c in sleep.call_args_list] == [(0.6,), (901,)]
+            audit.assert_called_once()
+        else:
+            sleep.assert_called_once_with(0.6)  # Baseline pacing only.
+            audit.assert_not_called()
         if status != 200 or fail in ('decode', 'destination', 'empty'):
             connect.assert_not_called()
         else:
@@ -139,6 +177,7 @@ def observe(request, local_grants, monkeypatch, capsys, caplog):
             options = connect.await_args.kwargs
             assert options['ssl'].verify_mode == ssl.CERT_REQUIRED and options['ssl'].check_hostname
             assert options['create_protocol'] is pilot._NoRedirect
+            assert options['close_timeout'] == 1
         assert sock.close.await_count == (1 if services else 0)
         report, *rows = map(json.loads, output.out.splitlines())
         if dual:
@@ -150,9 +189,14 @@ def observe(request, local_grants, monkeypatch, capsys, caplog):
             assert 'startup_completed' not in report
         assert report['baseline_read_failed'] == ([] if baseline == 200 else ['X'])
         assert report['dropped']['Y'] == 'invalid_atr'
-        if fail != 'after_open':
+        if delayed:
+            assert rows == [{'compared': True}, {}]
+        if fail not in ('after_open', 'ended', 'cancel_capture'):
             assert not report['reached_open']
             assert report['dropped'] == {'Y': 'invalid_atr'}
+        if not services:
+            assert report['cleanup'] == 'not_needed' and report['cleanup_reason'] == 'no_socket'
+            assert report['local_closed'] is report['socket_close_code'] is None
         if report['status'] == 'startup_failed':
             assert not rows and 'subscribed_utc_ns' not in report
         return report, services
@@ -195,9 +239,10 @@ def test_failure_after_successful_preferences(observe, failure, stage, code, sen
 
 
 def test_close_failure_preserves_original_stage(observe):
-    report, _ = observe(fail='ADMIN', close_error=True)
+    report, _ = observe(fail='ADMIN', cleanup='error', expect_exit=1)
     assert report['status'] == 'startup_failed' and report['startup_stage'] == 'socket_login'
     assert report['socket_close_failed'] and report['http_status'] is None
+    assert report['cleanup_reason'] == 'exception' and report['local_closed'] is False
 
 
 @pytest.mark.parametrize('after_open', [False, True])
@@ -215,10 +260,47 @@ def test_subscribed_disconnect_and_symbol_drops(observe, after_open):
 def test_websocket_redirect_is_not_followed(monkeypatch):
     async def handshake():
         protocol = pilot._NoRedirect()
-        monkeypatch.setattr(pilot.WebSocketClientProtocol, 'read_http_response',
+        monkeypatch.setattr(pilot.shutdown.ObserverProtocol, 'read_http_response',
                             AsyncMock(return_value=(302, {'Location': 'wss://PRIVATE.invalid'})))
         with pytest.raises(InvalidStatusCode) as caught:
             await protocol.read_http_response()
         assert caught.value.status_code == 302
 
     asyncio.run(handshake())
+
+
+@pytest.mark.parametrize('cleanup,reason,delayed,exit_code', [
+    (None, 'normal', True, 0), ('bad', 'unexpected_code', True, 1),
+    ('missing', 'missing_code', True, 1), ('open', 'still_open', False, 1),
+    ('abort', 'still_open', False, 1), ('error', 'exception', False, 1),
+    ('exception_closed', 'exception', False, 1), ('cancel', 'cancelled', False, 130)])
+def test_pilot_shutdown_after_capture(observe, cleanup, reason, delayed, exit_code):
+    report, _ = observe(fail='ended', cleanup=cleanup, delayed=delayed, expect_exit=exit_code)
+    assert report['status'] == 'ended' and report['reached_open']
+    assert report['preopen_lead_s'] == 90 and report['max_message_gap_ms'] == 10000
+    assert report['cleanup_reason'] == reason and report['cleanup_s'] < .5
+    assert report['local_closed'] == (cleanup not in ('open', 'error'))
+    assert report['abort_attempted'] == (cleanup == 'abort')
+    if cleanup:
+        assert report['cleanup'] == 'failed' and report['live_counts']['X']['bar'] == 1
+
+
+def test_cancel_with_bar_never_audits(observe):
+    r, _ = observe(fail='cancel_capture', expect_exit=130)
+    assert r['status'] == 'partial' and r['cancelled'] and r['cleanup'] == 'closed'
+    assert r['live_counts']['X']['bar'] == 1
+
+
+def test_disconnect_and_bad_close_without_bars(observe):
+    r, _ = observe(fail='after_open', cleanup='bad', expect_exit=1)
+    assert r['status'] == 'partial' and r['failure'] == 'ConnectionError'
+    assert r['cleanup_reason'] == 'unexpected_code' and r['socket_close_code'] == 1006
+    assert r['live_counts']['X']['disconnect'] == 1
+
+
+def test_abort_error_preserves_denial(observe):
+    r, _ = observe(fail='CHART_EQUITY', cleanup='abort_error', expect_exit=1)
+    assert r['status'] == 'startup_failed' and r['startup_stage'] == 'chart_subscription'
+    assert r['http_status'] is None and r['cleanup_reason'] == 'exception'
+    assert r['abort_attempted'] and r['abort_result'] == 'exception'
+    assert r['local_closed'] is False

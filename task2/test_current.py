@@ -204,7 +204,7 @@ def test_preopen_through_delayed_audit_offline(monkeypatch, capsys):
             return machine().baseline
 
     class Stream:
-        _socket = None
+        _socket = SimpleNamespace(closed=True, close_code=1000)
 
         def __init__(self, *args, **kwargs):
             pass

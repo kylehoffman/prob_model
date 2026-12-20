@@ -1,0 +1,43 @@
+{
+  "schema": "p15-manifest-v1",
+  "sessions": [
+    {
+      "director": {
+        "counts": true,
+        "note": "synthetic adjudication example"
+      },
+      "session": "2026-12-07"
+    },
+    {
+      "director": {
+        "counts": null
+      },
+      "session": "2026-12-08"
+    },
+    {
+      "director": {
+        "counts": false
+      },
+      "session": "2026-12-09"
+    },
+    {
+      "director": {
+        "counts": null
+      },
+      "session": "2026-12-10"
+    },
+    {
+      "director": {
+        "counts": null
+      },
+      "session": "2026-12-11"
+    },
+    {
+      "director": {
+        "counts": null
+      },
+      "session": "2026-12-14"
+    }
+  ],
+  "synthetic": true
+}

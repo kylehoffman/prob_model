@@ -17,6 +17,10 @@ class GrantError(ValueError):
     """Only fixed, operator-safe messages."""
 
 
+class StaleGrant(GrantError):
+    """A valid envelope with insufficient remaining lifetime."""
+
+
 @contextmanager
 def quiet_logs():
     previous = logging.root.manager.disable
@@ -51,7 +55,7 @@ def check_paths():
         raise GrantError('Unsafe scanner or observer path.')
 
 
-def validate(grant, role):
+def validate(grant, role, *, min_remaining=0):
     try:
         token = grant['token']
         access, expiry = token['access_token'], token['expires_at']
@@ -61,12 +65,15 @@ def validate(grant, role):
             raise ValueError
     except (KeyError, ValueError, TypeError, OverflowError):
         raise GrantError(f'Invalid {role} bearer or expiry.') from None
-    if expiry <= time.time() + 60:
-        raise GrantError(f'{role} bearer expired or at most 60s remaining. No refresh attempted.')
+    remaining = expiry - time.time()
+    if remaining <= 60:
+        raise StaleGrant(f'{role} bearer expired or at most 60s remaining. No refresh attempted.')
+    if remaining < min_remaining:
+        raise StaleGrant('Insufficient grant lifetime. No refresh attempted.')
     return access
 
 
-def _load(path, role, *, private):
+def _load(path, role, *, private, min_remaining=0):
     try:
         if private:
             check_paths()
@@ -74,11 +81,11 @@ def _load(path, role, *, private):
         grant = json.loads(raw)
     except (OSError, ValueError, RuntimeError):
         raise GrantError(f'Missing, unsafe or unreadable {role} grant.') from None
-    return validate(grant, role)
+    return validate(grant, role, min_remaining=min_remaining)
 
 
-def observer():
-    return _load(OBSERVER, 'observer', private=True)
+def observer(*, min_remaining=0):
+    return _load(OBSERVER, 'observer', private=True, min_remaining=min_remaining)
 
 
 def pair():

@@ -1,0 +1,39 @@
+{
+  "baseline_read_failed": [],
+  "board": {
+    "candidate_exclusions": {},
+    "eligible": [
+      "AAA",
+      "BBB"
+    ],
+    "name": "SYNTH"
+  },
+  "clock": {
+    "after": {
+      "offset_ms": 2.7,
+      "uncertainty_ms": 8.5
+    },
+    "before": {
+      "offset_ms": 3.1,
+      "uncertainty_ms": 9.0
+    }
+  },
+  "connection": {
+    "abort_result": "not_needed",
+    "cleanup": "not_needed",
+    "cleanup_reason": "no_socket",
+    "exit_code": 0,
+    "http_status": 401,
+    "local_closed": null,
+    "max_wall_drift_ms": 0.0,
+    "reached_open": false,
+    "requested_symbols": 2,
+    "socket_close_code": null,
+    "startup_stage": "login",
+    "status": "startup_failed"
+  },
+  "schema": "p15-session-v1",
+  "session": "2026-12-09",
+  "symbols": {},
+  "synthetic": true
+}

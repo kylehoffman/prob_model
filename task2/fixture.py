@@ -99,8 +99,16 @@ def current_trial():
                 later=result['volume']['decision_minutes'])
 
 
+def press_trial():
+    result = compare(*fixture(), press_diagnostics=True)
+    return dict(synthetic=True, session=str(DAY), symbol='FIXTURE',
+                press_diagnostics=result['press_diagnostics'])
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--current', action='store_true')
-    print(json.dumps(current_trial() if parser.parse_args().current else run(),
-                     indent=2, sort_keys=True))
+    mode = parser.add_mutually_exclusive_group()
+    parser.set_defaults(trial=run)
+    mode.add_argument('--current', action='store_const', dest='trial', const=current_trial)
+    mode.add_argument('--press-diagnostics', action='store_const', dest='trial', const=press_trial)
+    print(json.dumps(parser.parse_args().trial(), indent=2, sort_keys=True))

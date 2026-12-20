@@ -14,10 +14,9 @@ import certifi
 import httpx
 from schwab.streaming import StreamClient
 from websockets.exceptions import InvalidHandshake, InvalidStatus
-from websockets.legacy.client import WebSocketClientProtocol
 from websockets.legacy.exceptions import InvalidStatusCode
 
-from . import grants
+from . import grants, press, shutdown
 from .adapters import MS, Schwab, sip_stream
 from .compare import compare, features
 from .core import Engine
@@ -74,6 +73,9 @@ class StreamAccess:
             r = _get(grants.PREFERENCES, self.token_metadata.token['access_token'])
         except (httpx.RequestError, OSError):
             raise PreferencesFailure() from None
+        return self._validate_preferences(r, t0)
+
+    def _validate_preferences(self, r, t0):
         if r.status_code != 200:
             raise PreferencesFailure(r.status_code)
         t1 = time.time_ns()
@@ -123,7 +125,7 @@ class ReadOnly(MarketAccess, StreamAccess):
         StreamAccess.__init__(self, access)
 
 
-class _NoRedirect(WebSocketClientProtocol):
+class _NoRedirect(shutdown.ObserverProtocol):
     async def read_http_response(self):
         status, headers = await super().read_http_response()
         if 300 <= status < 400:
@@ -134,7 +136,19 @@ class _NoRedirect(WebSocketClientProtocol):
 class ObserverStream(StreamClient):
     async def login(self):
         # The installed legacy WebSocket connector otherwise follows redirects.
-        await super().login(websocket_connect_args={'create_protocol': _NoRedirect})
+        await super().login(websocket_connect_args={'create_protocol': _NoRedirect,
+                                                    'close_timeout': shutdown.INTERVAL})
+
+
+def level_one_fields():
+    return [f for f in StreamClient.LevelOneEquityFields if f.value in (0,1,2,3,8,9,35,37,38)]
+
+
+def _has_socket(client):
+    try:
+        return getattr(client, '_socket', None) is not None
+    except shutdown.ERRORS:
+        return False
 
 
 def _startup_failure(exc, stage, client):
@@ -144,7 +158,7 @@ def _startup_failure(exc, stage, client):
         # login() also decodes and extracts preferences before opening a socket.
         if isinstance(exc, PreferencesFailure):
             stage, code = 'preferences', exc.status
-        elif isinstance(exc, InvalidHandshake) or client._socket is not None:
+        elif isinstance(exc, InvalidHandshake) or _has_socket(client):
             stage = 'socket_login'
             if isinstance(exc, InvalidStatusCode):
                 code = exc.status_code
@@ -193,7 +207,7 @@ async def capture(api, streams, start, connection, factory=ObserverStream):
         client = factory(api, ssl_context=ssl.create_default_context(cafile=certifi.where()))
         client.add_level_one_equity_handler(handle)
         client.add_chart_equity_handler(handle)
-        fields = [f for f in StreamClient.LevelOneEquityFields if f.value in (0,1,2,3,8,9,35,37,38)]
+        fields = level_one_fields()
         if time.time_ns() >= start:
             raise ValueError("late subscription")
         async with asyncio.timeout(min(45, (start-time.time_ns())/S)):
@@ -235,7 +249,9 @@ async def capture(api, streams, start, connection, factory=ObserverStream):
             last = now
         connection['status'] = ('ended' if time.time_ns() >= stop and
                                 not connection.get('timing_gap') else 'partial')
-    except Exception as exc:
+    except shutdown.ERRORS as exc:
+        if isinstance(exc, (asyncio.CancelledError, KeyboardInterrupt)):
+            connection['cancelled'] = True
         mark('disconnect')
         if 'subscribed_utc_ns' in connection:
             connection.update(status='partial', failure=type(exc).__name__)
@@ -244,14 +260,9 @@ async def capture(api, streams, start, connection, factory=ObserverStream):
     finally:
         connection['max_wall_drift_ms'] = skew/MS
         connection['reached_open'] = 'subscribed_utc_ns' in connection and time.time_ns() >= start
-        # Close only the socket opened by this process. No logout on another connection.
-        if client is not None and client._socket is not None:
-            try:
-                await client._socket.close()
-            except Exception:
-                if connection['status'] != 'startup_failed':
-                    raise
-                connection['socket_close_failed'] = True
+        connection.update(await shutdown.cleanup(client))
+        if connection['cleanup'] == 'failed' and connection['status'] == 'startup_failed':
+            connection['socket_close_failed'] = True
 
 
 def field_sanity(adapter, atr, base):
@@ -283,7 +294,7 @@ def field_sanity(adapter, atr, base):
                 future_source_counts={k: sum(x < 0 for x in xs) for k, xs in lags.items()})
 
 
-def audit(day, streams, atr, live_bases, h, genuine=None):
+def audit(day, streams, atr, live_bases, h, genuine=None, *, press_diagnostics=False):
     """genuine maps symbols to authorized (UTC ns, request ID) pairs if available."""
     start = opening(day)
     symbols = list(streams)
@@ -303,9 +314,13 @@ def audit(day, streams, atr, live_bases, h, genuine=None):
                       field_sanity=sanity, source_to_handler_ms=sanity['level_one_lag_ms']['trade'])
         try:
             report.update(compare(start, atr[s], adapter.events, sip_stream(h, day, s, start, stats),
-                                  (live_bases[s], ref_base), keys, include_current=True))
+                                  (live_bases[s], ref_base), keys, include_current=True,
+                                  press_diagnostics=press_diagnostics))
         except (Truncated, KeyError, ValueError, TypeError) as exc:
             report['reference_failed_or_truncated'] = type(exc).__name__
+            if press_diagnostics:
+                report['press_diagnostics'] = dict(version=press.VERSION, status='unavailable',
+                                                   reason='reference_failed_or_truncated')
             engine = Engine(start, atr[s], live_bases[s])
             rows = list(views(engine, adapter.events, keys, include_current=True))
             report['live_only'] = {
@@ -316,7 +331,7 @@ def audit(day, streams, atr, live_bases, h, genuine=None):
 
 
 @grants.quiet_logs()
-def run(day, key_file, *, dual_app=False):
+def run(day, key_file, *, dual_app=False, press_diagnostics=False):
     if day not in mornings() or time.time_ns() >= opening(day):
         raise SystemExit("Outside pilot dates or already at/after open. No subscription.")
     start = opening(day)
@@ -353,19 +368,34 @@ def run(day, key_file, *, dual_app=False):
         for s, adapter in streams.items():
             if not adapter.stats['trade_observations'] or not adapter.stats['bar']:
                 dropped[s] = 'no_RTH_trade_or_chart'
+    failed = connection['cleanup'] == 'failed'
+    cancelled = connection.get('cancelled') or connection['cleanup_reason'] == 'cancelled'
+    subscribed = 'subscribed_utc_ns' in connection
+    if subscribed and (failed or cancelled or connection['local_closed'] is not True):
+        connection['live_counts'] = {s: a.stats for s, a in streams.items()}
     print(json.dumps(connection), flush=True)
-    if 'subscribed_utc_ns' not in connection:
+    if cancelled:
+        raise SystemExit(130)
+    # A bad or absent peer code alone doesn't invalidate captured data.
+    if not subscribed:
+        if failed:
+            raise SystemExit(1)
         return
+    if (connection['local_closed'] is not True or
+            connection['cleanup_reason'] not in ('normal', 'unexpected_code', 'missing_code')):
+        raise SystemExit(1)
     if not any(a.stats['bar'] for a in streams.values()):
         for s, adapter in streams.items():
             print(json.dumps(dict(session=str(day), symbol=s, live_counts=adapter.stats,
                                   field_sanity=field_sanity(adapter, atr[s], live_bases[s]))),
                   flush=True)
-        return
-    time.sleep(max(0, (start+75*MIN+S-time.time_ns())/S))
-    for report in audit(day, streams, atr, live_bases, h):
-        print(json.dumps(report), flush=True)
-    print(json.dumps(h.counts))
+    else:
+        time.sleep(max(0, (start+75*MIN+S-time.time_ns())/S))
+        for report in audit(day, streams, atr, live_bases, h, press_diagnostics=press_diagnostics):
+            print(json.dumps(report), flush=True)
+        print(json.dumps(h.counts))
+    if failed:
+        raise SystemExit(1)
 
 
 def main():
@@ -374,6 +404,8 @@ def main():
     parser.add_argument('--dual-app', action='store_true',
                         help='Use separate scanner and observer grants')
     parser.add_argument('--observe', action='store_true')
+    parser.add_argument('--press-diagnostics', action='store_true',
+                        help='Include aggregate price and trade age at keydown in the delayed audit')
     parser.add_argument('--exclusive-stream', action='store_true',
                         help='Schwab streamer is available exclusively for this pilot')
     args = parser.parse_args()
@@ -399,7 +431,8 @@ def main():
     if not args.exclusive_stream:
         raise SystemExit('No subscription without an exclusive stream.')
     try:
-        run(dt.datetime.now(ET).date(), args.key_file, dual_app=args.dual_app)
+        run(dt.datetime.now(ET).date(), args.key_file, dual_app=args.dual_app,
+            press_diagnostics=args.press_diagnostics)
     except grants.GrantError as exc:
         raise SystemExit(str(exc)) from None
     except Exception:

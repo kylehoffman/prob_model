@@ -4,7 +4,7 @@ from dataclasses import replace
 from heapq import merge
 from itertools import tee, zip_longest
 
-from . import current
+from . import current, press
 from .adapters import MS, policy
 from .core import Engine, Event
 from .inputs import S, MIN
@@ -126,19 +126,24 @@ def zero_trade_delay(events, start):
     return merge(others, trades, key=lambda e: e.received)
 
 
-def compare(start, atr, live_events, reference, bases, genuine=(), *, include_current=False):
+def compare(start, atr, live_events, reference, bases, genuine=(), *, include_current=False,
+            press_diagnostics=False):
+    include_current = include_current or press_diagnostics
     genuine = list(genuine)
     live_events = list(live_events)
     live = Engine(start, atr, bases[0])
     actual, now = {}, {}
+    live_snapshots = {} if press_diagnostics else None
     for key, state, observation in current.views(live, live_events, genuine,
-                                                 include_current=include_current):
+                                                 include_current=include_current,
+                                                 snapshots=live_snapshots):
         actual[key] = state
         if include_current:
             now[key] = observation
     arms = {'native': (0, 0), 'fixed': (0, 0), 'fixed_delay250ms': (250*MS, 0),
             'fixed_sample1s': (0, S)}
     engines, runners = {}, {}
+    ref_snapshots = {name: {} if press_diagnostics else None for name in arms}
     for (name, timing), stream in zip(arms.items(), tee(reference, len(arms))):
         fixed = name != 'native'
         engine = engines[name] = Engine(start, atr, bases[1], fixed)
@@ -146,7 +151,8 @@ def compare(start, atr, live_events, reference, bases, genuine=(), *, include_cu
         if fixed and live.edges:
             override = Event('edges', live.lock_time, live.lock_time, live.edges)
             events = merge([override], events, key=lambda e: e.received)
-        runners[name] = current.views(engine, events, genuine, include_current=include_current)
+        runners[name] = current.views(engine, events, genuine, include_current=include_current,
+                                      snapshots=ref_snapshots[name])
     # Consume the branches together to bound the SIP buffer to the policy delay.
     results = {name: {} for name in arms}
     observations = {name: {} for name in arms}
@@ -157,6 +163,9 @@ def compare(start, atr, live_events, reference, bases, genuine=(), *, include_cu
                 observations[name][key] = observation
     native = engines['native']
     out = dict(live_stats=live.stats, reference_stats=native.stats, comparisons={})
+    if press_diagnostics:
+        out['press_diagnostics'] = dict(version=press.VERSION, status='available',
+                                        arms={name: {} for name in arms})
     if live.edges and native.edges:
         out['abs_edge_error_R'] = [float(abs(x-y)/live.risk)
                                   for x, y in zip(live.edges, native.edges)]
@@ -175,6 +184,9 @@ def compare(start, atr, live_events, reference, bases, genuine=(), *, include_cu
                     live=current.coverage(now[k] for k in keys),
                     reference=current.coverage(other[k] for k in keys),
                     pairs=current.paired((k[0]-start, now[k], other[k]) for k in keys))
+                if press_diagnostics:
+                    out['press_diagnostics']['arms'][name][kind] = press.paired(
+                        keys, now, other, live_snapshots, ref_snapshots[name], live.risk)
                 if kind == 'grid':
                     report[kind]['current']['first_suppression_minute'] = dict(
                         live=current.suppression_minutes(now, start),

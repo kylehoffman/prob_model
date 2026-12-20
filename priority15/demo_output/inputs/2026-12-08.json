@@ -1,0 +1,915 @@
+{
+  "baseline_read_failed": [],
+  "board": {
+    "candidate_exclusions": {},
+    "eligible": [
+      "AAA",
+      "BBB"
+    ],
+    "name": "SYNTH"
+  },
+  "clock": {
+    "after": null,
+    "before": {
+      "offset_ms": 3.1,
+      "uncertainty_ms": 9.0
+    }
+  },
+  "connection": {
+    "abort_attempted": false,
+    "abort_result": "not_needed",
+    "cleanup": "closed",
+    "cleanup_reason": "normal",
+    "exit_code": 0,
+    "http_server_minus_local_ms": [
+      -640.0,
+      410.0
+    ],
+    "local_closed": true,
+    "max_wall_drift_ms": 4.2,
+    "reached_open": true,
+    "requested_symbols": 2,
+    "socket_close_code": 1000,
+    "status": "ended"
+  },
+  "schema": "p15-session-v1",
+  "session": "2026-12-08",
+  "symbols": {
+    "AAA": {
+      "current": {
+        "fixed": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 18
+              }
+            },
+            "both_outside": 19,
+            "change_pairs": 18,
+            "change_sign_mismatch": 2,
+            "different_side": 1,
+            "left_outside": 22,
+            "requests": 3300,
+            "right_outside": 21,
+            "same_side": 18,
+            "same_side_without_history": 0
+          }
+        },
+        "fixed_delay250ms": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 18
+              }
+            },
+            "both_outside": 19,
+            "change_pairs": 18,
+            "change_sign_mismatch": 2,
+            "different_side": 1,
+            "left_outside": 22,
+            "requests": 3300,
+            "right_outside": 21,
+            "same_side": 18,
+            "same_side_without_history": 0
+          }
+        },
+        "fixed_sample1s": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 18
+              }
+            },
+            "both_outside": 19,
+            "change_pairs": 18,
+            "change_sign_mismatch": 2,
+            "different_side": 1,
+            "left_outside": 22,
+            "requests": 3300,
+            "right_outside": 21,
+            "same_side": 18,
+            "same_side_without_history": 0
+          }
+        },
+        "native": {
+          "genuine": {
+            "abs_error": {
+              "change": {
+                "n": 0
+              }
+            },
+            "both_outside": 0,
+            "change_pairs": 0,
+            "change_sign_mismatch": 0,
+            "different_side": 0,
+            "left_outside": 0,
+            "requests": 0,
+            "right_outside": 0,
+            "same_side": 0,
+            "same_side_without_history": 0
+          },
+          "grid": {
+            "abs_error": {
+              "change": {
+                "n": 18
+              }
+            },
+            "both_outside": 19,
+            "change_pairs": 18,
+            "change_sign_mismatch": 2,
+            "different_side": 1,
+            "left_outside": 22,
+            "requests": 3300,
+            "right_outside": 21,
+            "same_side": 18,
+            "same_side_without_history": 0
+          }
+        }
+      },
+      "outcome": "compared",
+      "press": {
+        "arms": {
+          "fixed": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "long": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.01
+                },
+                "short": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.4
+                }
+              },
+              "left_only": 3,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 22,
+                  "stale": 3278
+                },
+                "unknown_history": 0
+              },
+              "neither": 3276,
+              "opposite_side": 1,
+              "opposite_side_over_union": 0.041666666666666664,
+              "outside_union": 24,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 21,
+                  "stale": 3279
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 2,
+              "same_side": 18,
+              "same_side_over_union": 0.75,
+              "same_side_unknown_history": 0
+            }
+          },
+          "fixed_delay250ms": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "long": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.01
+                },
+                "short": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.4
+                }
+              },
+              "left_only": 3,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 22,
+                  "stale": 3278
+                },
+                "unknown_history": 0
+              },
+              "neither": 3276,
+              "opposite_side": 1,
+              "opposite_side_over_union": 0.041666666666666664,
+              "outside_union": 24,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 21,
+                  "stale": 3279
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 2,
+              "same_side": 18,
+              "same_side_over_union": 0.75,
+              "same_side_unknown_history": 0
+            }
+          },
+          "fixed_sample1s": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "long": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.01
+                },
+                "short": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.4
+                }
+              },
+              "left_only": 3,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 22,
+                  "stale": 3278
+                },
+                "unknown_history": 0
+              },
+              "neither": 3276,
+              "opposite_side": 1,
+              "opposite_side_over_union": 0.041666666666666664,
+              "outside_union": 24,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 21,
+                  "stale": 3279
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 2,
+              "same_side": 18,
+              "same_side_over_union": 0.75,
+              "same_side_unknown_history": 0
+            }
+          },
+          "native": {
+            "genuine": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "long": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "short": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                }
+              },
+              "left_only": 0,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "neither": 0,
+              "opposite_side": 0,
+              "opposite_side_over_union": null,
+              "outside_union": 0,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 0,
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "outside_unknown_history": 0,
+                "status": {},
+                "unknown_history": 0
+              },
+              "requests": 0,
+              "right_only": 0,
+              "same_side": 0,
+              "same_side_over_union": null,
+              "same_side_unknown_history": 0
+            },
+            "grid": {
+              "abs_E_error_R": {
+                "all": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "gt_500_le_1000ms": {
+                  "median": null,
+                  "n": 0,
+                  "p95": null
+                },
+                "le_500ms": {
+                  "median": 0.01,
+                  "n": 18,
+                  "p95": 0.4
+                },
+                "long": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.01
+                },
+                "short": {
+                  "median": 0.01,
+                  "n": 9,
+                  "p95": 0.4
+                }
+              },
+              "left_only": 3,
+              "live": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 22,
+                  "median": 300.0,
+                  "n": 22,
+                  "p95": 300.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 22,
+                  "stale": 3278
+                },
+                "unknown_history": 0
+              },
+              "neither": 3276,
+              "opposite_side": 1,
+              "opposite_side_over_union": 0.041666666666666664,
+              "outside_union": 24,
+              "reference": {
+                "age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_age_ms": {
+                  "gt_500_le_1000ms": 0,
+                  "le_500ms": 21,
+                  "median": 400.0,
+                  "n": 21,
+                  "p95": 400.0
+                },
+                "outside_unknown_history": 0,
+                "status": {
+                  "ok": 21,
+                  "stale": 3279
+                },
+                "unknown_history": 0
+              },
+              "requests": 3300,
+              "right_only": 2,
+              "same_side": 18,
+              "same_side_over_union": 0.75,
+              "same_side_unknown_history": 0
+            }
+          }
+        },
+        "status": "available",
+        "version": "press-v1"
+      },
+      "strict": {
+        "fixed": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 19,
+            "different_side": 1,
+            "live_unavailable": 3278,
+            "reference_unavailable": 3279,
+            "requests": 3300
+          }
+        },
+        "fixed_delay250ms": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 19,
+            "different_side": 1,
+            "live_unavailable": 3278,
+            "reference_unavailable": 3279,
+            "requests": 3300
+          }
+        },
+        "fixed_sample1s": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 19,
+            "different_side": 1,
+            "live_unavailable": 3278,
+            "reference_unavailable": 3279,
+            "requests": 3300
+          }
+        },
+        "native": {
+          "genuine": {
+            "both_outside": 0,
+            "different_side": 0,
+            "live_unavailable": 0,
+            "reference_unavailable": 0,
+            "requests": 0
+          },
+          "grid": {
+            "both_outside": 19,
+            "different_side": 1,
+            "live_unavailable": 3278,
+            "reference_unavailable": 3279,
+            "requests": 3300
+          }
+        }
+      }
+    },
+    "BBB": {
+      "exception_class": "KeyError",
+      "live_only_present": true,
+      "outcome": "reference_failed_or_truncated",
+      "press": {
+        "reason": "reference_failed_or_truncated",
+        "status": "unavailable",
+        "version": "press-v1"
+      },
+      "sip_counts": {
+        "later_eligible": 118,
+        "later_prints": 120
+      }
+    }
+  },
+  "synthetic": true
+}

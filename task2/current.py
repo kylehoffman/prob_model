@@ -8,7 +8,7 @@ from .inputs import MIN
 from .volume import sign, summary
 
 
-def views(strict, events, genuine=(), *, include_current=False):
+def views(strict, events, genuine=(), *, include_current=False, snapshots=None):
     """Consume even a paginated source once. Keep both clocks at the same key."""
     if not include_current:
         for key, state in decisions(strict, events, genuine):
@@ -21,6 +21,10 @@ def views(strict, events, genuine=(), *, include_current=False):
                                          decisions(current, right, genuine), strict=True):
         if key != other:
             raise ValueError("unaligned decision keys")
+        if snapshots is not None and now.status in ('ok', 'inside'):
+            # Both iterators are paused at this key. Keep only an eligible E
+            # and its source time, never the mutable engine or the event.
+            snapshots[key] = (current.last.value[0], current.last.at)
         yield key, state, now
 
 
