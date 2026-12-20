@@ -1,0 +1,65 @@
+{
+  "schema": "p11-synthetic-v1",
+  "class_order": [
+    "target",
+    "stop",
+    "unresolved"
+  ],
+  "feature_order": [
+    "seconds_left",
+    "side",
+    "or_atr",
+    "signed_vwap_atr",
+    "log_open_rvol",
+    "log_minute_rvol",
+    "log_rvol_change",
+    "extension_r"
+  ],
+  "request": {
+    "request_id": "sim-001",
+    "session": "2025-02-04",
+    "security_id": "fictional-01",
+    "t_ns": 1738679760000000000,
+    "cutoff_ns": 1738683000000000000,
+    "side": 1,
+    "entry": "101.18",
+    "atr": "4.00",
+    "features": [
+      3240,
+      1,
+      0.5,
+      0.17,
+      1.0986122886681098,
+      1.0986122886681098,
+      0.4054651081081645,
+      0.3
+    ]
+  },
+  "path": {
+    "complete_to_cutoff": true,
+    "trades": [
+      [
+        1738679760000000000,
+        "102.10"
+      ],
+      [
+        1738679761000000000,
+        "100.99"
+      ],
+      [
+        1738679762000000000,
+        "102.08"
+      ],
+      [
+        1738679763000000000,
+        "100.58"
+      ]
+    ]
+  },
+  "expected_label": {
+    "request_id": "sim-001",
+    "outcome": "target",
+    "reason": null,
+    "hit_ns": 1738679762000000000
+  }
+}

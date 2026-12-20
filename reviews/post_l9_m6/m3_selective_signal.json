@@ -1,0 +1,221 @@
+{
+ "known_later": 1151,
+ "baseline": {
+  "h1_status": "hold",
+  "h1_later": null,
+  "m3_holds": [
+   "all",
+   "first_key_later"
+  ],
+  "later_reasons": [],
+  "later_outer": {
+   "resolved": [
+    -0.31071206894064324,
+    -0.2916712401200487
+   ],
+   "nll": [
+    -0.18383197876223864,
+    -0.17283557481925252
+   ]
+  },
+  "later_coverage": {
+   "paired": 0.9211517761033369,
+   "known": 0.9933701657458563,
+   "resolved": 0.5767519466073415
+  },
+  "tipping": {
+   "W": 664,
+   "observed": -0.30324023574231657,
+   "unknown": 7,
+   "capable": 7,
+   "floor": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   },
+   "sign": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   }
+  }
+ },
+ "selective_0.01": {
+  "hidden": 12,
+  "h1_status": "hold",
+  "h1_later": "inconclusive",
+  "m3_holds": [
+   "all",
+   "first_key_later",
+   "later"
+  ],
+  "later_reasons": [
+   "inconclusive"
+  ],
+  "later_outer": {
+   "resolved": [
+    -0.3518919444513661,
+    -0.2916566889744255
+   ],
+   "nll": [
+    -0.20785686448355553,
+    -0.17283557481925252
+   ]
+  },
+  "later_coverage": {
+   "paired": 0.9211517761033369,
+   "known": 0.9830570902394108,
+   "resolved": 0.5724719101123595
+  },
+  "tipping": {
+   "W": 652,
+   "observed": -0.3426217124863944,
+   "unknown": 19,
+   "capable": 19,
+   "floor": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   },
+   "sign": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   }
+  }
+ },
+ "selective_0.02": {
+  "hidden": 23,
+  "h1_status": "hold",
+  "h1_later": "inconclusive",
+  "m3_holds": [
+   "all",
+   "first_key_later",
+   "later"
+  ],
+  "later_reasons": [
+   "inconclusive",
+   "label coverage"
+  ],
+  "later_outer": {
+   "resolved": [
+    -0.38240816514160697,
+    -0.2916565860523114
+   ],
+   "nll": [
+    -0.22561657872901586,
+    -0.17283557481925252
+   ]
+  },
+  "later_coverage": {
+   "paired": 0.9211517761033369,
+   "known": 0.9744014732965008,
+   "resolved": 0.5690826727066818
+  },
+  "tipping": {
+   "W": 641,
+   "observed": -0.3751092314025128,
+   "unknown": 30,
+   "capable": 30,
+   "floor": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   },
+   "sign": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   }
+  }
+ },
+ "selective_0.05": {
+  "hidden": 58,
+  "h1_status": "hold",
+  "h1_later": "inconclusive",
+  "m3_holds": [
+   "all",
+   "first_key_later",
+   "later"
+  ],
+  "later_reasons": [
+   "inconclusive",
+   "label coverage"
+  ],
+  "later_outer": {
+   "resolved": [
+    -0.46985636655589275,
+    -0.2915796393470594
+   ],
+   "nll": [
+    -0.2755883646768029,
+    -0.17283557481925252
+   ]
+  },
+  "later_coverage": {
+   "paired": 0.9211517761033369,
+   "known": 0.9451197053406998,
+   "resolved": 0.5565268065268065
+  },
+  "tipping": {
+   "W": 606,
+   "observed": -0.4630688557875666,
+   "unknown": 65,
+   "capable": 65,
+   "floor": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   },
+   "sign": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   }
+  }
+ },
+ "selective_0.1": {
+  "hidden": 115,
+  "h1_status": "hold",
+  "h1_later": null,
+  "m3_holds": [
+   "all",
+   "first_key_later",
+   "later"
+  ],
+  "later_reasons": [
+   "label coverage"
+  ],
+  "later_outer": {
+   "resolved": [
+    -0.48456068693461957,
+    -0.1654833381326712
+   ],
+   "nll": [
+    -0.3207731560628016,
+    -0.12415534942884214
+   ]
+  },
+  "later_coverage": {
+   "paired": 0.9211517761033369,
+   "known": 0.8948434622467771,
+   "resolved": 0.5781057810578106
+  },
+  "tipping": {
+   "W": 598,
+   "observed": -0.4695605292194926,
+   "unknown": 122,
+   "capable": 122,
+   "floor": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   },
+   "sign": {
+    "add": null,
+    "fraction_unknown": null,
+    "fraction_capable": null
+   }
+  }
+ }
+}

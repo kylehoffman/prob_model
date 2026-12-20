@@ -1,0 +1,91 @@
+[
+  {
+    "digest": "af9768d01e35c8eaf4a9011b108a0a8dd519fad0467dc75908422bb6ea09b14f",
+    "run": "L9-synthetic-91027-480",
+    "step": "registered",
+    "utc": "2026-12-20T05:55:20.772564+00:00"
+  },
+  {
+    "artifact": {
+      "lock.json": "2c55288fb1aba57bf62c6bf8ae3c883270add83e9742eba3ef7b2f3c4edee0bd",
+      "manifest.json": "13bbd8d33ed65ac3a3a80ab9f410f96e8fd0c038cc954047d587bc7fd677c2b6",
+      "model.cbm": "ebf0c2b1fbc67a56afce3afc37ceabcee6bd083db6f9bf77dd7657bfd36758c8"
+    },
+    "inputs": {
+      "features.json": "f20d8edab3869407c473361d7f6aca15af14e46936a56ff88996e3362cc19642",
+      "receipts.json": "529f67f2a40f108fc8bbc79cd3baa601c4de76d1cb241200f4ee3b79550ff375",
+      "spec.json": "53b402b98f4afb788bedb010fd60c24432c39cb429ecd7fcb82e74106d5aa341"
+    },
+    "stable": "8ce01fffaa6338cf1380a5265a1ec63e54cdfeda3f8e486a0ba91d54b29292b2",
+    "step": "developed",
+    "support": {
+      "ids": "cf180c04d2a592e52b906935bb1cbcf4d1dbd61dbf109ca80ba15b1827d258ae",
+      "paired": 5733,
+      "sessions": 446,
+      "stale_ids": "6d85822e0271513d9e06397a8853bdb747a5ae3d1901f44f9855c31b45b9bedb",
+      "suppressed": 686,
+      "ticker_days": 4438
+    },
+    "tail_absent": true,
+    "utc": "2026-12-20T05:55:41.990479+00:00"
+  },
+  {
+    "end": 2086722000000000000,
+    "inputs": {
+      "features.json": "0be8679c7f238524d55d63d92956ac76bb6a3cc868ec6dc87b1348e42e7f3e84",
+      "spec.json": "90c8077f1f84018c7759aa702ccdad5238f2a57c2fc659922c8a0715918d9ef1"
+    },
+    "outcomes": "e43b90f56c5aabb48ec8d794430d143553c5d956ef8511fc27181812f5af5738",
+    "sessions": 480,
+    "step": "sealed",
+    "support": {
+      "ids": "d88bb77c4fa7845b9b680cc4de68588a6518d31ad2b28f243f2a98fef867762e",
+      "paired": 6025,
+      "sessions": 478,
+      "stale_ids": "9824241ec488acf0732a7b6faa50c09e4867700547aa0dc232bc1df7aec56578",
+      "suppressed": 732,
+      "ticker_days": 4701
+    },
+    "utc": "2026-12-20T05:55:55.968030+00:00"
+  },
+  {
+    "predictions": "fbc55744a50b248fa987053e6d32255fce47be6f0a0f50ff6010be048323a761",
+    "step": "scored",
+    "support": {
+      "ids": "d88bb77c4fa7845b9b680cc4de68588a6518d31ad2b28f243f2a98fef867762e",
+      "paired": 6025,
+      "sessions": 478,
+      "stale_ids": "9824241ec488acf0732a7b6faa50c09e4867700547aa0dc232bc1df7aec56578",
+      "suppressed": 732,
+      "ticker_days": 4701
+    },
+    "utc": "2026-12-20T05:56:03.169733+00:00"
+  },
+  {
+    "end": 2086722000000000000,
+    "report": "72ff3fd5ae0ff308c1d67b2fbb928d5bc70235dfa9e8b91c284913bb2f16bd85",
+    "step": "released",
+    "support": {
+      "class_days": [
+        1999,
+        1540,
+        1208
+      ],
+      "class_rows": [
+        2510,
+        1932,
+        1527
+      ],
+      "class_sessions": [
+        474,
+        468,
+        454
+      ],
+      "known": 5969,
+      "resolved": 4442,
+      "resolved_days": 3493,
+      "ticker_days": 4655
+    },
+    "utc": "2026-12-20T05:56:04.834298+00:00"
+  }
+]

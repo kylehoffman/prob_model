@@ -1,0 +1,163 @@
+{
+ "note": "Generated synthetic scenarios only. harm = archived L9 configuration; null and signal = scratch copies with plan.PROCESS changed. Point summaries, not power or market estimates.",
+ "harm": {
+  "h1": {
+   "later_harm": true,
+   "pooled": {
+    "directional": true,
+    "harm": false,
+    "insufficient_benefit": false,
+    "primary": false,
+    "reliable": true,
+    "status": "hold",
+    "triple": true
+   },
+   "status": "harm",
+   "veto": {
+    "first_key_later": "inconclusive",
+    "late": "hold",
+    "later": "harm"
+   }
+  },
+  "m3_holds": [
+   "all",
+   "first_key_later",
+   "later"
+  ],
+  "purges": {
+   "gap_before_resolution": 23,
+   "incomplete_coverage": 22,
+   "overlap": 3,
+   "pending": 4,
+   "unavailable": 4
+  },
+  "support": {
+   "class_days": [
+    1999,
+    1540,
+    1208
+   ],
+   "class_rows": [
+    2510,
+    1932,
+    1527
+   ],
+   "class_sessions": [
+    474,
+    468,
+    454
+   ],
+   "known": 5969,
+   "resolved": 4442,
+   "resolved_days": 3493,
+   "ticker_days": 4655
+  }
+ },
+ "null": {
+  "h1": {
+   "pooled": {
+    "status": "inconclusive",
+    "directional": false,
+    "primary": false,
+    "harm": false
+   },
+   "veto": {
+    "first": "inconclusive",
+    "initial": "inconclusive",
+    "first_key": "inconclusive",
+    "long": "inconclusive",
+    "short": "inconclusive",
+    "early": "inconclusive",
+    "late": "hold",
+    "age_low": "inconclusive",
+    "age_high": "inconclusive",
+    "lag_low": "inconclusive"
+   },
+   "later_harm": false,
+   "status": "hold"
+  },
+  "m3_holds": [
+   "all",
+   "first"
+  ],
+  "purges": {
+   "gap_before_resolution": 31,
+   "incomplete_coverage": 25,
+   "unavailable": 3,
+   "pending": 2,
+   "overlap": 4
+  },
+  "support": {
+   "known": 5856,
+   "ticker_days": 4746,
+   "class_rows": [
+    2013,
+    2095,
+    1748
+   ],
+   "resolved": 4108,
+   "resolved_days": 3328,
+   "class_days": [
+    1654,
+    1674,
+    1418
+   ],
+   "class_sessions": [
+    473,
+    471,
+    465
+   ]
+  }
+ },
+ "signal": {
+  "h1": {
+   "pooled": {
+    "status": "hold",
+    "primary": false,
+    "triple": true,
+    "reliable": true,
+    "directional": true,
+    "harm": false,
+    "insufficient_benefit": false
+   },
+   "veto": {
+    "first_key_later": "inconclusive",
+    "age_low": "inconclusive"
+   },
+   "later_harm": false,
+   "status": "hold"
+  },
+  "m3_holds": [
+   "all",
+   "first_key_later"
+  ],
+  "purges": {
+   "gap_before_resolution": 24,
+   "incomplete_coverage": 24,
+   "unavailable": 4,
+   "pending": 4,
+   "overlap": 3
+  },
+  "support": {
+   "known": 6034,
+   "ticker_days": 4687,
+   "class_rows": [
+    1926,
+    2304,
+    1804
+   ],
+   "resolved": 4230,
+   "resolved_days": 3323,
+   "class_days": [
+    1546,
+    1802,
+    1421
+   ],
+   "class_sessions": [
+    468,
+    474,
+    466
+   ]
+  }
+ }
+}

@@ -1,0 +1,239 @@
+{
+  "tree_hash": "5be7daf226cb7e669962a8fbb4c1e87c383521c0c9049698cd725c7ce8c19c3b",
+  "overall": {
+    "n": 7124,
+    "paired_ticker_day": {
+      "nll": {
+        "delta": -0.0912,
+        "H": 0.0172
+      },
+      "resolved": {
+        "delta": -0.0226,
+        "H": 0.0074
+      }
+    },
+    "classes": {
+      "1": 4526,
+      "2": 1638,
+      "0": 960
+    },
+    "catboost": {
+      "nll": 0.796,
+      "expiry": 0.4564,
+      "resolved": 0.4002
+    },
+    "baseline": {
+      "nll": 0.8872,
+      "expiry": 0.5336,
+      "resolved": 0.4228
+    },
+    "delta": {
+      "nll": -0.0912,
+      "expiry": -0.0772,
+      "resolved": -0.0226
+    }
+  },
+  "first_press": {
+    "n": 3638,
+    "paired_ticker_day": {
+      "nll": {
+        "delta": -0.1426,
+        "H": 0.0132
+      },
+      "resolved": {
+        "delta": -0.0356,
+        "H": 0.0073
+      }
+    },
+    "classes": {
+      "1": 3150,
+      "0": 129,
+      "2": 359
+    },
+    "catboost": {
+      "nll": 0.4603,
+      "expiry": 0.2663,
+      "resolved": 0.2152
+    },
+    "baseline": {
+      "nll": 0.6029,
+      "expiry": 0.3768,
+      "resolved": 0.2508
+    },
+    "delta": {
+      "nll": -0.1426,
+      "expiry": -0.1105,
+      "resolved": -0.0356
+    }
+  },
+  "second_press": {
+    "n": 3486,
+    "paired_ticker_day": {
+      "nll": {
+        "delta": -0.0367,
+        "H": 0.0263
+      },
+      "resolved": {
+        "delta": 0.0085,
+        "H": 0.0127
+      }
+    },
+    "classes": {
+      "2": 1279,
+      "0": 831,
+      "1": 1376
+    },
+    "catboost": {
+      "nll": 1.1665,
+      "expiry": 0.6673,
+      "resolved": 0.7885
+    },
+    "baseline": {
+      "nll": 1.2032,
+      "expiry": 0.7094,
+      "resolved": 0.7801
+    },
+    "delta": {
+      "nll": -0.0367,
+      "expiry": -0.042,
+      "resolved": 0.0085
+    }
+  },
+  "first_press_rule_true": {
+    "n": 2959,
+    "paired_ticker_day": {
+      "nll": {
+        "delta": -0.1099,
+        "H": 0.004
+      },
+      "resolved": {
+        "delta": -0.0236,
+        "H": 0.0011
+      }
+    },
+    "classes": {
+      "1": 2959
+    },
+    "catboost": {
+      "nll": 0.3335,
+      "expiry": 0.1682,
+      "resolved": 0.1653
+    },
+    "baseline": {
+      "nll": 0.4434,
+      "expiry": 0.2545,
+      "resolved": 0.1889
+    },
+    "delta": {
+      "nll": -0.1099,
+      "expiry": -0.0863,
+      "resolved": -0.0236
+    }
+  },
+  "first_press_rule_false": {
+    "n": 679,
+    "paired_ticker_day": {
+      "nll": {
+        "delta": -0.2852,
+        "H": 0.0621
+      },
+      "resolved": {
+        "delta": -0.1466,
+        "H": 0.0662
+      }
+    },
+    "classes": {
+      "0": 129,
+      "2": 359,
+      "1": 191
+    },
+    "catboost": {
+      "nll": 1.0127,
+      "expiry": 0.6941,
+      "resolved": 0.6761
+    },
+    "baseline": {
+      "nll": 1.298,
+      "expiry": 0.9102,
+      "resolved": 0.8228
+    },
+    "delta": {
+      "nll": -0.2852,
+      "expiry": -0.2161,
+      "resolved": -0.1466
+    }
+  },
+  "first_press_stopped_by_scheduled_return": 2959,
+  "first_press_rule_accuracy": 0.9474986256184716,
+  "first_press_rule_stop_precision": 1.0,
+  "tape_after_press_seconds": {
+    "first": [
+      9.75,
+      22.0,
+      22.0
+    ],
+    "second": [
+      12.0,
+      12.0,
+      12.0
+    ]
+  },
+  "seconds_left_range": [
+    20.0,
+    3298.0
+  ],
+  "unresolved_rate_by_seconds_left_tercile": [
+    0.2232,
+    0.2291,
+    0.2375
+  ],
+  "unresolved_rate_by_or_atr_tercile": [
+    0.398,
+    0.2148,
+    0.0845
+  ],
+  "second_rule_true_mean_p_vs_observed": {
+    "n": 2803,
+    "mean_p": [
+      0.1311,
+      0.7185,
+      0.1504
+    ],
+    "baseline_mean_p": [
+      0.1334,
+      0.6419,
+      0.2247
+    ],
+    "observed": [
+      0.2594,
+      0.4163,
+      0.3243
+    ]
+  },
+  "second_rule_false_mean_p_vs_observed": {
+    "n": 683,
+    "mean_p": [
+      0.1528,
+      0.3115,
+      0.5357
+    ],
+    "baseline_mean_p": [
+      0.1331,
+      0.642,
+      0.2249
+    ],
+    "observed": [
+      0.1523,
+      0.306,
+      0.5417
+    ]
+  },
+  "unknown_by_order": {
+    "0/ambiguous_same_timestamp_order": 17,
+    "0/gap_before_resolution": 23,
+    "0/truncated_path": 23,
+    "1/ambiguous_same_timestamp_order": 126,
+    "1/gap_before_resolution": 107,
+    "1/truncated_path": 123
+  }
+}

@@ -1,0 +1,18 @@
+# M5 · Verify the history behind each RVOL feature
+
+**Astra · Primary implementer · High effort. Start now, offline.** Return `priority11/REPORT_M5.md` for director review. Read [M5](reviews/12/REPORT.md), [contract](CONTRACT.md), [M4](priority11/model/REPORT_M4.md), [baseline arithmetic](task2/volume.py), [session selection](task2/inputs.py), [11C](priority11/integration/replay.py) and [H1](priority11/h1/morning.py).
+
+## Decision and scope
+
+M4 binds the general feature recipe. M5 must establish that an individual press used the right historical volume observations. The existing Baseline discards its anchor. The 11C replay can apply a 2025 template to a 2040 session.
+
+Implement the check at the **offline adapter boundary** in `priority11/`. Leave `task2/`, scanner, observer, pilot checksums and Monday commands unchanged. Use generated data exclusively. No credentials, providers, sealed outcomes, market fitting, genuine key collection or changes to trading rules. Keep archived reports and fixture results intact. Report what remains for later live integration.
+
+## Requirements
+
+1. Carry immutable baseline provenance alongside the derived values. Include expected anchor session, dated security, predictor feed, price and volume adjustment basis, calendar, source snapshot and availability time, the ordered prior dates, and per-minute evidence. Derive identity from the source records and cross-check with an independent request or observation context. A caller applying a new date to an old array must fail. Avoid mutable aliases or cache reuse across contexts.
+2. Verify exactly 15 preceding exchange sessions including eligible half days, excluding the current session. Reject duplicate, missing, swapped, future or wrong-source observations and revisions unavailable at the historical decision. Bind the actual denominator inputs and any cached result to their provenance. Do not use a future download timestamp as proof of earlier availability. Explicitly describe synthetic assumptions.
+3. Check before the engine can issue a usable vector. Compute OR volume and identical clock-minute means per feed, including the previous three completed minutes needed by the RVOL-change feature. Preserve zero versus unavailable, reject invalid values and nonpositive denominators, and suppress only dependent features for unavailable minutes. Never backfill missing minutes with zeros. Keep provenance out of model columns and per-key file I/O.
+4. Route H1 and M3 replay adapters through the checked path. For 11C use properly dated synthetic history or an explicitly isolated legacy-only fixture with a distinct policy. Its fictional weekdays can include exchange holidays. Never silently remap dates or treat the old template as verified. Keep direct 11A covariate draws explicitly separate. Update M4 policy versions and code fingerprints for changed producers. Separate session-specific evidence from the reusable model policy.
+5. Reproduce the stale-anchor defect as a negative test. Cover security and feed swaps, adjustment or calendar mismatch, holiday, half day, daylight saving, month boundary, missing versus verified zero, stale caches, changed history, future revisions, and two presses sharing a valid baseline. Verify exact denominator and feature parity against independent hand calculations and unchanged predictions for equivalent inputs.
+6. Run the complete Priority 11 suite and exercise the hand example, H2, both 11C fixtures, H1 and M3. Reconcile intentional policy digest changes separately from labels, model predictions and hold decisions. Include environment, commands, timing, tests, migration notes, changed files and remaining limits. Stop for director review. L9 and M6 remain separate.

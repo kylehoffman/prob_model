@@ -1,0 +1,16 @@
+# M4 · Bind the model to its feature and feed policy
+
+**Astra · Primary implementer · High effort. Start now, offline.** Return `priority11/model/REPORT_M4.md` for director review. Read [M4 and M6](reviews/12/REPORT.md), [contract](CONTRACT.md), [spec](SPEC.md), [model export and scoring](priority11/model/model.py), [settings](priority11/model/settings.py), [integration](priority11/integration/replay.py) and [M3 decision](priority11/m3/DIRECTOR_M3.md).
+
+## Objective
+
+Prevent a model built for one feature definition, price basis or feed configuration from silently scoring a request from another. Retain the existing eight inputs, class order, fitting controls and temperature selection. Generated fixtures only. No credentials, network, live data, market fitting, observer edits, scanner changes or Monday command changes.
+
+## Work
+
+1. Own the artifact code and tests under `priority11/model/`. Make minimal compatibility updates to current synthetic callers and tests. Preserve archived fixtures, findings, manifests and result files. Inventory all export, load and scoring callers first.
+2. Define a versioned canonical policy with ordered fields, units, feature definitions, feature-code fingerprints including `task2/core.py` and `task2/volume.py`, adapter versions, calendar identity and version, price basis, predictor and label feed roles, eligibility and timing rules. Include the OR, ATR, RVOL and VWAP conventions. Document which fields vary by session and belong to future M5 validation. Use portable fingerprints independent of absolute paths. Test stable serialization.
+3. Bind the policy to the training input before source metadata is discarded. Reject incompatible mixtures. Preserve the intended mapping from historical training to serving feeds explicitly. Keep policy metadata outside model vectors. Record its digest and contents in the manifest alongside existing tree, model, calibration and schema checks. Keep the independently supplied expected manifest digest.
+4. At load, compare against the independently configured runtime policy and local implementation. At scoring, require the request producer's verified policy token. Never populate that token by copying the model's expected value. Missing, malformed, stale or incompatible policies must fail closed with a useful reason and no probabilities. Reject legacy unbound artifacts explicitly. Keep hashing and file I/O off the per-key path.
+5. Test one-field mutations including units, price basis, feed roles, feature code, adapter, calendar and ordering. Test wrong runtime policy even with an internally consistent manifest, metadata stripping, mixed training policies, invalid token types, and a bad request immediately after a successful one. Matching requests must reproduce the same normalized triples after reload. A token cannot detect values swapped under an unchanged header. Track that M6 limitation explicitly.
+6. Rerun Priority 11, the shared example and both integration fixtures. Verify no prediction drift for matched policies, unchanged H1 and M3 decisions, and warm scoring p50/p95 with sample count. Report changed files, commands, policy example, compatibility and rejection matrix, test totals, timing and remaining limitations. Explain any intentional schema change. Stop for review before M5 or live integration.
