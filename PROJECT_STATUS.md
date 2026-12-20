@@ -1,6 +1,6 @@
 # ORB probability model · Director status
 
-**December 20, 2026 · Phase 0 · Independent review complete, F2 next**
+**December 20, 2026 · Phase 0 · F2 accepted for synthetic replay, F3 next**
 
 Task 2F passed director review. The new observer grant returned HTTP 200 on the preferences request. Both SPY subscriptions delivered data in Task 2G. Clean shutdown remains unverified. The synthetic acquisition planner passed offline review. Keep actual scanner boards and their original ATR as the research cohort. No model is approved for live display. The two outstanding questions are whether the live feed reproduces the decision state and whether current features improve target-versus-stop discrimination.
 
@@ -28,10 +28,11 @@ Task 2F passed director review. The new observer grant returned HTTP 200 on the 
 | [L9 · Director review](priority11/l9/DIRECTOR_L9.md) | Offline rehearsal reproduced. Independent review identified release controls and custody work. |
 | [M6 · Named feature inputs](priority11/model/REPORT_M6.md) | Implemented. All six prediction arrays reproduced. H1, M3 and L9 decisions unchanged. |
 | [Post-L9/M6 review](DIRECTOR_POST_L9_M6.md) | Accepted with F6 cutoff correction. F2 and F3 reproduced. Market fitting held. |
+| [F2 · Director review](priority11/l9/DIRECTOR_F2.md) | Independent RVOL reconstruction accepted for generated L9. All 6,025 prediction pairs matched. The planted later-break harm and three M3 holds remain detectable. Independent prediction verification is still missing. |
 
 ## Next steps
 
-**December 20.** Start [F2 · RVOL verification](F2_RVOL_PRIMARY.md) offline. Follow with independent prediction verification and release controls. L7 retry handling is still needed before genuine key capture. Monday’s observation is independent.
+**December 20.** Astra can start the [F3 → F5 → F4 release work](F3_F5_F4_RELEASE_PRIMARY.md) offline now. Verify both probability triples before exposing outcomes, isolate outcome storage and record the statistical verdict. Repeat independent review afterward. L7 retry handling is still needed before genuine key capture. Monday’s observation is independent.
 
 **December 18 · [2I accepted](task2/DIRECTOR_2I_2026-12-18.md).** 267 offline tests passed and both fixtures matched. Monday’s handoff now includes press diagnostics. The [director review](DIRECTOR_12_15.md) closes both reports.
 
